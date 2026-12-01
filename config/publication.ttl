@@ -1,0 +1,71 @@
+@prefix :       <https://civic-data.de/pipeline#> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dcatap: <http://data.europa.eu/r5r/> .
+@prefix vcard:  <http://www.w3.org/2006/vcard/ns#> .
+@prefix foaf:   <http://xmlns.com/foaf/0.1/> .
+@prefix theme:  <http://publications.europa.eu/resource/authority/data-theme/> .
+@prefix freq:   <http://publications.europa.eu/resource/authority/frequency/> .
+@prefix pgl:    <http://dcat-ap.de/def/politicalGeocoding/Level/> .
+
+# DCAT-AP.de 3.0 metadata for publishing this directory. Generated from
+# federation.ttl as a first draft — hand-edited from here on, nothing
+# regenerates it. It is valid as it stands (`directory-builder validate`
+# passes), so the publish step works immediately; every "TODO:" is a decision
+# only you can make, and each one you leave is visible in the published catalog.
+#
+# The deployment URL is not here: :federation :baseUrl in federation.ttl states
+# it once, for both the webapp build and the IRIs published below.
+
+:federation a dcat:Catalog ;
+    dct:title       "Federated directory of funding programmes in Germany & the EU" ;
+    dct:description "Funding programmes (Förderprogramme) in Germany and the EU, federated from the Förderdatenbank Bund, the DSEE Förderdatenbank, the EU Funding & Tenders Portal and the Förderfinder Bayern, with records that describe the same programme merged across sources."@en ;
+    dct:publisher   :publisher ;
+    dct:language    <http://publications.europa.eu/resource/authority/language/DEU>,
+                    <http://publications.europa.eu/resource/authority/language/ENG> ;
+    foaf:homepage   <https://foederierter-datenpool.github.io/funding-directory-builder/> ;
+    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme> .
+
+:publisher a foaf:Agent ;
+    foaf:name "Civic Data Lab" ;
+    foaf:homepage <https://civic-data.de/> .
+    # For delivery to GovData, add the contributor ID they assign:
+    # dcatde:contributorID <http://dcat-ap.de/def/contributors/yourorganisation> .
+
+:contact a vcard:Kind ;
+    vcard:fn "Civic Data Lab" ;
+    vcard:hasEmail <mailto:mail@civic-data.de> ;
+    vcard:hasURL <https://civic-data.de/> .
+
+# One dcat:Dataset per :TargetSchema, hung off the schema IRI federation.ttl
+# declares. The publish step derives each one's distribution, landing page,
+# dct:conformsTo and the sources it was merged from.
+:fundingOpportunitySchema :publishedAs :fundingOpportunityDataset .
+
+:fundingOpportunityDataset a dcat:Dataset ;
+    dct:title       "Förderprogramme"@de, "Funding opportunities"@en ;
+    dct:description "One record per funding programme: name, description, funding area and type, eligible applicants, funder level (Bund, Land, EU), region and, where a source states them, deadline, status and a link to the programme page. Each record carries the source records it was merged from, so a consumer can search across federal, state and EU programmes in one place and trace every value back to its source."@en ;
+    dct:publisher   :publisher ;
+    dcat:contactPoint :contact ;
+    # From the EU data theme authority: http://publications.europa.eu/resource/authority/data-theme
+    dcat:theme      theme:ECON, theme:GOVE ;
+    dcat:keyword    "Förderprogramme"@de, "Fördermittel"@de, "Förderdatenbank"@de,
+                    "funding"@en, "grants"@en ;
+    # How often the pipeline runs, from the EU frequency authority. The deploy
+    # workflow harvests on every push to main, not on a schedule.
+    dct:accrualPeriodicity freq:IRREG ;
+    # The smallest administrative level the entities are located at, if any:
+    # http://dcat-ap.de/def/politicalGeocoding/Level/
+    # dcatde:politicalGeocodingLevelURI pgl:municipality ;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL> .
+
+# Stamped onto the distribution the publish step derives (its accessURL is
+# directory.ttl under :federation :baseUrl, which the webapp serves verbatim).
+:distributionDefaults a :DistributionTemplate ;
+    # Datenlizenz Deutschland – Namensnennung – Version 2.0.
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    # Required for attribution licences (dl-by-de, cc-by): who to credit, and
+    # for what. Name the upstream sources as well as this directory.
+    dcatde:licenseAttributionByText "Civic Data Lab, Föderiertes Förderverzeichnis; Quellen: Förderdatenbank des Bundes (BMWE), Förderdatenbank der Deutschen Stiftung für Engagement und Ehrenamt (DSEE), EU Funding & Tenders Portal (Europäische Kommission), Förderfinder Bayern"@de ;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL> .
