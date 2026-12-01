@@ -9,7 +9,8 @@ and holds no engine or webapp code — only what is specific to this federation:
   (URL, format, lift params), the target schema and field mappings, the
   match/merge/resolve rules, run parameters, repository URL and title.
   `config/curation.ttl` holds curated `owl:sameAs` / `owl:differentFrom` pairs —
-  see [Curation](#curation).
+  see [Curation](#curation). `config/publication.ttl` holds the DCAT-AP.de
+  catalog metadata the publish step writes to `data/catalog.ttl`.
 - **Per-source code** lives in `sources/<name>/`: a `fetch.js` (how to get the
   data) and an `extract.sparql` (how to reshape its lifted RDF, and flatten
   rich-text values where a source carries HTML).
