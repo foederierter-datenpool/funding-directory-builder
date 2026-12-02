@@ -34,7 +34,7 @@
 # The Civic Data Lab, under the same IRI as in its other datasets (the
 # Förderdatenbank, the sosuse directory), so catalogues merging them see one agent.
 <https://civic-data.de/#organization> a foaf:Agent ;
-    foaf:name "Civic Data Lab"@de ;
+    foaf:name "Civic Data Lab" ;
     foaf:homepage <https://civic-data.de/> ;
     owl:sameAs <http://www.wikidata.org/entity/Q136186131> .
     # For delivery to GovData, add the contributor ID they assign:
@@ -60,10 +60,15 @@
                     "One record per funding programme: name, description, funding area and type, eligible applicants, funder level (Bund, Land, EU), region and, where a source states them, deadline, status and a link to the programme page. Each record carries the source records it was merged from, so a consumer can search across federal, state and EU programmes in one place and trace every value back to its source."@en ;
     dct:publisher   <https://civic-data.de/#organization> ;
     dcat:contactPoint <https://civic-data.de/id/contact> ;
+    dct:language    <http://publications.europa.eu/resource/authority/language/DEU>,
+                    <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    # The same licence as the distribution.
+    dct:license     <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
     # From the EU data theme authority: http://publications.europa.eu/resource/authority/data-theme
     dcat:theme      theme:ECON, theme:GOVE ;
     dcat:keyword    "Förderprogramme"@de, "Fördermittel"@de, "Förderdatenbank"@de,
-                    "funding"@en, "grants"@en ;
+                    "funding programmes"@en, "grants"@en, "funding database"@en ;
     # How often the pipeline runs, from the EU frequency authority. The deploy
     # workflow harvests on every push to main, not on a schedule.
     dct:accrualPeriodicity freq:IRREG ;
@@ -75,6 +80,9 @@
 # Stamped onto the distribution the publish step derives (its accessURL is
 # directory.ttl under :federation :baseUrl, which the webapp serves verbatim).
 :distributionDefaults a :DistributionTemplate ;
+    dct:title       "Förderprogramm-Verzeichnis als RDF (Turtle)"@de,
+                    "Funding programme directory as RDF (Turtle)"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
     # Datenlizenz Deutschland – Namensnennung – Version 2.0.
     dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
     # Required for attribution licences (dl-by-de, cc-by): who to credit, and
