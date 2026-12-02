@@ -61,13 +61,36 @@ console.log(`  ${lastPage} listing pages → ${slugs.size} distinct detail URLs`
 // Phase 2: the detail pages. Deduplicated above, because a duplicate here costs an
 // HTTP request now and a JVM at lift later, and nothing downstream can undo either.
 const queue = [...slugs.entries()].slice(0, LIMIT === Infinity ? undefined : LIMIT)
-const { results } = await pool(queue, async ([slug, url]) => ({ name: slug, content: await text(url) }), {
+// The listing sometimes still links to a programme whose detail page is already
+// gone (404/410) -- seen with foerderung-der-sparkassenstiftung-korschenbroich.
+// That is the source's own inconsistency, not a broken harvest, so such pages are
+// skipped with a warning and dropped from the expected count. Any other status
+// still fails the run, and so does a large share of gone pages, which points at
+// a changed site rather than a few stale links.
+const GONE = new Set([404, 410])
+const MAX_GONE = Math.max(5, Math.ceil(queue.length * 0.01))
+const gone = []
+const fetchDetail = async ([slug, url]) => {
+    try {
+        return { name: slug, content: await text(url) }
+    } catch (error) {
+        const status = error.status ?? error.originalError?.status
+        if (!GONE.has(status)) throw error
+        gone.push(`${status} ${url}`)
+        return null
+    }
+}
+const { results: fetched } = await pool(queue, fetchDetail, {
     concurrency: 3,
     delayMs: 100,
     retry: RETRY,
     onProgress: ({ completed, total }) => process.stdout.write(`\r  ${completed}/${total}`),
 })
 process.stdout.write("\n")
+for (const line of gone) console.warn(`  warning: listed detail page is gone, skipped: ${line}`)
+if (gone.length > MAX_GONE)
+    throw new Error(`${gone.length} of ${queue.length} listed detail pages are gone (limit ${MAX_GONE}) — the site layout may have changed`)
+const results = fetched.filter(Boolean)
 
 // CHUNK is why this writes through emit rather than a file per page. Lift spawns
 // one JVM per raw file, so ~1330 pages was ~1330 JVM starts and roughly 45 minutes;
@@ -86,12 +109,12 @@ process.stdout.write("\n")
 //
 // expect.total is the enumerated URL count, which turns the phase-1 listing crawl
 // into the completeness check for phase 2: every detail page we found a link to
-// must have produced a document.
+// must have produced a document, apart from the gone pages skipped above.
 await emit(results, {
     outDir: OUT_DIR,
     format: "html",
     mode: "documents",
     chunk: CHUNK,
     stem: "programmes",
-    expect: { total: queue.length },
+    expect: { total: queue.length - gone.length },
 })
