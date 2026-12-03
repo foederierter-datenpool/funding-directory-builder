@@ -10,6 +10,7 @@
 @prefix freq:   <http://publications.europa.eu/resource/authority/frequency/> .
 @prefix pgl:    <http://dcat-ap.de/def/politicalGeocoding/Level/> .
 @prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 
 # DCAT-AP.de 3.0 metadata for publishing this directory. Generated from
 # federation.ttl as a first draft — hand-edited from here on, nothing
@@ -29,13 +30,25 @@
     dct:language    <http://publications.europa.eu/resource/authority/language/DEU>,
                     <http://publications.europa.eu/resource/authority/language/ENG> ;
     foaf:homepage   <https://foederierter-datenpool.github.io/funding-directory-builder/> ;
-    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme> .
+    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme> ;
+    # First deploy of the funding directory to GitHub Pages (Deploy webapp run
+    # on 2026-06-05, the first after the pipeline was repurposed to funding).
+    dct:issued      "2026-06-05"^^xsd:date ;
+    dct:license     <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:spatial     <http://publications.europa.eu/resource/authority/country/DEU>,
+                    <http://publications.europa.eu/resource/authority/country/EUR> .
+
+# Datenlizenz Deutschland – Namensnennung – Version 2.0, typed with the ADMS
+# licence type vocabulary.
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/Attribution> .
 
 # The Civic Data Lab, under the same IRI as in its other datasets (the
 # Förderdatenbank, the sosuse directory), so catalogues merging them see one agent.
 <https://civic-data.de/#organization> a foaf:Agent ;
     foaf:name "Civic Data Lab" ;
     foaf:homepage <https://civic-data.de/> ;
+    dct:type <http://purl.org/adms/publishertype/NonProfitOrganisation> ;
     owl:sameAs <http://www.wikidata.org/entity/Q136186131> .
     # For delivery to GovData, add the contributor ID they assign:
     # dcatde:contributorID <http://dcat-ap.de/def/contributors/yourorganisation> .
@@ -75,13 +88,23 @@
     # The smallest administrative level the entities are located at, if any:
     # http://dcat-ap.de/def/politicalGeocoding/Level/
     # dcatde:politicalGeocodingLevelURI pgl:municipality ;
+    # Germany and, for the EU Funding & Tenders programmes, the European Union.
+    dct:spatial     <http://publications.europa.eu/resource/authority/country/DEU>,
+                    <http://publications.europa.eu/resource/authority/country/EUR> ;
+    # Harvested continuously since the first deploy; no end.
+    dct:temporal    :fundingOpportunityDataset-temporal ;
     dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL> .
+
+:fundingOpportunityDataset-temporal a dct:PeriodOfTime ;
+    dcat:startDate "2026-06-05"^^xsd:date .
 
 # Stamped onto the distribution the publish step derives (its accessURL is
 # directory.ttl under :federation :baseUrl, which the webapp serves verbatim).
 :distributionDefaults a :DistributionTemplate ;
     dct:title       "Förderprogramm-Verzeichnis als RDF (Turtle)"@de,
                     "Funding programme directory as RDF (Turtle)"@en ;
+    dct:description "Das gesamte Verzeichnis der zusammengeführten Förderprogramme als eine RDF-Datei im Format Turtle."@de,
+                    "The complete directory of merged funding programmes as a single RDF file in Turtle format."@en ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
     # Datenlizenz Deutschland – Namensnennung – Version 2.0.
     dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
