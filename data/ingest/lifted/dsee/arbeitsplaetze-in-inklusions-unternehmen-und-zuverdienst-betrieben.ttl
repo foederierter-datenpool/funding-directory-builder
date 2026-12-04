@@ -1,0 +1,900 @@
+@prefix xyz: <http://sparql.xyz/facade-x/data/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+_:n3-166799 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166800;
+    rdf:_10 _:n3-166801;
+    rdf:_11 _:n3-166802;
+    rdf:_12 _:n3-166803;
+    rdf:_13 _:n3-166804;
+    rdf:_14 _:n3-166805;
+    rdf:_15 _:n3-166806;
+    rdf:_16 _:n3-166807;
+    rdf:_17 _:n3-166808;
+    rdf:_18 _:n3-166809;
+    rdf:_19 _:n3-166810;
+    rdf:_2 _:n3-166811;
+    rdf:_20 _:n3-166812;
+    rdf:_21 _:n3-166813;
+    rdf:_22 _:n3-166814;
+    rdf:_23 _:n3-166831;
+    rdf:_24 _:n3-166836;
+    rdf:_25 _:n3-166959;
+    rdf:_26 _:n3-166967;
+    rdf:_3 _:n3-166968;
+    rdf:_4 _:n3-166969;
+    rdf:_5 _:n3-166970;
+    rdf:_6 _:n3-166971;
+    rdf:_7 _:n3-166972;
+    rdf:_8 _:n3-166973;
+    rdf:_9 _:n3-166974;
+    <http://www.w3.org/1999/xhtml#class> "cdp-record";
+    <http://www.w3.org/1999/xhtml#data-name> "arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben";
+    <https://html.spec.whatwg.org/#innerHTML> "<meta charset=\"utf-8\">\n<link rel=\"home\" href=\"https://foerderdatenbank.d-s-e-e.de/\">\n<link rel=\"canonical\" href=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben\">\n<meta property=\"og:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben\">\n<meta name=\"twitter:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben\">\n<meta property=\"og:locale\" content=\"de\">\n<title>Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben  –  Förderdatenbank</title>\n<meta name=\"description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Deutsche Stiftung für Engagement und Ehrenamt\">\n<meta property=\"og:title\" content=\"Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben\">\n<meta property=\"og:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"twitter:title\" content=\"Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben\">\n<meta name=\"twitter:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\">\n<script type=\"module\">!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();</script>\n<script type=\"module\" src=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js\" crossorigin onload=\"e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);\"></script>\n<link href=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css\" rel=\"stylesheet\"> \n<div class=\"container flex flex-row justify-end my-4\">\n <div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n  <nav class=\"flex flex-row my-2\">\n   <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n  </nav>\n  <div class=\"flex flex-row divide-x my-2\">\n   <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n  </div>\n </div>\n</div>\n<header class=\"container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default\">\n <a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n <p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>\n</header>\n<main class=\"my-8\">\n <nav class=\"container\">\n  <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n   <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</span>\n  </div>\n </nav>\n <article class=\"container\">\n  <div class=\"grid lg:grid-cols-3 gap-16\">\n   <div class=\"col-span-2 space-y-4\">\n    <header class=\"mb-8\">\n     <h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n     <p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>\n    </header>\n    <div class=\"prose text-lg mb-8 space-y-6\">\n     <div>\n      <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n       <br>\n       Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n       <br>\n       Für eine inklusive Arbeitswelt.</p>\n     </div>\n     <div>\n      <h3>Zielgruppen/Bedingungen</h3>\n      <p>Für wen ist die Förderung?\n       <br>\n       Das Angebot richtet sich an</p>\n      <ul>\n       <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n       <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n        <br>\n        Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n      </ul>\n      <p>Was wir fördern\n       <br>\n       Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n      <p>Förderfähige Kosten</p>\n      <ul>\n       <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n        <br>\n        Verwaltungsfachkräfte</li>\n       <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n       <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n       <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n        <br>\n        der Gesamtkosten des Förderantrags)</li>\n       <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n      </ul>\n      <p>Finanzierung und Laufzeit</p>\n      <ul>\n       <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n       <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n       <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n        <ul>\n         <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n         <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n         <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n        </ul></li>\n       <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n      </ul>\n      <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n      <ul>\n       <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n        <br>\n        Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n       <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n        <br>\n        Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n       <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n        <br>\n        Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n       <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n        <br>\n        Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n       <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n        <br>\n        Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n      </ul>\n     </div>\n     <div>\n      <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n      <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n      <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n     </div>\n     <div>\n      <h3>Weitere Informationen</h3>\n      <ul>\n       <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n       <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n      </ul>\n     </div>\n    </div>\n   </div>\n   <aside>\n    <div class=\"prose text-lg space-y-4\">\n     <div>\n      <div class=\"font-bold\">Regionen:</div>\n      <div>Bundesweit</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Engagementbereiche:</div>\n      <div>\n       <ul>\n        <li>Soziales</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Förderfähige Kosten:</div>\n      <div>\n       <ul>\n        <li>Bau- und Investkosten</li>\n        <li>Honorarkosten</li>\n        <li>Personalkosten</li>\n        <li>Sachkosten</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Max. Fördersumme:</div>\n      <div>300.000€</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Eigenmittel benötigt:</div>\n      <div>Ja</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Bewerbungsfrist:</div>\n      <div class=\"mb-1\">\n       <ul>\n        <li>15. Februar 2027</li>\n        <li>15. Juni 2027</li>\n       </ul>\n      </div>\n     </div>\n    </div>\n   </aside>\n  </div>\n  <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n   <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n    <div class=\"grow\">\n     <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n     <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n      <div>\n       <h3 class=\"font-bold\">E-Mail</h3>\n       <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Webseite</h3>\n       <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Telefon</h3>\n       <p>0228 20925555</p>\n      </div>\n     </div>\n    </div>\n    <div class=\"md:w-1/3\">\n     <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">\n    </div>\n   </div>\n  </div>\n </article>\n</main>\n<footer class=\"container mt-24\">\n <div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n  <nav class=\"flex flex-row flex-wrap -mx-1\">\n   <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n   <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n  </nav>\n  <div class=\"max-w-[240px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n  </div>\n </div>\n</footer>\n<script>\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n</script>";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben  –  Förderdatenbank Newsletter X Facebook Instagram LinkedIn Zur Startseite Förderdatenbank der DSEE Förderdatenbank der DSEE>Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten. Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027 Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555 ©2026 Impressum Datenschutzerklärung".
+_:n3-166800 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#charset> "utf-8".
+_:n3-166801 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "strict-origin-when-cross-origin";
+    <http://www.w3.org/1999/xhtml#name> "referrer".
+_:n3-166802 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "website";
+    <http://www.w3.org/1999/xhtml#property> "og:type".
+_:n3-166803 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#property> "og:site_name".
+_:n3-166804 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <http://www.w3.org/1999/xhtml#property> "og:title".
+_:n3-166805 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#property> "og:description".
+_:n3-166806 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <http://www.w3.org/1999/xhtml#name> "twitter:title".
+_:n3-166807 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "twitter:description".
+_:n3-166808 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-32x32.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "32x32".
+_:n3-166809 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-16x16.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "16x16".
+_:n3-166810 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <https://html.spec.whatwg.org/#innerHTML> "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-166811 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/";
+    <http://www.w3.org/1999/xhtml#rel> "home".
+_:n3-166812 a <http://www.w3.org/1999/xhtml#script>;
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js";
+    <http://www.w3.org/1999/xhtml#crossorigin> "";
+    <http://www.w3.org/1999/xhtml#onload> "e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-166813 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css";
+    <http://www.w3.org/1999/xhtml#rel> "stylesheet".
+_:n3-166814 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166815;
+    <http://www.w3.org/1999/xhtml#class> "container flex flex-row justify-end my-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n <nav class=\"flex flex-row my-2\">\n  <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n </nav>\n <div class=\"flex flex-row divide-x my-2\">\n  <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-166815 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166816;
+    rdf:_2 _:n3-166818;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap items-center -mx-1 select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row my-2\">\n <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n</nav>\n<div class=\"flex flex-row divide-x my-2\">\n <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-166816 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-166817;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter".
+_:n3-166817 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Newsletter";
+    <http://www.w3.org/1999/xhtml#class> "block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/".
+_:n3-166818 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166819;
+    rdf:_2 _:n3-166822;
+    rdf:_3 _:n3-166825;
+    rdf:_4 _:n3-166828;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row divide-x my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>";
+    <https://html.spec.whatwg.org/#innerText> "X Facebook Instagram LinkedIn".
+_:n3-166819 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-166820;
+    rdf:_2 _:n3-166821;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span>";
+    <https://html.spec.whatwg.org/#innerText> "X";
+    <http://www.w3.org/1999/xhtml#title> "X";
+    <http://www.w3.org/1999/xhtml#href> "https://x.com/d_s_e_e";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166820 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo X";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-166821 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "X";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "X";
+    <https://html.spec.whatwg.org/#innerText> "X".
+_:n3-166822 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-166823;
+    rdf:_2 _:n3-166824;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span>";
+    <https://html.spec.whatwg.org/#innerText> "Facebook";
+    <http://www.w3.org/1999/xhtml#title> "Facebook";
+    <http://www.w3.org/1999/xhtml#href> "https://www.facebook.com/EngagementStiftung/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166823 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Facebook";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-166824 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Facebook";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Facebook";
+    <https://html.spec.whatwg.org/#innerText> "Facebook".
+_:n3-166825 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-166826;
+    rdf:_2 _:n3-166827;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span>";
+    <https://html.spec.whatwg.org/#innerText> "Instagram";
+    <http://www.w3.org/1999/xhtml#title> "Instagram";
+    <http://www.w3.org/1999/xhtml#href> "https://www.instagram.com/engagement_und_ehrenamt/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166826 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Instagram";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-166827 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Instagram";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Instagram";
+    <https://html.spec.whatwg.org/#innerText> "Instagram".
+_:n3-166828 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-166829;
+    rdf:_2 _:n3-166830;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span>";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#title> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#href> "https://www.linkedin.com/company/dsee/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166829 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo LinkedIn";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-166830 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "LinkedIn";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "LinkedIn";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn".
+_:n3-166831 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-166832;
+    rdf:_2 _:n3-166835;
+    <http://www.w3.org/1999/xhtml#class> "container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n<p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite Förderdatenbank der DSEE".
+_:n3-166832 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-166833;
+    rdf:_2 _:n3-166834;
+    <http://www.w3.org/1999/xhtml#class> "block my-2 w-full max-w-md";
+    <https://html.spec.whatwg.org/#innerHTML> "<span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\">";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-166833 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Zur Startseite";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite".
+_:n3-166834 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300";
+    <http://www.w3.org/1999/xhtml#fetchpriority> "high".
+_:n3-166835 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "my-2 font-medium text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE".
+_:n3-166836 a <http://www.w3.org/1999/xhtml#main>;
+    rdf:_1 _:n3-166837;
+    rdf:_2 _:n3-166842;
+    <http://www.w3.org/1999/xhtml#class> "my-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"container\">\n <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n  <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</span>\n </div>\n</nav>\n<article class=\"container\">\n <div class=\"grid lg:grid-cols-3 gap-16\">\n  <div class=\"col-span-2 space-y-4\">\n   <header class=\"mb-8\">\n    <h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n    <p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>\n   </header>\n   <div class=\"prose text-lg mb-8 space-y-6\">\n    <div>\n     <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n      <br>\n      Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n      <br>\n      Für eine inklusive Arbeitswelt.</p>\n    </div>\n    <div>\n     <h3>Zielgruppen/Bedingungen</h3>\n     <p>Für wen ist die Förderung?\n      <br>\n      Das Angebot richtet sich an</p>\n     <ul>\n      <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n      <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n       <br>\n       Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n     </ul>\n     <p>Was wir fördern\n      <br>\n      Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n     <p>Förderfähige Kosten</p>\n     <ul>\n      <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n       <br>\n       Verwaltungsfachkräfte</li>\n      <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n      <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n      <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n       <br>\n       der Gesamtkosten des Förderantrags)</li>\n      <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n     </ul>\n     <p>Finanzierung und Laufzeit</p>\n     <ul>\n      <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n      <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n      <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n       <ul>\n        <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n        <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n        <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n       </ul></li>\n      <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n     </ul>\n     <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n     <ul>\n      <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n       <br>\n       Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n      <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n       <br>\n       Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n      <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n       <br>\n       Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n      <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n       <br>\n       Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n      <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n       <br>\n       Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n     </ul>\n    </div>\n    <div>\n     <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n     <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n     <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n    </div>\n    <div>\n     <h3>Weitere Informationen</h3>\n     <ul>\n      <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n      <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n     </ul>\n    </div>\n   </div>\n  </div>\n  <aside>\n   <div class=\"prose text-lg space-y-4\">\n    <div>\n     <div class=\"font-bold\">Regionen:</div>\n     <div>Bundesweit</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Engagementbereiche:</div>\n     <div>\n      <ul>\n       <li>Soziales</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Förderfähige Kosten:</div>\n     <div>\n      <ul>\n       <li>Bau- und Investkosten</li>\n       <li>Honorarkosten</li>\n       <li>Personalkosten</li>\n       <li>Sachkosten</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Max. Fördersumme:</div>\n     <div>300.000€</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Eigenmittel benötigt:</div>\n     <div>Ja</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Bewerbungsfrist:</div>\n     <div class=\"mb-1\">\n      <ul>\n       <li>15. Februar 2027</li>\n       <li>15. Juni 2027</li>\n      </ul>\n     </div>\n    </div>\n   </div>\n  </aside>\n </div>\n <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n  <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n   <div class=\"grow\">\n    <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n    <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n     <div>\n      <h3 class=\"font-bold\">E-Mail</h3>\n      <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Webseite</h3>\n      <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Telefon</h3>\n      <p>0228 20925555</p>\n     </div>\n    </div>\n   </div>\n   <div class=\"md:w-1/3\">\n    <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">\n   </div>\n  </div>\n </div>\n</article>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten. Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027 Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166837 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-166838;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</span>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben".
+_:n3-166838 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166839;
+    rdf:_2 _:n3-166840;
+    rdf:_3 _:n3-166841;
+    <http://www.w3.org/1999/xhtml#class> "my-8 py-3 border-t-2 border-gray select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</span>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben".
+_:n3-166839 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-166840 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "&gt;";
+    <http://www.w3.org/1999/xhtml#class> "px-1 text-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "&gt;";
+    <https://html.spec.whatwg.org/#innerText> ">".
+_:n3-166841 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <https://html.spec.whatwg.org/#innerHTML> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben".
+_:n3-166842 a <http://www.w3.org/1999/xhtml#article>;
+    rdf:_1 _:n3-166843;
+    rdf:_2 _:n3-166940;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grid lg:grid-cols-3 gap-16\">\n <div class=\"col-span-2 space-y-4\">\n  <header class=\"mb-8\">\n   <h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n   <p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>\n  </header>\n  <div class=\"prose text-lg mb-8 space-y-6\">\n   <div>\n    <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n     <br>\n     Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n     <br>\n     Für eine inklusive Arbeitswelt.</p>\n   </div>\n   <div>\n    <h3>Zielgruppen/Bedingungen</h3>\n    <p>Für wen ist die Förderung?\n     <br>\n     Das Angebot richtet sich an</p>\n    <ul>\n     <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n     <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n      <br>\n      Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n    </ul>\n    <p>Was wir fördern\n     <br>\n     Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n    <p>Förderfähige Kosten</p>\n    <ul>\n     <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n      <br>\n      Verwaltungsfachkräfte</li>\n     <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n     <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n     <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n      <br>\n      der Gesamtkosten des Förderantrags)</li>\n     <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n    </ul>\n    <p>Finanzierung und Laufzeit</p>\n    <ul>\n     <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n     <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n     <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n      <ul>\n       <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n       <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n       <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n      </ul></li>\n     <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n    </ul>\n    <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n    <ul>\n     <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n      <br>\n      Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n     <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n      <br>\n      Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n     <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n      <br>\n      Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n     <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n      <br>\n      Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n     <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n      <br>\n      Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n    </ul>\n   </div>\n   <div>\n    <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n    <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n    <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n   </div>\n   <div>\n    <h3>Weitere Informationen</h3>\n    <ul>\n     <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n     <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n    </ul>\n   </div>\n  </div>\n </div>\n <aside>\n  <div class=\"prose text-lg space-y-4\">\n   <div>\n    <div class=\"font-bold\">Regionen:</div>\n    <div>Bundesweit</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Engagementbereiche:</div>\n    <div>\n     <ul>\n      <li>Soziales</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Förderfähige Kosten:</div>\n    <div>\n     <ul>\n      <li>Bau- und Investkosten</li>\n      <li>Honorarkosten</li>\n      <li>Personalkosten</li>\n      <li>Sachkosten</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Max. Fördersumme:</div>\n    <div>300.000€</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Eigenmittel benötigt:</div>\n    <div>Ja</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Bewerbungsfrist:</div>\n    <div class=\"mb-1\">\n     <ul>\n      <li>15. Februar 2027</li>\n      <li>15. Juni 2027</li>\n     </ul>\n    </div>\n   </div>\n  </div>\n </aside>\n</div>\n<div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n  <div class=\"grow\">\n   <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n   <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n    <div>\n     <h3 class=\"font-bold\">E-Mail</h3>\n     <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Webseite</h3>\n     <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Telefon</h3>\n     <p>0228 20925555</p>\n    </div>\n   </div>\n  </div>\n  <div class=\"md:w-1/3\">\n   <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten. Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027 Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166843 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166844;
+    rdf:_2 _:n3-166910;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-3 gap-16";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"col-span-2 space-y-4\">\n <header class=\"mb-8\">\n  <h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n  <p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>\n </header>\n <div class=\"prose text-lg mb-8 space-y-6\">\n  <div>\n   <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n    <br>\n    Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n    <br>\n    Für eine inklusive Arbeitswelt.</p>\n  </div>\n  <div>\n   <h3>Zielgruppen/Bedingungen</h3>\n   <p>Für wen ist die Förderung?\n    <br>\n    Das Angebot richtet sich an</p>\n   <ul>\n    <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n    <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n     <br>\n     Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n   </ul>\n   <p>Was wir fördern\n    <br>\n    Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n   <p>Förderfähige Kosten</p>\n   <ul>\n    <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n     <br>\n     Verwaltungsfachkräfte</li>\n    <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n    <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n    <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n     <br>\n     der Gesamtkosten des Förderantrags)</li>\n    <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n   </ul>\n   <p>Finanzierung und Laufzeit</p>\n   <ul>\n    <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n    <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n    <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n     <ul>\n      <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n      <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n      <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n     </ul></li>\n    <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n   </ul>\n   <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n   <ul>\n    <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n     <br>\n     Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n    <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n     <br>\n     Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n    <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n     <br>\n     Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n    <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n     <br>\n     Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n    <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n     <br>\n     Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n   </ul>\n  </div>\n  <div>\n   <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n   <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n   <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n  </div>\n  <div>\n   <h3>Weitere Informationen</h3>\n   <ul>\n    <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n    <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n   </ul>\n  </div>\n </div>\n</div>\n<aside>\n <div class=\"prose text-lg space-y-4\">\n  <div>\n   <div class=\"font-bold\">Regionen:</div>\n   <div>Bundesweit</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Engagementbereiche:</div>\n   <div>\n    <ul>\n     <li>Soziales</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Förderfähige Kosten:</div>\n   <div>\n    <ul>\n     <li>Bau- und Investkosten</li>\n     <li>Honorarkosten</li>\n     <li>Personalkosten</li>\n     <li>Sachkosten</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Max. Fördersumme:</div>\n   <div>300.000€</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Eigenmittel benötigt:</div>\n   <div>Ja</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Bewerbungsfrist:</div>\n   <div class=\"mb-1\">\n    <ul>\n     <li>15. Februar 2027</li>\n     <li>15. Juni 2027</li>\n    </ul>\n   </div>\n  </div>\n </div>\n</aside>";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten. Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027".
+_:n3-166844 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166845;
+    rdf:_2 _:n3-166848;
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<header class=\"mb-8\">\n <h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n <p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>\n</header>\n<div class=\"prose text-lg mb-8 space-y-6\">\n <div>\n  <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n   <br>\n   Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n   <br>\n   Für eine inklusive Arbeitswelt.</p>\n </div>\n <div>\n  <h3>Zielgruppen/Bedingungen</h3>\n  <p>Für wen ist die Förderung?\n   <br>\n   Das Angebot richtet sich an</p>\n  <ul>\n   <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n   <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n    <br>\n    Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n  </ul>\n  <p>Was wir fördern\n   <br>\n   Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n  <p>Förderfähige Kosten</p>\n  <ul>\n   <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n    <br>\n    Verwaltungsfachkräfte</li>\n   <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n   <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n   <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n    <br>\n    der Gesamtkosten des Förderantrags)</li>\n   <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n  </ul>\n  <p>Finanzierung und Laufzeit</p>\n  <ul>\n   <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n   <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n   <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n    <ul>\n     <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n     <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n     <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n    </ul></li>\n   <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n  </ul>\n  <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n  <ul>\n   <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n    <br>\n    Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n   <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n    <br>\n    Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n   <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n    <br>\n    Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n   <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n    <br>\n    Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n   <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n    <br>\n    Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n  </ul>\n </div>\n <div>\n  <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n  <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n  <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n </div>\n <div>\n  <h3>Weitere Informationen</h3>\n  <ul>\n   <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n   <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten. Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick".
+_:n3-166845 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-166846;
+    rdf:_2 _:n3-166847;
+    <http://www.w3.org/1999/xhtml#class> "mb-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<h1 class=\"col-span-2 font-bold text-2xl\">Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben</h1>\n<p class=\"text-lg text-gray-500\">Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.</p>";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten.".
+_:n3-166846 a <http://www.w3.org/1999/xhtml#h1>;
+    rdf:_1 "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusionsunternehmen und Zuverdienstbetrieben".
+_:n3-166847 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.";
+    <http://www.w3.org/1999/xhtml#class> "text-lg text-gray-500";
+    <https://html.spec.whatwg.org/#innerHTML> "Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammen­arbeiten.";
+    <https://html.spec.whatwg.org/#innerText> "Wir setzen uns dafür ein, dass Menschen mit und ohne Behinderung auf Augenhöhe zusammenarbeiten.".
+_:n3-166848 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166849;
+    rdf:_2 _:n3-166853;
+    rdf:_3 _:n3-166896;
+    rdf:_4 _:n3-166903;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg mb-8 space-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n  <br>\n  Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n  <br>\n  Für eine inklusive Arbeitswelt.</p>\n</div>\n<div>\n <h3>Zielgruppen/Bedingungen</h3>\n <p>Für wen ist die Förderung?\n  <br>\n  Das Angebot richtet sich an</p>\n <ul>\n  <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n  <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n   <br>\n   Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n </ul>\n <p>Was wir fördern\n  <br>\n  Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n <p>Förderfähige Kosten</p>\n <ul>\n  <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n   <br>\n   Verwaltungsfachkräfte</li>\n  <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n  <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n  <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n   <br>\n   der Gesamtkosten des Förderantrags)</li>\n  <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n </ul>\n <p>Finanzierung und Laufzeit</p>\n <ul>\n  <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n  <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n  <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n   <ul>\n    <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n    <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n    <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n   </ul></li>\n  <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n </ul>\n <p>Folgende Förderziele stehen im Mittelpunkt:</p>\n <ul>\n  <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n   <br>\n   Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n  <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n   <br>\n   Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n  <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n   <br>\n   Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n  <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n   <br>\n   Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n  <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n   <br>\n   Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n </ul>\n</div>\n<div>\n <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n <p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n <p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>\n</div>\n<div>\n <h3>Weitere Informationen</h3>\n <ul>\n  <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n  <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt. Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert. Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027. Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick".
+_:n3-166849 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166850;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n <br>\n Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n <br>\n Für eine inklusive Arbeitswelt.</p>";
+    <https://html.spec.whatwg.org/#innerText> "Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt.".
+_:n3-166850 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.";
+    rdf:_2 _:n3-166851;
+    rdf:_3 "Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.";
+    rdf:_4 _:n3-166852;
+    rdf:_5 "Für eine inklusive Arbeitswelt.";
+    <https://html.spec.whatwg.org/#innerHTML> "Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag.\n<br>\nSie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung.\n<br>\nFür eine inklusive Arbeitswelt.";
+    <https://html.spec.whatwg.org/#innerText> "Ein Platz auf dem allgemeinen Arbeitsmarkt bedeutet gleichberechtigte Teilhabe. Arbeit auf Augenhöhe. Und neue Perspektiven. Deshalb fördern wir Inklusionsunternehmen und Zuverdienstbetriebe. Sie schaffen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstplätze auf dem allgemeinen Arbeitsmarkt. Menschen mit Behinderung finden passende Jobs. Und können sich beruflich weiterentwickeln. Inklusionsunternehmen bieten individuell angepasste Unterstützung im Arbeitsalltag. Sie begleiten ihre Mitarbeitenden aktiv bei der Ausbildung und Qualifizierung. Für eine inklusive Arbeitswelt.".
+_:n3-166851 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166852 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166853 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166854;
+    rdf:_10 _:n3-166855;
+    rdf:_2 _:n3-166866;
+    rdf:_3 _:n3-166868;
+    rdf:_4 _:n3-166874;
+    rdf:_5 _:n3-166876;
+    rdf:_6 _:n3-166877;
+    rdf:_7 _:n3-166885;
+    rdf:_8 _:n3-166886;
+    rdf:_9 _:n3-166895;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Zielgruppen/Bedingungen</h3>\n<p>Für wen ist die Förderung?\n <br>\n Das Angebot richtet sich an</p>\n<ul>\n <li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n <li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n  <br>\n  Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>\n</ul>\n<p>Was wir fördern\n <br>\n Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.</p>\n<p>Förderfähige Kosten</p>\n<ul>\n <li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n  <br>\n  Verwaltungsfachkräfte</li>\n <li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n <li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n <li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n  <br>\n  der Gesamtkosten des Förderantrags)</li>\n <li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>\n</ul>\n<p>Finanzierung und Laufzeit</p>\n<ul>\n <li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n <li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n <li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n  <ul>\n   <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n   <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n   <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n  </ul></li>\n <li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>\n</ul>\n<p>Folgende Förderziele stehen im Mittelpunkt:</p>\n<ul>\n <li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n  <br>\n  Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n <li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n  <br>\n  Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n <li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n  <br>\n  Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n <li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n  <br>\n  Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n <li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n  <br>\n  Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen Für wen ist die Förderung? Das Angebot richtet sich an Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt. Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte. Förderfähige Kosten Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit Finanzierung und Laufzeit Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel Folgende Förderziele stehen im Mittelpunkt: Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.".
+_:n3-166854 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen".
+_:n3-166855 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166856;
+    rdf:_2 _:n3-166858;
+    rdf:_3 _:n3-166860;
+    rdf:_4 _:n3-166862;
+    rdf:_5 _:n3-166864;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e27ec1c7d2e2298a40befc721e622a88b\">Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n <br>\n Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.</li>\n<li data-list-item-id=\"eabff4c3687e545ffaf1558183e6f5fda\">Qualität und Passgenauigkeit der Arbeitsplätze:\n <br>\n Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.</li>\n<li data-list-item-id=\"eedd2682ed2e46358a86944a537f2f676\">Teilhabe und Lebensqualität:\n <br>\n Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.</li>\n<li data-list-item-id=\"e4e464879ea36dd96927d590c8e2e0d5a\">Übergänge in den allgemeinen Arbeitsmarkt:\n <br>\n Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.</li>\n<li data-list-item-id=\"e2ad06156b14826e71105c67b1dcfb733\">Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n <br>\n Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;</li>";
+    <https://html.spec.whatwg.org/#innerText> "Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt. Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur. Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven. Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung. Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.".
+_:n3-166856 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:";
+    rdf:_2 _:n3-166857;
+    rdf:_3 "Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.";
+    <https://html.spec.whatwg.org/#innerHTML> "Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten:\n<br>\nEs entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.";
+    <https://html.spec.whatwg.org/#innerText> "Schaffung sozialversicherungspflichtiger Arbeitsplätze und Zuverdienstmöglichkeiten: Es entstehen sozialversicherungspflichtige Arbeitsplätze und Zuverdienstmöglichkeiten für die Zielgruppe auf dem allgemeinen Arbeitsmarkt.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e27ec1c7d2e2298a40befc721e622a88b".
+_:n3-166857 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166858 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Qualität und Passgenauigkeit der Arbeitsplätze:";
+    rdf:_2 _:n3-166859;
+    rdf:_3 "Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.";
+    <https://html.spec.whatwg.org/#innerHTML> "Qualität und Passgenauigkeit der Arbeitsplätze:\n<br>\nDie Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.";
+    <https://html.spec.whatwg.org/#innerText> "Qualität und Passgenauigkeit der Arbeitsplätze: Die Arbeitsplätze sind individuell angepasst. Sie bieten eine hohe Teilhabequalität und faire Arbeitsbedingungen in einer inklusiven Firmenkultur.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eabff4c3687e545ffaf1558183e6f5fda".
+_:n3-166859 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166860 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Teilhabe und Lebensqualität:";
+    rdf:_2 _:n3-166861;
+    rdf:_3 "Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.";
+    <https://html.spec.whatwg.org/#innerHTML> "Teilhabe und Lebensqualität:\n<br>\nDie Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.";
+    <https://html.spec.whatwg.org/#innerText> "Teilhabe und Lebensqualität: Die Arbeit in Inklusionsunternehmen und die Beschäftigung in Zuverdienstbetrieben stärken das Selbstwertgefühl, die soziale Teilhabe und die Lebensqualität der Zielgruppe. Sie schafft verlässliche Strukturen und eröffnet Entwicklungsperspektiven.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eedd2682ed2e46358a86944a537f2f676".
+_:n3-166861 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166862 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Übergänge in den allgemeinen Arbeitsmarkt:";
+    rdf:_2 _:n3-166863;
+    rdf:_3 "Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.";
+    <https://html.spec.whatwg.org/#innerHTML> "Übergänge in den allgemeinen Arbeitsmarkt:\n<br>\nMehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.";
+    <https://html.spec.whatwg.org/#innerText> "Übergänge in den allgemeinen Arbeitsmarkt: Mehr Menschen mit Behinderung wechseln von der Schule oder Werkstatt in eine betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e4e464879ea36dd96927d590c8e2e0d5a".
+_:n3-166863 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166864 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Nachhaltigkeit und wirtschaftliche Tragfähigkeit:";
+    rdf:_2 _:n3-166865;
+    rdf:_3 "Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "Nachhaltigkeit und wirtschaftliche Tragfähigkeit:\n<br>\nInklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Nachhaltigkeit und wirtschaftliche Tragfähigkeit: Inklusionsunternehmen und Zuverdienstbetriebe sind auf eine nachhaltige wirtschaftliche Entwicklung ausgerichtet. So werden langfristige Beschäftigungsmöglichkeiten und berufliche Inklusion dauerhaft gesichert.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e2ad06156b14826e71105c67b1dcfb733".
+_:n3-166865 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166866 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Für wen ist die Förderung?";
+    rdf:_2 _:n3-166867;
+    rdf:_3 "Das Angebot richtet sich an";
+    <https://html.spec.whatwg.org/#innerHTML> "Für wen ist die Förderung?\n<br>\nDas Angebot richtet sich an";
+    <https://html.spec.whatwg.org/#innerText> "Für wen ist die Förderung? Das Angebot richtet sich an".
+_:n3-166867 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166868 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166869;
+    rdf:_2 _:n3-166871;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"edd1828da485b9e5a560236100e48e827\"><strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.</li>\n<li data-list-item-id=\"e632deec9b43c0248bd26b4ceb9846d30\"><strong>Zuverdienstbetriebe</strong>:&nbsp;\n <br>\n Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;</li>";
+    <https://html.spec.whatwg.org/#innerText> "Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können. Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.".
+_:n3-166869 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-166870;
+    rdf:_2 ": schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.";
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Inklusionsunternehmen</strong>: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.";
+    <https://html.spec.whatwg.org/#innerText> "Inklusionsunternehmen: schwerbehinderte Menschen, die in Inklusionsunternehmen (Paragraf 215 SGB IX) arbeiten können.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "edd1828da485b9e5a560236100e48e827".
+_:n3-166870 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Inklusionsunternehmen";
+    <https://html.spec.whatwg.org/#innerHTML> "Inklusionsunternehmen";
+    <https://html.spec.whatwg.org/#innerText> "Inklusionsunternehmen".
+_:n3-166871 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-166872;
+    rdf:_2 ":&nbsp;";
+    rdf:_3 _:n3-166873;
+    rdf:_4 "Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Zuverdienstbetriebe</strong>:&nbsp;\n<br>\nLeistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Zuverdienstbetriebe: Leistungsberechtigte nach SGB XII. Personen mit psychischen Beeinträchtigungen, die im Sinne des Paragraphen 2 SGB IX voll erwerbsgemindert sind. Und die Erwerbsminderung und/oder Grundsicherung beziehen. Menschen mit psychischen Beeinträchtigungen (chronisch Kranke), die voll erwerbsgemindert sind. Sie beziehen Grundsicherung und wollen nicht (oder vorerst nicht) in eine Werkstatt für behinderte Menschen (WfbM) wechseln. Oder ihr Status ist noch ungeklärt. Personen, die Arbeitslosengeld II beziehen und im Sinne des Paragraphen 16 SGB II psychisch erkrankt oder nur eingeschränkt belastbar sind. Ziel ist die Hinführung zu Maßnahmen der beruflichen Rehabilitation bzw. der (Wieder‑) Eingliederung in den allgemeinen Arbeitsmarkt.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e632deec9b43c0248bd26b4ceb9846d30".
+_:n3-166872 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Zuverdienstbetriebe";
+    <https://html.spec.whatwg.org/#innerHTML> "Zuverdienstbetriebe";
+    <https://html.spec.whatwg.org/#innerText> "Zuverdienstbetriebe".
+_:n3-166873 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166874 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Was wir fördern";
+    rdf:_2 _:n3-166875;
+    rdf:_3 "Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.";
+    <https://html.spec.whatwg.org/#innerHTML> "Was wir fördern\n<br>\nWir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.";
+    <https://html.spec.whatwg.org/#innerText> "Was wir fördern Wir fördern den Aufbau neuer Inklusionsunternehmen und Zuverdienstbetriebe. Und die Erweiterung durch neue Geschäftsfelder oder Standorte.".
+_:n3-166875 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166876 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderfähige Kosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten".
+_:n3-166877 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166878;
+    rdf:_2 _:n3-166880;
+    rdf:_3 _:n3-166881;
+    rdf:_4 _:n3-166882;
+    rdf:_5 _:n3-166884;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"ecfa050353ed57e625d9fba2459666480\">Personalkosten für Leitungs- oder Koordinierungs- und\n <br>\n Verwaltungsfachkräfte</li>\n<li data-list-item-id=\"e299ddea7e32484e6efcae0b46f1216e9\">Honorarkosten</li>\n<li data-list-item-id=\"ee8356559ffe96b37b098e85c9e067b26\">Sachkosten</li>\n<li data-list-item-id=\"edfe5e9624d139ca2a2a722e490985f79\">Investitionen (projektbezogen bis maximal 10 Prozent\n <br>\n der Gesamtkosten des Förderantrags)</li>\n<li data-list-item-id=\"e77c180d6ad85b053e22107da08e6f102\">Kosten zur Herstellung der Barrierefreiheit</li>";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte Honorarkosten Sachkosten Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags) Kosten zur Herstellung der Barrierefreiheit".
+_:n3-166878 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Personalkosten für Leitungs- oder Koordinierungs- und";
+    rdf:_2 _:n3-166879;
+    rdf:_3 "Verwaltungsfachkräfte";
+    <https://html.spec.whatwg.org/#innerHTML> "Personalkosten für Leitungs- oder Koordinierungs- und\n<br>\nVerwaltungsfachkräfte";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten für Leitungs- oder Koordinierungs- und Verwaltungsfachkräfte";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ecfa050353ed57e625d9fba2459666480".
+_:n3-166879 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166880 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e299ddea7e32484e6efcae0b46f1216e9".
+_:n3-166881 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee8356559ffe96b37b098e85c9e067b26".
+_:n3-166882 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Investitionen (projektbezogen bis maximal 10 Prozent";
+    rdf:_2 _:n3-166883;
+    rdf:_3 "der Gesamtkosten des Förderantrags)";
+    <https://html.spec.whatwg.org/#innerHTML> "Investitionen (projektbezogen bis maximal 10 Prozent\n<br>\nder Gesamtkosten des Förderantrags)";
+    <https://html.spec.whatwg.org/#innerText> "Investitionen (projektbezogen bis maximal 10 Prozent der Gesamtkosten des Förderantrags)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "edfe5e9624d139ca2a2a722e490985f79".
+_:n3-166883 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-166884 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kosten zur Herstellung der Barrierefreiheit";
+    <https://html.spec.whatwg.org/#innerHTML> "Kosten zur Herstellung der Barrierefreiheit";
+    <https://html.spec.whatwg.org/#innerText> "Kosten zur Herstellung der Barrierefreiheit";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e77c180d6ad85b053e22107da08e6f102".
+_:n3-166885 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Finanzierung und Laufzeit";
+    <https://html.spec.whatwg.org/#innerHTML> "Finanzierung und Laufzeit";
+    <https://html.spec.whatwg.org/#innerText> "Finanzierung und Laufzeit".
+_:n3-166886 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166887;
+    rdf:_2 _:n3-166888;
+    rdf:_3 _:n3-166889;
+    rdf:_4 _:n3-166894;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"ec033f36dc2c243fd22b418ae53a55fd3\">Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro</li>\n<li data-list-item-id=\"ed351e468b5184395652904108eacbc0a\">Laufzeit bis zu 48 Monate</li>\n<li data-list-item-id=\"ef46a9d77eea1c86647af2f95799db1e6\">Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n <ul>\n  <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n  <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n  <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n </ul></li>\n<li data-list-item-id=\"eb001d0e9e9be5d1f47b17a133c3828ed\">Öffentliche Mittel</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro Laufzeit bis zu 48 Monate Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten Öffentliche Mittel".
+_:n3-166887 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro";
+    <https://html.spec.whatwg.org/#innerHTML> "Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro";
+    <https://html.spec.whatwg.org/#innerText> "Bis zu 90 Prozent der förderfähigen Kosten, maximal 300.000 Euro";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ec033f36dc2c243fd22b418ae53a55fd3".
+_:n3-166888 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Laufzeit bis zu 48 Monate";
+    <https://html.spec.whatwg.org/#innerHTML> "Laufzeit bis zu 48 Monate";
+    <https://html.spec.whatwg.org/#innerText> "Laufzeit bis zu 48 Monate";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ed351e468b5184395652904108eacbc0a".
+_:n3-166889 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:";
+    rdf:_2 _:n3-166890;
+    <https://html.spec.whatwg.org/#innerHTML> "Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten:\n<ul>\n <li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n <li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n <li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel von mindestens 10 Prozent der förderfähigen Kosten: Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ef46a9d77eea1c86647af2f95799db1e6".
+_:n3-166890 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166891;
+    rdf:_2 _:n3-166892;
+    rdf:_3 _:n3-166893;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e4b4ec5b42dbc607ae0a0ed2d75a6e023\">Bare Mittel</li>\n<li data-list-item-id=\"e145de8486ab80183bcf13ae7452e4340\">Spenden</li>\n<li data-list-item-id=\"e9901a528b21fe95c0523a32aae0e493e\">Individuelle Zuschüsse für Personalkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bare Mittel Spenden Individuelle Zuschüsse für Personalkosten".
+_:n3-166891 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bare Mittel";
+    <https://html.spec.whatwg.org/#innerHTML> "Bare Mittel";
+    <https://html.spec.whatwg.org/#innerText> "Bare Mittel";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e4b4ec5b42dbc607ae0a0ed2d75a6e023".
+_:n3-166892 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Spenden";
+    <https://html.spec.whatwg.org/#innerHTML> "Spenden";
+    <https://html.spec.whatwg.org/#innerText> "Spenden";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e145de8486ab80183bcf13ae7452e4340".
+_:n3-166893 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Individuelle Zuschüsse für Personalkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Individuelle Zuschüsse für Personalkosten";
+    <https://html.spec.whatwg.org/#innerText> "Individuelle Zuschüsse für Personalkosten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e9901a528b21fe95c0523a32aae0e493e".
+_:n3-166894 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Öffentliche Mittel";
+    <https://html.spec.whatwg.org/#innerHTML> "Öffentliche Mittel";
+    <https://html.spec.whatwg.org/#innerText> "Öffentliche Mittel";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eb001d0e9e9be5d1f47b17a133c3828ed".
+_:n3-166895 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Folgende Förderziele stehen im Mittelpunkt:";
+    <https://html.spec.whatwg.org/#innerHTML> "Folgende Förderziele stehen im Mittelpunkt:";
+    <https://html.spec.whatwg.org/#innerText> "Folgende Förderziele stehen im Mittelpunkt:".
+_:n3-166896 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166897;
+    rdf:_2 _:n3-166898;
+    rdf:_3 _:n3-166899;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Hinweise zur Antragstellung/Bewerbung</h3>\n<p>Die Antragstellung ist während der Antragszyklen im Förderportal möglich.</p>\n<p>Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;</p>";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung Die Antragstellung ist während der Antragszyklen im Förderportal möglich. Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027.".
+_:n3-166897 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerHTML> "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung".
+_:n3-166898 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die Antragstellung ist während der Antragszyklen im Förderportal möglich.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die Antragstellung ist während der Antragszyklen im Förderportal möglich.";
+    <https://html.spec.whatwg.org/#innerText> "Die Antragstellung ist während der Antragszyklen im Förderportal möglich.".
+_:n3-166899 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am ";
+    rdf:_2 _:n3-166900;
+    rdf:_3 ". Die nächsten beiden folgen ab ";
+    rdf:_4 _:n3-166901;
+    rdf:_5 "und ab ";
+    rdf:_6 _:n3-166902;
+    rdf:_7 ".&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am <strong>01. September 2026</strong>. Die nächsten beiden folgen ab <strong>01. Januar 2027 </strong>und ab <strong>01. Mai 2027</strong>.&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Jeder Zyklus beginnt mit einer Antragsphase. Während dieser kannst du deinen Antrag bei uns einreichen. Dafür hast du sechs Wochen Zeit. Die erste Antragsphase beginnt am 01. September 2026. Die nächsten beiden folgen ab 01. Januar 2027 und ab 01. Mai 2027.".
+_:n3-166900 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "01. September 2026";
+    <https://html.spec.whatwg.org/#innerHTML> "01. September 2026";
+    <https://html.spec.whatwg.org/#innerText> "01. September 2026".
+_:n3-166901 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "01. Januar 2027 ";
+    <https://html.spec.whatwg.org/#innerHTML> "01. Januar 2027";
+    <https://html.spec.whatwg.org/#innerText> "01. Januar 2027".
+_:n3-166902 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "01. Mai 2027";
+    <https://html.spec.whatwg.org/#innerHTML> "01. Mai 2027";
+    <https://html.spec.whatwg.org/#innerText> "01. Mai 2027".
+_:n3-166903 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166904;
+    rdf:_2 _:n3-166905;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Weitere Informationen</h3>\n<ul>\n <li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n <li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen Link zur Förderung Förderbedingungen auf einen Blick".
+_:n3-166904 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen".
+_:n3-166905 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166906;
+    rdf:_2 _:n3-166908;
+    <https://html.spec.whatwg.org/#innerHTML> "<li><a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n<li><a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a></li>";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung Förderbedingungen auf einen Blick".
+_:n3-166906 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-166907;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a>";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung".
+_:n3-166907 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Link zur Förderung";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Link zur Förderung";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.aktion-mensch.de/foerderung/foerderangebote/anschubfoerderung-arbeit";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166908 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-166909;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Förderbedingungen auf einen Blick</a>";
+    <https://html.spec.whatwg.org/#innerText> "Förderbedingungen auf einen Blick".
+_:n3-166909 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderbedingungen auf einen Blick";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderbedingungen auf einen Blick";
+    <https://html.spec.whatwg.org/#innerText> "Förderbedingungen auf einen Blick";
+    <http://www.w3.org/1999/xhtml#href> "https://antrag.aktion-mensch.de/dokument/dc59dc98-9f99-4b87-95e8-5178e2bbc0ae";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166910 a <http://www.w3.org/1999/xhtml#aside>;
+    rdf:_1 _:n3-166911;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"prose text-lg space-y-4\">\n <div>\n  <div class=\"font-bold\">Regionen:</div>\n  <div>Bundesweit</div>\n </div>\n <div>\n  <div class=\"font-bold\">Engagementbereiche:</div>\n  <div>\n   <ul>\n    <li>Soziales</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Förderfähige Kosten:</div>\n  <div>\n   <ul>\n    <li>Bau- und Investkosten</li>\n    <li>Honorarkosten</li>\n    <li>Personalkosten</li>\n    <li>Sachkosten</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Max. Fördersumme:</div>\n  <div>300.000€</div>\n </div>\n <div>\n  <div class=\"font-bold\">Eigenmittel benötigt:</div>\n  <div>Ja</div>\n </div>\n <div>\n  <div class=\"font-bold\">Bewerbungsfrist:</div>\n  <div class=\"mb-1\">\n   <ul>\n    <li>15. Februar 2027</li>\n    <li>15. Juni 2027</li>\n   </ul>\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027".
+_:n3-166911 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166912;
+    rdf:_2 _:n3-166915;
+    rdf:_3 _:n3-166920;
+    rdf:_4 _:n3-166928;
+    rdf:_5 _:n3-166931;
+    rdf:_6 _:n3-166934;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <div class=\"font-bold\">Regionen:</div>\n <div>Bundesweit</div>\n</div>\n<div>\n <div class=\"font-bold\">Engagementbereiche:</div>\n <div>\n  <ul>\n   <li>Soziales</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Förderfähige Kosten:</div>\n <div>\n  <ul>\n   <li>Bau- und Investkosten</li>\n   <li>Honorarkosten</li>\n   <li>Personalkosten</li>\n   <li>Sachkosten</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Max. Fördersumme:</div>\n <div>300.000€</div>\n</div>\n<div>\n <div class=\"font-bold\">Eigenmittel benötigt:</div>\n <div>Ja</div>\n</div>\n<div>\n <div class=\"font-bold\">Bewerbungsfrist:</div>\n <div class=\"mb-1\">\n  <ul>\n   <li>15. Februar 2027</li>\n   <li>15. Juni 2027</li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Soziales Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 300.000€ Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Februar 2027 15. Juni 2027".
+_:n3-166912 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166913;
+    rdf:_2 _:n3-166914;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Regionen:</div>\n<div>Bundesweit</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit".
+_:n3-166913 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Regionen:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Regionen:";
+    <https://html.spec.whatwg.org/#innerText> "Regionen:".
+_:n3-166914 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bundesweit";
+    <https://html.spec.whatwg.org/#innerHTML> "Bundesweit";
+    <https://html.spec.whatwg.org/#innerText> "Bundesweit".
+_:n3-166915 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166916;
+    rdf:_2 _:n3-166917;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Engagementbereiche:</div>\n<div>\n <ul>\n  <li>Soziales</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche: Soziales".
+_:n3-166916 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Engagementbereiche:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagementbereiche:";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche:".
+_:n3-166917 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166918;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Soziales</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Soziales".
+_:n3-166918 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166919;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Soziales</li>";
+    <https://html.spec.whatwg.org/#innerText> "Soziales".
+_:n3-166919 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Soziales";
+    <https://html.spec.whatwg.org/#innerHTML> "Soziales";
+    <https://html.spec.whatwg.org/#innerText> "Soziales".
+_:n3-166920 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166921;
+    rdf:_2 _:n3-166922;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Förderfähige Kosten:</div>\n<div>\n <ul>\n  <li>Bau- und Investkosten</li>\n  <li>Honorarkosten</li>\n  <li>Personalkosten</li>\n  <li>Sachkosten</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten: Bau- und Investkosten Honorarkosten Personalkosten Sachkosten".
+_:n3-166921 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Förderfähige Kosten:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten:";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten:".
+_:n3-166922 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166923;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Bau- und Investkosten</li>\n <li>Honorarkosten</li>\n <li>Personalkosten</li>\n <li>Sachkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten Honorarkosten Personalkosten Sachkosten".
+_:n3-166923 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166924;
+    rdf:_2 _:n3-166925;
+    rdf:_3 _:n3-166926;
+    rdf:_4 _:n3-166927;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Bau- und Investkosten</li>\n<li>Honorarkosten</li>\n<li>Personalkosten</li>\n<li>Sachkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten Honorarkosten Personalkosten Sachkosten".
+_:n3-166924 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bau- und Investkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Bau- und Investkosten";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten".
+_:n3-166925 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten".
+_:n3-166926 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Personalkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Personalkosten";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten".
+_:n3-166927 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten".
+_:n3-166928 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166929;
+    rdf:_2 _:n3-166930;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Max. Fördersumme:</div>\n<div>300.000€</div>";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme: 300.000€".
+_:n3-166929 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Max. Fördersumme:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Max. Fördersumme:";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme:".
+_:n3-166930 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "300.000€";
+    <https://html.spec.whatwg.org/#innerHTML> "300.000€";
+    <https://html.spec.whatwg.org/#innerText> "300.000€".
+_:n3-166931 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166932;
+    rdf:_2 _:n3-166933;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Eigenmittel benötigt:</div>\n<div>Ja</div>";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt: Ja".
+_:n3-166932 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Eigenmittel benötigt:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Eigenmittel benötigt:";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt:".
+_:n3-166933 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Ja";
+    <https://html.spec.whatwg.org/#innerHTML> "Ja";
+    <https://html.spec.whatwg.org/#innerText> "Ja".
+_:n3-166934 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166935;
+    rdf:_2 _:n3-166936;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Bewerbungsfrist:</div>\n<div class=\"mb-1\">\n <ul>\n  <li>15. Februar 2027</li>\n  <li>15. Juni 2027</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist: 15. Februar 2027 15. Juni 2027".
+_:n3-166935 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bewerbungsfrist:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Bewerbungsfrist:";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist:".
+_:n3-166936 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166937;
+    <http://www.w3.org/1999/xhtml#class> "mb-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>15. Februar 2027</li>\n <li>15. Juni 2027</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "15. Februar 2027 15. Juni 2027".
+_:n3-166937 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-166938;
+    rdf:_2 _:n3-166939;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>15. Februar 2027</li>\n<li>15. Juni 2027</li>";
+    <https://html.spec.whatwg.org/#innerText> "15. Februar 2027 15. Juni 2027".
+_:n3-166938 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "15. Februar 2027";
+    <https://html.spec.whatwg.org/#innerHTML> "15. Februar 2027";
+    <https://html.spec.whatwg.org/#innerText> "15. Februar 2027".
+_:n3-166939 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "15. Juni 2027";
+    <https://html.spec.whatwg.org/#innerHTML> "15. Juni 2027";
+    <https://html.spec.whatwg.org/#innerText> "15. Juni 2027".
+_:n3-166940 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166941;
+    <http://www.w3.org/1999/xhtml#class> "px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n <div class=\"grow\">\n  <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n  <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n   <div>\n    <h3 class=\"font-bold\">E-Mail</h3>\n    <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Webseite</h3>\n    <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Telefon</h3>\n    <p>0228 20925555</p>\n   </div>\n  </div>\n </div>\n <div class=\"md:w-1/3\">\n  <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166941 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166942;
+    rdf:_2 _:n3-166957;
+    <http://www.w3.org/1999/xhtml#class> "space-y-4 text-lg md:flex flex-row gap-12";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grow\">\n <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n  <div>\n   <h3 class=\"font-bold\">E-Mail</h3>\n   <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Webseite</h3>\n   <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Telefon</h3>\n   <p>0228 20925555</p>\n  </div>\n </div>\n</div>\n<div class=\"md:w-1/3\">\n <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166942 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166943;
+    rdf:_2 _:n3-166945;
+    <http://www.w3.org/1999/xhtml#class> "grow";
+    <https://html.spec.whatwg.org/#innerHTML> "<h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a></h2>\n<div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n <div>\n  <h3 class=\"font-bold\">E-Mail</h3>\n  <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Webseite</h3>\n  <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Telefon</h3>\n  <p>0228 20925555</p>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Aktion Mensch e.V. E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166943 a <http://www.w3.org/1999/xhtml#h2>;
+    rdf:_1 _:n3-166944;
+    <http://www.w3.org/1999/xhtml#class> "mb-8 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v\" class=\"link\">Aktion Mensch e.V.</a>";
+    <https://html.spec.whatwg.org/#innerText> "Aktion Mensch e.V.".
+_:n3-166944 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Aktion Mensch e.V.";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Aktion Mensch e.V.";
+    <https://html.spec.whatwg.org/#innerText> "Aktion Mensch e.V.";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/institutionen/21080-aktion-mensch-e-v".
+_:n3-166945 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166946;
+    rdf:_2 _:n3-166950;
+    rdf:_3 _:n3-166954;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <h3 class=\"font-bold\">E-Mail</h3>\n <p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Webseite</h3>\n <p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Telefon</h3>\n <p>0228 20925555</p>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail foerderung@aktion-mensch.de Webseite www.aktion-mensch.de/ Telefon 0228 20925555".
+_:n3-166946 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166947;
+    rdf:_2 _:n3-166948;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">E-Mail</h3>\n<p><a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail foerderung@aktion-mensch.de".
+_:n3-166947 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "E-Mail";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "E-Mail";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail".
+_:n3-166948 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-166949;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"mailto:foerderung@aktion-mensch.de\">foerderung@aktion-mensch.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "foerderung@aktion-mensch.de".
+_:n3-166949 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "foerderung@aktion-mensch.de";
+    <https://html.spec.whatwg.org/#innerHTML> "foerderung@aktion-mensch.de";
+    <https://html.spec.whatwg.org/#innerText> "foerderung@aktion-mensch.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:foerderung@aktion-mensch.de".
+_:n3-166950 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166951;
+    rdf:_2 _:n3-166952;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Webseite</h3>\n<p><a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Webseite www.aktion-mensch.de/".
+_:n3-166951 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Webseite";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Webseite";
+    <https://html.spec.whatwg.org/#innerText> "Webseite".
+_:n3-166952 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-166953;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.aktion-mensch.de/\" target=\"_blank\">www.aktion-mensch.de/</a>";
+    <https://html.spec.whatwg.org/#innerText> "www.aktion-mensch.de/".
+_:n3-166953 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "www.aktion-mensch.de/";
+    <https://html.spec.whatwg.org/#innerHTML> "www.aktion-mensch.de/";
+    <https://html.spec.whatwg.org/#innerText> "www.aktion-mensch.de/";
+    <http://www.w3.org/1999/xhtml#href> "https://www.aktion-mensch.de/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-166954 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166955;
+    rdf:_2 _:n3-166956;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Telefon</h3>\n<p>0228 20925555</p>";
+    <https://html.spec.whatwg.org/#innerText> "Telefon 0228 20925555".
+_:n3-166955 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Telefon";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Telefon";
+    <https://html.spec.whatwg.org/#innerText> "Telefon".
+_:n3-166956 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "0228 20925555";
+    <https://html.spec.whatwg.org/#innerHTML> "0228 20925555";
+    <https://html.spec.whatwg.org/#innerText> "0228 20925555".
+_:n3-166957 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166958;
+    <http://www.w3.org/1999/xhtml#class> "md:w-1/3";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png\" width=\"800\" height=\"483\">".
+_:n3-166958 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-full max-w-[360px] mx-auto";
+    <http://www.w3.org/1999/xhtml#height> "483";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcLzhlMWR3cXdrRkdhbnVKOHhDbXlKLnBuZyJ9_frontify_Nmg4dfqCtcBim0q8ok9S6bKtA9eo9JpPPxGbxs55EUQ.png";
+    <http://www.w3.org/1999/xhtml#width> "800".
+_:n3-166959 a <http://www.w3.org/1999/xhtml#footer>;
+    rdf:_1 _:n3-166960;
+    <http://www.w3.org/1999/xhtml#class> "container mt-24";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n <nav class=\"flex flex-row flex-wrap -mx-1\">\n  <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n  <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n </nav>\n <div class=\"max-w-[240px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-166960 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166961;
+    rdf:_2 _:n3-166965;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row flex-wrap -mx-1\">\n <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n</nav>\n<div class=\"max-w-[240px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-166961 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-166962;
+    rdf:_2 _:n3-166963;
+    rdf:_3 _:n3-166964;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap -mx-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<p class=\"mr-6 p-1 opacity-70\">©2026</p>\n<a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-166962 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "©2026";
+    <http://www.w3.org/1999/xhtml#class> "mr-6 p-1 opacity-70";
+    <https://html.spec.whatwg.org/#innerHTML> "©2026";
+    <https://html.spec.whatwg.org/#innerText> "©2026".
+_:n3-166963 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Impressum";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Impressum";
+    <https://html.spec.whatwg.org/#innerText> "Impressum";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/impressum".
+_:n3-166964 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Datenschutzerklärung";
+    <https://html.spec.whatwg.org/#innerText> "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/".
+_:n3-166965 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-166966;
+    <http://www.w3.org/1999/xhtml#class> "max-w-[240px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">".
+_:n3-166966 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300".
+_:n3-166967 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n";
+    <https://html.spec.whatwg.org/#innerHTML> "var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();".
+_:n3-166968 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben";
+    <http://www.w3.org/1999/xhtml#rel> "canonical".
+_:n3-166969 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben";
+    <http://www.w3.org/1999/xhtml#property> "og:url".
+_:n3-166970 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/arbeitsplaetze-in-inklusions-unternehmen-und-zuverdienst-betrieben";
+    <http://www.w3.org/1999/xhtml#name> "twitter:url".
+_:n3-166971 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "de";
+    <http://www.w3.org/1999/xhtml#property> "og:locale".
+_:n3-166972 a <http://www.w3.org/1999/xhtml#title>;
+    rdf:_1 "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerHTML> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerText> "Arbeitsplätze in Inklusions­unternehmen und Zuverdienst­betrieben  –  Förderdatenbank".
+_:n3-166973 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "description".
+_:n3-166974 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "width=device-width,initial-scale=1,viewport-fit=cover";
+    <http://www.w3.org/1999/xhtml#name> "viewport".

@@ -1,0 +1,60 @@
+# Target application profile: RDFS vocabulary and SHACL shapes. Only explicitly configured constraints are enforced.
+# Generated from config/federation.ttl.
+
+@prefix : <https://civic-data.de/pipeline#>.
+@prefix cdf: <https://civic-data.de/federated-directory#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix schema: <http://schema.org/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+
+# ---- schema:FundingScheme --------------------------------------------------
+
+schema:FundingScheme a rdfs:Class.
+
+:fundingOpportunitySchema a sh:NodeShape;
+    sh:property :t-deadline, :t-deadlineModel, :t-description, :t-eligibleApplicant, :t-funderLevel, :t-fundingArea, :t-fundingSubarea, :t-fundingType, :t-keywords, :t-legalCitation, :t-location, :t-name, :t-status, :t-url;
+    sh:targetClass schema:FundingScheme.
+
+:t-deadline a sh:PropertyShape;
+    sh:path schema:applicationDeadline.
+
+:t-deadlineModel a sh:PropertyShape;
+    sh:path cdf:deadlineModel.
+
+:t-description a sh:PropertyShape;
+    sh:path schema:description.
+
+:t-eligibleApplicant a sh:PropertyShape;
+    sh:path cdf:eligibleApplicant.
+
+:t-funderLevel a sh:PropertyShape;
+    sh:path cdf:funderLevel.
+
+:t-fundingArea a sh:PropertyShape;
+    sh:path cdf:fundingArea.
+
+:t-fundingSubarea a sh:PropertyShape;
+    sh:path cdf:fundingSubarea.
+
+:t-fundingType a sh:PropertyShape;
+    sh:path cdf:fundingType.
+
+:t-keywords a sh:PropertyShape;
+    sh:path schema:keywords.
+
+:t-legalCitation a sh:PropertyShape;
+    sh:path cdf:legalCitation.
+
+:t-location a sh:PropertyShape;
+    sh:path dct:spatial.
+
+:t-name a sh:PropertyShape;
+    sh:path schema:name.
+
+:t-status a sh:PropertyShape;
+    sh:path cdf:status.
+
+:t-url a sh:PropertyShape;
+    sh:path schema:url.

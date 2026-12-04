@@ -1,0 +1,882 @@
+@prefix xyz: <http://sparql.xyz/facade-x/data/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+_:n3-158133 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158134;
+    rdf:_10 _:n3-158135;
+    rdf:_11 _:n3-158136;
+    rdf:_12 _:n3-158137;
+    rdf:_13 _:n3-158138;
+    rdf:_14 _:n3-158139;
+    rdf:_15 _:n3-158140;
+    rdf:_16 _:n3-158141;
+    rdf:_17 _:n3-158142;
+    rdf:_18 _:n3-158143;
+    rdf:_19 _:n3-158144;
+    rdf:_2 _:n3-158145;
+    rdf:_20 _:n3-158146;
+    rdf:_21 _:n3-158147;
+    rdf:_22 _:n3-158148;
+    rdf:_23 _:n3-158165;
+    rdf:_24 _:n3-158170;
+    rdf:_25 _:n3-158288;
+    rdf:_26 _:n3-158296;
+    rdf:_3 _:n3-158297;
+    rdf:_4 _:n3-158298;
+    rdf:_5 _:n3-158299;
+    rdf:_6 _:n3-158300;
+    rdf:_7 _:n3-158301;
+    rdf:_8 _:n3-158302;
+    rdf:_9 _:n3-158303;
+    <http://www.w3.org/1999/xhtml#class> "cdp-record";
+    <http://www.w3.org/1999/xhtml#data-name> "aktiv-pro-klima";
+    <https://html.spec.whatwg.org/#innerHTML> "<meta charset=\"utf-8\">\n<link rel=\"home\" href=\"https://foerderdatenbank.d-s-e-e.de/\">\n<link rel=\"canonical\" href=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima\">\n<meta property=\"og:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima\">\n<meta name=\"twitter:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima\">\n<meta property=\"og:locale\" content=\"de\">\n<title>Aktiv pro Klima  –  Förderdatenbank</title>\n<meta name=\"description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Deutsche Stiftung für Engagement und Ehrenamt\">\n<meta property=\"og:title\" content=\"Aktiv pro Klima\">\n<meta property=\"og:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"twitter:title\" content=\"Aktiv pro Klima\">\n<meta name=\"twitter:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\">\n<script type=\"module\">!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();</script>\n<script type=\"module\" src=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js\" crossorigin onload=\"e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);\"></script>\n<link href=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css\" rel=\"stylesheet\"> \n<div class=\"container flex flex-row justify-end my-4\">\n <div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n  <nav class=\"flex flex-row my-2\">\n   <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n  </nav>\n  <div class=\"flex flex-row divide-x my-2\">\n   <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n  </div>\n </div>\n</div>\n<header class=\"container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default\">\n <a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n <p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>\n</header>\n<main class=\"my-8\">\n <nav class=\"container\">\n  <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n   <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Aktiv pro Klima</span>\n  </div>\n </nav>\n <article class=\"container\">\n  <div class=\"grid lg:grid-cols-3 gap-16\">\n   <div class=\"col-span-2 space-y-4\">\n    <header class=\"mb-8\">\n     <h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n     <p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>\n    </header>\n    <div class=\"prose text-lg mb-8 space-y-6\">\n     <div>\n      <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n      <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n      <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n       <br>\n       &nbsp;</p>\n      <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n       <br>\n       <br>\n       Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n     </div>\n     <div>\n      <h3>Zielgruppen/Bedingungen</h3>\n      <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n      <ul>\n       <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n       <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n       <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n       <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n       <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n      </ul>\n      <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n      <ul>\n       <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n       <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n       <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n       <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n      </ul>\n     </div>\n     <div>\n      <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n      <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n      <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n      <ol>\n       <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n       <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n       <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n       <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n       <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n       <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n       <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n       <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n      </ol>\n      <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n     </div>\n     <div>\n      <h3>Weitere Informationen</h3>\n      <ul>\n       <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n      </ul>\n     </div>\n    </div>\n   </div>\n   <aside>\n    <div class=\"mb-10 max-w-sm\">\n     <figure class=\"ml-auto max-w-[600px]\">\n      <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n     </figure>\n    </div>\n    <div class=\"prose text-lg space-y-4\">\n     <div>\n      <div class=\"font-bold\">Regionen:</div>\n      <div>\n       <ul>\n        <li>Niedersachsen</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Engagementbereiche:</div>\n      <div>\n       <ul>\n        <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Förderfähige Kosten:</div>\n      <div>\n       <ul>\n        <li>Bau- und Investkosten</li>\n        <li>Sachkosten</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Max. Fördersumme:</div>\n      <div>max. 1.500€</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Bewerbungsfrist:</div>\n      <div class=\"mb-1\">Fortlaufende Förderung</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n      <div>Nein</div>\n     </div>\n    </div>\n   </aside>\n  </div>\n  <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n   <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n    <div class=\"grow\">\n     <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n     <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n      <div>\n       <p>Goseriede 4,\n        <br>\n        30159 Hannover</p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">E-Mail</h3>\n       <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Webseite</h3>\n       <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Telefon</h3>\n       <p>0511 99987351</p>\n      </div>\n     </div>\n    </div>\n    <div class=\"md:w-1/3\">\n     <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">\n    </div>\n   </div>\n  </div>\n </article>\n</main>\n<footer class=\"container mt-24\">\n <div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n  <nav class=\"flex flex-row flex-wrap -mx-1\">\n   <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n   <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n  </nav>\n  <div class=\"max-w-[240px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n  </div>\n </div>\n</footer>\n<script>\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n</script>";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima  –  Förderdatenbank Newsletter X Facebook Instagram LinkedIn Zur Startseite Förderdatenbank der DSEE Förderdatenbank der DSEE>Aktiv pro Klima Aktiv pro Klima Gemeinsam für mehr Klimaschutz Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\" Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351 ©2026 Impressum Datenschutzerklärung".
+_:n3-158134 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#charset> "utf-8".
+_:n3-158135 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "strict-origin-when-cross-origin";
+    <http://www.w3.org/1999/xhtml#name> "referrer".
+_:n3-158136 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "website";
+    <http://www.w3.org/1999/xhtml#property> "og:type".
+_:n3-158137 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#property> "og:site_name".
+_:n3-158138 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Aktiv pro Klima";
+    <http://www.w3.org/1999/xhtml#property> "og:title".
+_:n3-158139 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#property> "og:description".
+_:n3-158140 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Aktiv pro Klima";
+    <http://www.w3.org/1999/xhtml#name> "twitter:title".
+_:n3-158141 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "twitter:description".
+_:n3-158142 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-32x32.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "32x32".
+_:n3-158143 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-16x16.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "16x16".
+_:n3-158144 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <https://html.spec.whatwg.org/#innerHTML> "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-158145 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/";
+    <http://www.w3.org/1999/xhtml#rel> "home".
+_:n3-158146 a <http://www.w3.org/1999/xhtml#script>;
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js";
+    <http://www.w3.org/1999/xhtml#crossorigin> "";
+    <http://www.w3.org/1999/xhtml#onload> "e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-158147 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css";
+    <http://www.w3.org/1999/xhtml#rel> "stylesheet".
+_:n3-158148 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158149;
+    <http://www.w3.org/1999/xhtml#class> "container flex flex-row justify-end my-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n <nav class=\"flex flex-row my-2\">\n  <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n </nav>\n <div class=\"flex flex-row divide-x my-2\">\n  <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-158149 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158150;
+    rdf:_2 _:n3-158152;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap items-center -mx-1 select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row my-2\">\n <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n</nav>\n<div class=\"flex flex-row divide-x my-2\">\n <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-158150 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-158151;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter".
+_:n3-158151 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Newsletter";
+    <http://www.w3.org/1999/xhtml#class> "block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/".
+_:n3-158152 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158153;
+    rdf:_2 _:n3-158156;
+    rdf:_3 _:n3-158159;
+    rdf:_4 _:n3-158162;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row divide-x my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>";
+    <https://html.spec.whatwg.org/#innerText> "X Facebook Instagram LinkedIn".
+_:n3-158153 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158154;
+    rdf:_2 _:n3-158155;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span>";
+    <https://html.spec.whatwg.org/#innerText> "X";
+    <http://www.w3.org/1999/xhtml#title> "X";
+    <http://www.w3.org/1999/xhtml#href> "https://x.com/d_s_e_e";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158154 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo X";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-158155 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "X";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "X";
+    <https://html.spec.whatwg.org/#innerText> "X".
+_:n3-158156 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158157;
+    rdf:_2 _:n3-158158;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span>";
+    <https://html.spec.whatwg.org/#innerText> "Facebook";
+    <http://www.w3.org/1999/xhtml#title> "Facebook";
+    <http://www.w3.org/1999/xhtml#href> "https://www.facebook.com/EngagementStiftung/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158157 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Facebook";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-158158 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Facebook";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Facebook";
+    <https://html.spec.whatwg.org/#innerText> "Facebook".
+_:n3-158159 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158160;
+    rdf:_2 _:n3-158161;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span>";
+    <https://html.spec.whatwg.org/#innerText> "Instagram";
+    <http://www.w3.org/1999/xhtml#title> "Instagram";
+    <http://www.w3.org/1999/xhtml#href> "https://www.instagram.com/engagement_und_ehrenamt/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158160 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Instagram";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-158161 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Instagram";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Instagram";
+    <https://html.spec.whatwg.org/#innerText> "Instagram".
+_:n3-158162 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158163;
+    rdf:_2 _:n3-158164;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span>";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#title> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#href> "https://www.linkedin.com/company/dsee/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158163 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo LinkedIn";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-158164 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "LinkedIn";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "LinkedIn";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn".
+_:n3-158165 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-158166;
+    rdf:_2 _:n3-158169;
+    <http://www.w3.org/1999/xhtml#class> "container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n<p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite Förderdatenbank der DSEE".
+_:n3-158166 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158167;
+    rdf:_2 _:n3-158168;
+    <http://www.w3.org/1999/xhtml#class> "block my-2 w-full max-w-md";
+    <https://html.spec.whatwg.org/#innerHTML> "<span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\">";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-158167 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Zur Startseite";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite".
+_:n3-158168 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300";
+    <http://www.w3.org/1999/xhtml#fetchpriority> "high".
+_:n3-158169 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "my-2 font-medium text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE".
+_:n3-158170 a <http://www.w3.org/1999/xhtml#main>;
+    rdf:_1 _:n3-158171;
+    rdf:_2 _:n3-158176;
+    <http://www.w3.org/1999/xhtml#class> "my-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"container\">\n <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n  <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Aktiv pro Klima</span>\n </div>\n</nav>\n<article class=\"container\">\n <div class=\"grid lg:grid-cols-3 gap-16\">\n  <div class=\"col-span-2 space-y-4\">\n   <header class=\"mb-8\">\n    <h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n    <p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>\n   </header>\n   <div class=\"prose text-lg mb-8 space-y-6\">\n    <div>\n     <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n     <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n     <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n      <br>\n      &nbsp;</p>\n     <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n      <br>\n      <br>\n      Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n    </div>\n    <div>\n     <h3>Zielgruppen/Bedingungen</h3>\n     <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n     <ul>\n      <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n      <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n      <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n      <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n      <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n     </ul>\n     <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n     <ul>\n      <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n      <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n      <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n      <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n     </ul>\n    </div>\n    <div>\n     <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n     <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n     <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n     <ol>\n      <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n      <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n      <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n      <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n      <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n      <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n      <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n      <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n     </ol>\n     <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n    </div>\n    <div>\n     <h3>Weitere Informationen</h3>\n     <ul>\n      <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n     </ul>\n    </div>\n   </div>\n  </div>\n  <aside>\n   <div class=\"mb-10 max-w-sm\">\n    <figure class=\"ml-auto max-w-[600px]\">\n     <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n    </figure>\n   </div>\n   <div class=\"prose text-lg space-y-4\">\n    <div>\n     <div class=\"font-bold\">Regionen:</div>\n     <div>\n      <ul>\n       <li>Niedersachsen</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Engagementbereiche:</div>\n     <div>\n      <ul>\n       <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Förderfähige Kosten:</div>\n     <div>\n      <ul>\n       <li>Bau- und Investkosten</li>\n       <li>Sachkosten</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Max. Fördersumme:</div>\n     <div>max. 1.500€</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Bewerbungsfrist:</div>\n     <div class=\"mb-1\">Fortlaufende Förderung</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n     <div>Nein</div>\n    </div>\n   </div>\n  </aside>\n </div>\n <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n  <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n   <div class=\"grow\">\n    <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n    <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n     <div>\n      <p>Goseriede 4,\n       <br>\n       30159 Hannover</p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">E-Mail</h3>\n      <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Webseite</h3>\n      <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Telefon</h3>\n      <p>0511 99987351</p>\n     </div>\n    </div>\n   </div>\n   <div class=\"md:w-1/3\">\n    <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">\n   </div>\n  </div>\n </div>\n</article>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Aktiv pro Klima Aktiv pro Klima Gemeinsam für mehr Klimaschutz Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\" Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158171 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-158172;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Aktiv pro Klima</span>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Aktiv pro Klima".
+_:n3-158172 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158173;
+    rdf:_2 _:n3-158174;
+    rdf:_3 _:n3-158175;
+    <http://www.w3.org/1999/xhtml#class> "my-8 py-3 border-t-2 border-gray select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Aktiv pro Klima</span>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Aktiv pro Klima".
+_:n3-158173 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-158174 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "&gt;";
+    <http://www.w3.org/1999/xhtml#class> "px-1 text-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "&gt;";
+    <https://html.spec.whatwg.org/#innerText> ">".
+_:n3-158175 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Aktiv pro Klima";
+    <https://html.spec.whatwg.org/#innerHTML> "Aktiv pro Klima";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima".
+_:n3-158176 a <http://www.w3.org/1999/xhtml#article>;
+    rdf:_1 _:n3-158177;
+    rdf:_2 _:n3-158266;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grid lg:grid-cols-3 gap-16\">\n <div class=\"col-span-2 space-y-4\">\n  <header class=\"mb-8\">\n   <h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n   <p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>\n  </header>\n  <div class=\"prose text-lg mb-8 space-y-6\">\n   <div>\n    <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n    <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n    <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n     <br>\n     &nbsp;</p>\n    <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n     <br>\n     <br>\n     Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n   </div>\n   <div>\n    <h3>Zielgruppen/Bedingungen</h3>\n    <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n    <ul>\n     <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n     <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n     <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n     <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n     <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n    </ul>\n    <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n    <ul>\n     <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n     <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n     <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n     <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n    </ul>\n   </div>\n   <div>\n    <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n    <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n    <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n    <ol>\n     <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n     <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n     <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n     <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n     <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n     <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n     <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n     <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n    </ol>\n    <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n   </div>\n   <div>\n    <h3>Weitere Informationen</h3>\n    <ul>\n     <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n    </ul>\n   </div>\n  </div>\n </div>\n <aside>\n  <div class=\"mb-10 max-w-sm\">\n   <figure class=\"ml-auto max-w-[600px]\">\n    <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n   </figure>\n  </div>\n  <div class=\"prose text-lg space-y-4\">\n   <div>\n    <div class=\"font-bold\">Regionen:</div>\n    <div>\n     <ul>\n      <li>Niedersachsen</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Engagementbereiche:</div>\n    <div>\n     <ul>\n      <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Förderfähige Kosten:</div>\n    <div>\n     <ul>\n      <li>Bau- und Investkosten</li>\n      <li>Sachkosten</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Max. Fördersumme:</div>\n    <div>max. 1.500€</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Bewerbungsfrist:</div>\n    <div class=\"mb-1\">Fortlaufende Förderung</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n    <div>Nein</div>\n   </div>\n  </div>\n </aside>\n</div>\n<div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n  <div class=\"grow\">\n   <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n   <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n    <div>\n     <p>Goseriede 4,\n      <br>\n      30159 Hannover</p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">E-Mail</h3>\n     <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Webseite</h3>\n     <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Telefon</h3>\n     <p>0511 99987351</p>\n    </div>\n   </div>\n  </div>\n  <div class=\"md:w-1/3\">\n   <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima Gemeinsam für mehr Klimaschutz Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\" Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158177 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158178;
+    rdf:_2 _:n3-158236;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-3 gap-16";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"col-span-2 space-y-4\">\n <header class=\"mb-8\">\n  <h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n  <p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>\n </header>\n <div class=\"prose text-lg mb-8 space-y-6\">\n  <div>\n   <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n   <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n   <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n    <br>\n    &nbsp;</p>\n   <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n    <br>\n    <br>\n    Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n  </div>\n  <div>\n   <h3>Zielgruppen/Bedingungen</h3>\n   <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n   <ul>\n    <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n    <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n    <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n    <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n    <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n   </ul>\n   <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n   <ul>\n    <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n    <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n    <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n    <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n   </ul>\n  </div>\n  <div>\n   <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n   <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n   <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n   <ol>\n    <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n    <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n    <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n    <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n    <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n    <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n    <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n    <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n   </ol>\n   <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n  </div>\n  <div>\n   <h3>Weitere Informationen</h3>\n   <ul>\n    <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n   </ul>\n  </div>\n </div>\n</div>\n<aside>\n <div class=\"mb-10 max-w-sm\">\n  <figure class=\"ml-auto max-w-[600px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n  </figure>\n </div>\n <div class=\"prose text-lg space-y-4\">\n  <div>\n   <div class=\"font-bold\">Regionen:</div>\n   <div>\n    <ul>\n     <li>Niedersachsen</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Engagementbereiche:</div>\n   <div>\n    <ul>\n     <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Förderfähige Kosten:</div>\n   <div>\n    <ul>\n     <li>Bau- und Investkosten</li>\n     <li>Sachkosten</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Max. Fördersumme:</div>\n   <div>max. 1.500€</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Bewerbungsfrist:</div>\n   <div class=\"mb-1\">Fortlaufende Förderung</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n   <div>Nein</div>\n  </div>\n </div>\n</aside>";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima Gemeinsam für mehr Klimaschutz Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\" Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein".
+_:n3-158178 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158179;
+    rdf:_2 _:n3-158182;
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<header class=\"mb-8\">\n <h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n <p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>\n</header>\n<div class=\"prose text-lg mb-8 space-y-6\">\n <div>\n  <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n  <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n  <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n   <br>\n   &nbsp;</p>\n  <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n   <br>\n   <br>\n   Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n </div>\n <div>\n  <h3>Zielgruppen/Bedingungen</h3>\n  <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n  <ul>\n   <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n   <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n   <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n   <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n   <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n  </ul>\n  <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n  <ul>\n   <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n   <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n   <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n   <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n  </ul>\n </div>\n <div>\n  <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n  <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n  <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n  <ol>\n   <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n   <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n   <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n   <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n   <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n   <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n   <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n   <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n  </ol>\n  <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n </div>\n <div>\n  <h3>Weitere Informationen</h3>\n  <ul>\n   <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima Gemeinsam für mehr Klimaschutz Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\"".
+_:n3-158179 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-158180;
+    rdf:_2 _:n3-158181;
+    <http://www.w3.org/1999/xhtml#class> "mb-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<h1 class=\"col-span-2 font-bold text-2xl\">Aktiv pro Klima</h1>\n<p class=\"text-lg text-gray-500\">Gemeinsam für mehr Klimaschutz</p>";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima Gemeinsam für mehr Klimaschutz".
+_:n3-158180 a <http://www.w3.org/1999/xhtml#h1>;
+    rdf:_1 "Aktiv pro Klima";
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Aktiv pro Klima";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima".
+_:n3-158181 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Gemeinsam für mehr Klimaschutz";
+    <http://www.w3.org/1999/xhtml#class> "text-lg text-gray-500";
+    <https://html.spec.whatwg.org/#innerHTML> "Gemeinsam für mehr Klimaschutz";
+    <https://html.spec.whatwg.org/#innerText> "Gemeinsam für mehr Klimaschutz".
+_:n3-158182 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158183;
+    rdf:_2 _:n3-158198;
+    rdf:_3 _:n3-158215;
+    rdf:_4 _:n3-158231;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg mb-8 space-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n <p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n <p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n  <br>\n  &nbsp;</p>\n <p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n  <br>\n  <br>\n  Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>\n</div>\n<div>\n <h3>Zielgruppen/Bedingungen</h3>\n <p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n <ul>\n  <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n  <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n  <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n  <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n  <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n </ul>\n <p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n <ul>\n  <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n  <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n  <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n  <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n </ul>\n</div>\n<div>\n <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n <p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n <p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n <ol>\n  <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n  <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n  <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n  <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n  <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n  <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n  <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n  <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n </ol>\n <p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>\n</div>\n<div>\n <h3>Weitere Informationen</h3>\n <ul>\n  <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden. Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\"".
+_:n3-158183 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158184;
+    rdf:_2 _:n3-158185;
+    rdf:_3 _:n3-158186;
+    rdf:_4 _:n3-158188;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.</p>\n<p>Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.</p>\n<p>Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n <br>\n &nbsp;</p>\n<p>Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n <br>\n <br>\n Mehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen. Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit. Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro.  Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de".
+_:n3-158184 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.";
+    <https://html.spec.whatwg.org/#innerText> "Die Klimakrise macht auch vor dem Sport nicht halt: Hitze, Dürre und Starkregen stellen Vereine zunehmend vor Herausforderungen. Gleichzeitig kann der organisierte Sport selbst viel bewegen. Mit einfachen Maßnahmen können Sportvereine CO₂-Emissionen reduzieren, Ressourcen schonen und ihre Mitglieder für mehr Klimaschutz begeistern. Wir unterstützen euch dabei, aus guten Ideen konkrete Klimaschutzprojekte zu machen.".
+_:n3-158185 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.";
+    <https://html.spec.whatwg.org/#innerHTML> "Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.";
+    <https://html.spec.whatwg.org/#innerText> "Mit dem Förderprogramm „Aktiv pro Klima“ unterstützt die Niedersächsische Lotto-Sport-Stiftung Engagierte in Sportvereinen dabei, eigene Klimaschutzprojekte niedrigschwellig umzusetzen und eine:n Klimabotschafter:in im Verein zu etablieren. Neben finanzieller Unterstützung bietet Aktiv pro Klima Inspiration, Wissen und Hilfestellung bei der Öffentlichkeitsarbeit.".
+_:n3-158186 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. ";
+    rdf:_2 _:n3-158187;
+    rdf:_3 "&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. \n<br>\n&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Gefördert werden in sich geschlossene, noch nicht begonnene Projekte mit bis zu 1.500 Euro. ".
+_:n3-158187 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-158188 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Der monatliche ";
+    rdf:_10 "Mehr Informationen und Ideen gibt es auf der";
+    rdf:_11 _:n3-158189;
+    rdf:_12 "unter";
+    rdf:_13 _:n3-158190;
+    rdf:_14 _:n3-158191;
+    rdf:_2 _:n3-158193;
+    rdf:_3 " versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für ";
+    rdf:_4 _:n3-158194;
+    rdf:_5 "erfahren Sie dort. Jetzt ";
+    rdf:_6 _:n3-158195;
+    rdf:_7 " – und keinen Vortrag verpassen!";
+    rdf:_8 _:n3-158196;
+    rdf:_9 _:n3-158197;
+    <https://html.spec.whatwg.org/#innerHTML> "Der monatliche <strong>Aktiv pro Klima-Newsletter</strong> versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für <strong>kostenlose Online-Vorträge </strong>erfahren Sie dort. Jetzt <a href=\"https://www.aktiv-pro-klima.de/newsletter\">zum Newsletter anmelden</a> – und keinen Vortrag verpassen!\n<br>\n<br>\nMehr Informationen und Ideen gibt es auf der<strong> Projektwebseite </strong>unter<strong>: </strong><a href=\"https://www.aktiv-pro-klima.de/\"><strong>aktiv-pro-klima.de</strong></a>";
+    <https://html.spec.whatwg.org/#innerText> "Der monatliche Aktiv pro Klima-Newsletter versorgt Interessierte mit Inspiration, Wissen und Fördertipps – auch die Termine für kostenlose Online-Vorträge erfahren Sie dort. Jetzt zum Newsletter anmelden – und keinen Vortrag verpassen! Mehr Informationen und Ideen gibt es auf der Projektwebseite unter: aktiv-pro-klima.de".
+_:n3-158189 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 " Projektwebseite ";
+    <https://html.spec.whatwg.org/#innerHTML> "Projektwebseite";
+    <https://html.spec.whatwg.org/#innerText> "Projektwebseite".
+_:n3-158190 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 ": ";
+    <https://html.spec.whatwg.org/#innerHTML> ":";
+    <https://html.spec.whatwg.org/#innerText> ":".
+_:n3-158191 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-158192;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>aktiv-pro-klima.de</strong>";
+    <https://html.spec.whatwg.org/#innerText> "aktiv-pro-klima.de";
+    <http://www.w3.org/1999/xhtml#href> "https://www.aktiv-pro-klima.de/".
+_:n3-158192 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "aktiv-pro-klima.de";
+    <https://html.spec.whatwg.org/#innerHTML> "aktiv-pro-klima.de";
+    <https://html.spec.whatwg.org/#innerText> "aktiv-pro-klima.de".
+_:n3-158193 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Aktiv pro Klima-Newsletter";
+    <https://html.spec.whatwg.org/#innerHTML> "Aktiv pro Klima-Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima-Newsletter".
+_:n3-158194 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "kostenlose Online-Vorträge ";
+    <https://html.spec.whatwg.org/#innerHTML> "kostenlose Online-Vorträge";
+    <https://html.spec.whatwg.org/#innerText> "kostenlose Online-Vorträge".
+_:n3-158195 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "zum Newsletter anmelden";
+    <https://html.spec.whatwg.org/#innerHTML> "zum Newsletter anmelden";
+    <https://html.spec.whatwg.org/#innerText> "zum Newsletter anmelden";
+    <http://www.w3.org/1999/xhtml#href> "https://www.aktiv-pro-klima.de/newsletter".
+_:n3-158196 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-158197 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-158198 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158199;
+    rdf:_2 _:n3-158200;
+    rdf:_3 _:n3-158202;
+    rdf:_4 _:n3-158208;
+    rdf:_5 _:n3-158210;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Zielgruppen/Bedingungen</h3>\n<p><strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong></p>\n<ul>\n <li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n <li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n <li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n <li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n <li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>\n</ul>\n<p><strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong></p>\n<ul>\n <li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n <li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n <li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n <li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele: Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen Das wünschen wir uns von den teilnehmenden Vereinen: Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit".
+_:n3-158199 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen".
+_:n3-158200 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158201;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:".
+_:n3-158201 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:";
+    <https://html.spec.whatwg.org/#innerHTML> "Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:";
+    <https://html.spec.whatwg.org/#innerText> "Das Förderspektrum für \"Aktive pro Klima\" ist vielseitig. Hier sind einige Projektbeispiele:".
+_:n3-158202 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158203;
+    rdf:_2 _:n3-158204;
+    rdf:_3 _:n3-158205;
+    rdf:_4 _:n3-158206;
+    rdf:_5 _:n3-158207;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e3aac87ab42ed994a77dbbed1edba442a\">Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen</li>\n<li data-list-item-id=\"e6eee7ab5b3951c752f45ac1100690b17\">Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events</li>\n<li data-list-item-id=\"e0755edb44976027726517f9362fdef9e\">Biodiversität: Blühwiesen, Nistkästen, Insektenhotels</li>\n<li data-list-item-id=\"ebc1e66f48891b4094f0912dca05011c0\">Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge</li>\n<li data-list-item-id=\"e492152b0c82474ab938b09a58d434ba1\">Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen</li>";
+    <https://html.spec.whatwg.org/#innerText> "Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events Biodiversität: Blühwiesen, Nistkästen, Insektenhotels Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen".
+_:n3-158203 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen";
+    <https://html.spec.whatwg.org/#innerHTML> "Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen";
+    <https://html.spec.whatwg.org/#innerText> "Energie sparen: Balkon-Solaranlagen, Batteriespeicher, LED-Lampen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e3aac87ab42ed994a77dbbed1edba442a".
+_:n3-158204 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events";
+    <https://html.spec.whatwg.org/#innerHTML> "Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events";
+    <https://html.spec.whatwg.org/#innerText> "Müllvermeidung: Mülltrennsysteme, Mehrweggeschirr, Plogging-Events";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e6eee7ab5b3951c752f45ac1100690b17".
+_:n3-158205 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Biodiversität: Blühwiesen, Nistkästen, Insektenhotels";
+    <https://html.spec.whatwg.org/#innerHTML> "Biodiversität: Blühwiesen, Nistkästen, Insektenhotels";
+    <https://html.spec.whatwg.org/#innerText> "Biodiversität: Blühwiesen, Nistkästen, Insektenhotels";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e0755edb44976027726517f9362fdef9e".
+_:n3-158206 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge";
+    <https://html.spec.whatwg.org/#innerHTML> "Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge";
+    <https://html.spec.whatwg.org/#innerText> "Nachhaltige Mobilität: Fahrradständer, Ladestationen für E-Bikes, Fahrradchallenge";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ebc1e66f48891b4094f0912dca05011c0".
+_:n3-158207 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen";
+    <https://html.spec.whatwg.org/#innerHTML> "Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen";
+    <https://html.spec.whatwg.org/#innerText> "Nachhaltiger Konsum: Flohmärkte, Upcycling, Giveboxen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e492152b0c82474ab938b09a58d434ba1".
+_:n3-158208 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158209;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Das wünschen wir uns von den teilnehmenden Vereinen:</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Das wünschen wir uns von den teilnehmenden Vereinen:".
+_:n3-158209 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Das wünschen wir uns von den teilnehmenden Vereinen:";
+    <https://html.spec.whatwg.org/#innerHTML> "Das wünschen wir uns von den teilnehmenden Vereinen:";
+    <https://html.spec.whatwg.org/#innerText> "Das wünschen wir uns von den teilnehmenden Vereinen:".
+_:n3-158210 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158211;
+    rdf:_2 _:n3-158212;
+    rdf:_3 _:n3-158213;
+    rdf:_4 _:n3-158214;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"eba2850e939d46ad1de51416f08f9cd9d\">Benennung einer verantwortlichen Person als „Klimabotschafter:in”</li>\n<li data-list-item-id=\"edab386f92f6f56838da767fbd5999003\">Teilnahme an mindestens drei Online-Vorträgen</li>\n<li data-list-item-id=\"e9ddad4caf72f2d38652118d17cd8fcfe\">Umsetzung von mindestens drei Kommunikationsmaßnahmen</li>\n<li data-list-item-id=\"ee149d3dbe0400bb7b51212fe437cce8a\">Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit</li>";
+    <https://html.spec.whatwg.org/#innerText> "Benennung einer verantwortlichen Person als „Klimabotschafter:in” Teilnahme an mindestens drei Online-Vorträgen Umsetzung von mindestens drei Kommunikationsmaßnahmen Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit".
+_:n3-158211 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Benennung einer verantwortlichen Person als „Klimabotschafter:in”";
+    <https://html.spec.whatwg.org/#innerHTML> "Benennung einer verantwortlichen Person als „Klimabotschafter:in”";
+    <https://html.spec.whatwg.org/#innerText> "Benennung einer verantwortlichen Person als „Klimabotschafter:in”";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eba2850e939d46ad1de51416f08f9cd9d".
+_:n3-158212 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Teilnahme an mindestens drei Online-Vorträgen";
+    <https://html.spec.whatwg.org/#innerHTML> "Teilnahme an mindestens drei Online-Vorträgen";
+    <https://html.spec.whatwg.org/#innerText> "Teilnahme an mindestens drei Online-Vorträgen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "edab386f92f6f56838da767fbd5999003".
+_:n3-158213 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Umsetzung von mindestens drei Kommunikationsmaßnahmen";
+    <https://html.spec.whatwg.org/#innerHTML> "Umsetzung von mindestens drei Kommunikationsmaßnahmen";
+    <https://html.spec.whatwg.org/#innerText> "Umsetzung von mindestens drei Kommunikationsmaßnahmen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e9ddad4caf72f2d38652118d17cd8fcfe".
+_:n3-158214 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit";
+    <https://html.spec.whatwg.org/#innerHTML> "Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit";
+    <https://html.spec.whatwg.org/#innerText> "Abschlussbericht und Bildmaterial für die Öffentlichkeitsarbeit";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee149d3dbe0400bb7b51212fe437cce8a".
+_:n3-158215 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158216;
+    rdf:_2 _:n3-158217;
+    rdf:_3 _:n3-158219;
+    rdf:_4 _:n3-158220;
+    rdf:_5 _:n3-158229;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Hinweise zur Antragstellung/Bewerbung</h3>\n<p><strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong></p>\n<p>Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:</p>\n<ol>\n <li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n <li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n <li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n <li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n <li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n <li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n <li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n <li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>\n</ol>\n<p><strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong></p>";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten. Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen: Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen? Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.".
+_:n3-158216 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerHTML> "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung".
+_:n3-158217 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158218;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten.".
+_:n3-158218 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.";
+    <https://html.spec.whatwg.org/#innerHTML> "Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung&nbsp;beraten.";
+    <https://html.spec.whatwg.org/#innerText> "Bitte lassen Sie sich vor der Antragsstellung durch die Mitarbeitenden unserer Geschäftsstelle der Niedersächsischen Lotto-Sport-Stiftung beraten.".
+_:n3-158219 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:";
+    <https://html.spec.whatwg.org/#innerHTML> "Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:";
+    <https://html.spec.whatwg.org/#innerText> "Überzeugen Sie von Ihrem Vorhaben. Wir möchten wissen, was Ihren Verein besonders macht und warum wir ausgerechnet Ihr Projekt fördern sollen. Folgende Leitfragen können Ihnen dabei helfen, eine Projektskizze zu erstellen:".
+_:n3-158220 a <http://www.w3.org/1999/xhtml#ol>;
+    rdf:_1 _:n3-158221;
+    rdf:_2 _:n3-158222;
+    rdf:_3 _:n3-158223;
+    rdf:_4 _:n3-158224;
+    rdf:_5 _:n3-158225;
+    rdf:_6 _:n3-158226;
+    rdf:_7 _:n3-158227;
+    rdf:_8 _:n3-158228;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e33b447a711357223b73ff9e69eef3e52\">Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)</li>\n<li data-list-item-id=\"ef6370d149d91f562ebe020af6191106e\">Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?</li>\n<li data-list-item-id=\"e722e323c9ba4cf92d2862eb02126cc04\">Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?</li>\n<li data-list-item-id=\"e06607af3f9ffa3a89d213d66d35dfd84\">Welche konkreten Maßnahmen sind dafür geplant?</li>\n<li data-list-item-id=\"ee6987b696099a1bc4b8d9854dde45a90\">Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?</li>\n<li data-list-item-id=\"ee61e2a18e2825a472daa70075722923b\">Wer soll an den Maßnahmen teilnehmen und davon profitieren?</li>\n<li data-list-item-id=\"eadde6cdcc5dc919399e21ff3ecfeb5a0\">Wie erreicht ihr die Zielgruppe?</li>\n<li data-list-item-id=\"e19585568baa020a58d3bbcaa9be32125\">Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?</li>";
+    <https://html.spec.whatwg.org/#innerText> "Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement) Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern? Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter? Welche konkreten Maßnahmen sind dafür geplant? Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan? Wer soll an den Maßnahmen teilnehmen und davon profitieren? Wie erreicht ihr die Zielgruppe? Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?".
+_:n3-158221 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)";
+    <https://html.spec.whatwg.org/#innerHTML> "Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)";
+    <https://html.spec.whatwg.org/#innerText> "Wie ist euer Verein derzeit aufgestellt? (Mitgliederzahlen, Anzahl der regelmäßig ehrenamtlich Engagierten, Vereinsveranstaltungen, besonderes Engagement)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e33b447a711357223b73ff9e69eef3e52".
+_:n3-158222 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?";
+    <https://html.spec.whatwg.org/#innerHTML> "Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?";
+    <https://html.spec.whatwg.org/#innerText> "Wo seht ihr Verbesserungspotenzial und was wollt ihr verändern?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ef6370d149d91f562ebe020af6191106e".
+_:n3-158223 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?";
+    <https://html.spec.whatwg.org/#innerHTML> "Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?";
+    <https://html.spec.whatwg.org/#innerText> "Warum wollt ihr dieses Projekt umsetzen? Welche Intention steckt dahinter?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e722e323c9ba4cf92d2862eb02126cc04".
+_:n3-158224 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Welche konkreten Maßnahmen sind dafür geplant?";
+    <https://html.spec.whatwg.org/#innerHTML> "Welche konkreten Maßnahmen sind dafür geplant?";
+    <https://html.spec.whatwg.org/#innerText> "Welche konkreten Maßnahmen sind dafür geplant?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e06607af3f9ffa3a89d213d66d35dfd84".
+_:n3-158225 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?";
+    <https://html.spec.whatwg.org/#innerHTML> "Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?";
+    <https://html.spec.whatwg.org/#innerText> "Wann sollen die Maßnahmen stattfinden? Wie ist der Zeitplan?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee6987b696099a1bc4b8d9854dde45a90".
+_:n3-158226 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wer soll an den Maßnahmen teilnehmen und davon profitieren?";
+    <https://html.spec.whatwg.org/#innerHTML> "Wer soll an den Maßnahmen teilnehmen und davon profitieren?";
+    <https://html.spec.whatwg.org/#innerText> "Wer soll an den Maßnahmen teilnehmen und davon profitieren?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee61e2a18e2825a472daa70075722923b".
+_:n3-158227 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wie erreicht ihr die Zielgruppe?";
+    <https://html.spec.whatwg.org/#innerHTML> "Wie erreicht ihr die Zielgruppe?";
+    <https://html.spec.whatwg.org/#innerText> "Wie erreicht ihr die Zielgruppe?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eadde6cdcc5dc919399e21ff3ecfeb5a0".
+_:n3-158228 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?";
+    <https://html.spec.whatwg.org/#innerHTML> "Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?";
+    <https://html.spec.whatwg.org/#innerText> "Wie möchtet ihr die Nachhaltigkeit der Maßnahmen sicherstellen?";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e19585568baa020a58d3bbcaa9be32125".
+_:n3-158229 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158230;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.".
+_:n3-158230 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.";
+    <https://html.spec.whatwg.org/#innerHTML> "Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.";
+    <https://html.spec.whatwg.org/#innerText> "Aufgrund der hohen Nachfrage ist das Förderbudget für das Kalenderjahr 2026 bereits ausgeschöpft. Anträge können daher erst wieder im neuen Jahr bewilligt werden.".
+_:n3-158231 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158232;
+    rdf:_2 _:n3-158233;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Weitere Informationen</h3>\n<ul>\n <li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen Internetseite des Förderprogrammes \"Aktiv pro Klima\"".
+_:n3-158232 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen".
+_:n3-158233 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158234;
+    <https://html.spec.whatwg.org/#innerHTML> "<li><a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a></li>";
+    <https://html.spec.whatwg.org/#innerText> "Internetseite des Förderprogrammes \"Aktiv pro Klima\"".
+_:n3-158234 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-158235;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Internetseite des Förderprogrammes \"Aktiv pro Klima\"</a>";
+    <https://html.spec.whatwg.org/#innerText> "Internetseite des Förderprogrammes \"Aktiv pro Klima\"".
+_:n3-158235 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Internetseite des Förderprogrammes \"Aktiv pro Klima\"";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Internetseite des Förderprogrammes \"Aktiv pro Klima\"";
+    <https://html.spec.whatwg.org/#innerText> "Internetseite des Förderprogrammes \"Aktiv pro Klima\"";
+    <http://www.w3.org/1999/xhtml#href> "https://www.lotto-sport-stiftung.de/foerderung-finden-foerdermittel-fuer-sport-integration-lotto-sport-stiftung/aktiv-pro-klima/";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158236 a <http://www.w3.org/1999/xhtml#aside>;
+    rdf:_1 _:n3-158237;
+    rdf:_2 _:n3-158240;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"mb-10 max-w-sm\">\n <figure class=\"ml-auto max-w-[600px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n </figure>\n</div>\n<div class=\"prose text-lg space-y-4\">\n <div>\n  <div class=\"font-bold\">Regionen:</div>\n  <div>\n   <ul>\n    <li>Niedersachsen</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Engagementbereiche:</div>\n  <div>\n   <ul>\n    <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Förderfähige Kosten:</div>\n  <div>\n   <ul>\n    <li>Bau- und Investkosten</li>\n    <li>Sachkosten</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Max. Fördersumme:</div>\n  <div>max. 1.500€</div>\n </div>\n <div>\n  <div class=\"font-bold\">Bewerbungsfrist:</div>\n  <div class=\"mb-1\">Fortlaufende Förderung</div>\n </div>\n <div>\n  <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n  <div>Nein</div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein".
+_:n3-158237 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158238;
+    <http://www.w3.org/1999/xhtml#class> "mb-10 max-w-sm";
+    <https://html.spec.whatwg.org/#innerHTML> "<figure class=\"ml-auto max-w-[600px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">\n</figure>".
+_:n3-158238 a <http://www.w3.org/1999/xhtml#figure>;
+    rdf:_1 _:n3-158239;
+    <http://www.w3.org/1999/xhtml#class> "ml-auto max-w-[600px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png\" width=\"800\" height=\"200\">".
+_:n3-158239 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#height> "200";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Lotto-Sport-Stiftung_Logo_mit_Claim_CMYK_2025-07-16-125451_jsnw.png";
+    <http://www.w3.org/1999/xhtml#width> "800".
+_:n3-158240 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158241;
+    rdf:_2 _:n3-158246;
+    rdf:_3 _:n3-158251;
+    rdf:_4 _:n3-158257;
+    rdf:_5 _:n3-158260;
+    rdf:_6 _:n3-158263;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <div class=\"font-bold\">Regionen:</div>\n <div>\n  <ul>\n   <li>Niedersachsen</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Engagementbereiche:</div>\n <div>\n  <ul>\n   <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Förderfähige Kosten:</div>\n <div>\n  <ul>\n   <li>Bau- und Investkosten</li>\n   <li>Sachkosten</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Max. Fördersumme:</div>\n <div>max. 1.500€</div>\n</div>\n<div>\n <div class=\"font-bold\">Bewerbungsfrist:</div>\n <div class=\"mb-1\">Fortlaufende Förderung</div>\n</div>\n<div>\n <div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n <div>Nein</div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Niedersachsen Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz Förderfähige Kosten: Bau- und Investkosten Sachkosten Max. Fördersumme: max. 1.500€ Bewerbungsfrist: Fortlaufende Förderung Vorzeitiger Maßnahmebeginn: Nein".
+_:n3-158241 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158242;
+    rdf:_2 _:n3-158243;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Regionen:</div>\n<div>\n <ul>\n  <li>Niedersachsen</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Niedersachsen".
+_:n3-158242 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Regionen:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Regionen:";
+    <https://html.spec.whatwg.org/#innerText> "Regionen:".
+_:n3-158243 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158244;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Niedersachsen</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersachsen".
+_:n3-158244 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158245;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Niedersachsen</li>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersachsen".
+_:n3-158245 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Niedersachsen";
+    <https://html.spec.whatwg.org/#innerHTML> "Niedersachsen";
+    <https://html.spec.whatwg.org/#innerText> "Niedersachsen".
+_:n3-158246 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158247;
+    rdf:_2 _:n3-158248;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Engagementbereiche:</div>\n<div>\n <ul>\n  <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche: Umwelt-/Naturschutz, Klimaschutz und Tierschutz".
+_:n3-158247 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Engagementbereiche:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagementbereiche:";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche:".
+_:n3-158248 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158249;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz".
+_:n3-158249 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158250;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>";
+    <https://html.spec.whatwg.org/#innerText> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz".
+_:n3-158250 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Umwelt-/Naturschutz, Klimaschutz und Tierschutz";
+    <https://html.spec.whatwg.org/#innerHTML> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz";
+    <https://html.spec.whatwg.org/#innerText> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz".
+_:n3-158251 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158252;
+    rdf:_2 _:n3-158253;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Förderfähige Kosten:</div>\n<div>\n <ul>\n  <li>Bau- und Investkosten</li>\n  <li>Sachkosten</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten: Bau- und Investkosten Sachkosten".
+_:n3-158252 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Förderfähige Kosten:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten:";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten:".
+_:n3-158253 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158254;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Bau- und Investkosten</li>\n <li>Sachkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten Sachkosten".
+_:n3-158254 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-158255;
+    rdf:_2 _:n3-158256;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Bau- und Investkosten</li>\n<li>Sachkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten Sachkosten".
+_:n3-158255 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bau- und Investkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Bau- und Investkosten";
+    <https://html.spec.whatwg.org/#innerText> "Bau- und Investkosten".
+_:n3-158256 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten".
+_:n3-158257 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158258;
+    rdf:_2 _:n3-158259;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Max. Fördersumme:</div>\n<div>max. 1.500€</div>";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme: max. 1.500€".
+_:n3-158258 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Max. Fördersumme:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Max. Fördersumme:";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme:".
+_:n3-158259 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "max. 1.500€";
+    <https://html.spec.whatwg.org/#innerHTML> "max. 1.500€";
+    <https://html.spec.whatwg.org/#innerText> "max. 1.500€".
+_:n3-158260 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158261;
+    rdf:_2 _:n3-158262;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Bewerbungsfrist:</div>\n<div class=\"mb-1\">Fortlaufende Förderung</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-158261 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bewerbungsfrist:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Bewerbungsfrist:";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist:".
+_:n3-158262 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Fortlaufende Förderung";
+    <http://www.w3.org/1999/xhtml#class> "mb-1";
+    <https://html.spec.whatwg.org/#innerHTML> "Fortlaufende Förderung";
+    <https://html.spec.whatwg.org/#innerText> "Fortlaufende Förderung".
+_:n3-158263 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158264;
+    rdf:_2 _:n3-158265;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Vorzeitiger Maßnahmebeginn:</div>\n<div>Nein</div>";
+    <https://html.spec.whatwg.org/#innerText> "Vorzeitiger Maßnahmebeginn: Nein".
+_:n3-158264 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Vorzeitiger Maßnahmebeginn:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Vorzeitiger Maßnahmebeginn:";
+    <https://html.spec.whatwg.org/#innerText> "Vorzeitiger Maßnahmebeginn:".
+_:n3-158265 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Nein";
+    <https://html.spec.whatwg.org/#innerHTML> "Nein";
+    <https://html.spec.whatwg.org/#innerText> "Nein".
+_:n3-158266 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158267;
+    <http://www.w3.org/1999/xhtml#class> "px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n <div class=\"grow\">\n  <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n  <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n   <div>\n    <p>Goseriede 4,\n     <br>\n     30159 Hannover</p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">E-Mail</h3>\n    <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Webseite</h3>\n    <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Telefon</h3>\n    <p>0511 99987351</p>\n   </div>\n  </div>\n </div>\n <div class=\"md:w-1/3\">\n  <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158267 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158268;
+    rdf:_2 _:n3-158286;
+    <http://www.w3.org/1999/xhtml#class> "space-y-4 text-lg md:flex flex-row gap-12";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grow\">\n <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n  <div>\n   <p>Goseriede 4,\n    <br>\n    30159 Hannover</p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">E-Mail</h3>\n   <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Webseite</h3>\n   <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Telefon</h3>\n   <p>0511 99987351</p>\n  </div>\n </div>\n</div>\n<div class=\"md:w-1/3\">\n <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158268 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158269;
+    rdf:_2 _:n3-158271;
+    <http://www.w3.org/1999/xhtml#class> "grow";
+    <https://html.spec.whatwg.org/#innerHTML> "<h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a></h2>\n<div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n <div>\n  <p>Goseriede 4,\n   <br>\n   30159 Hannover</p>\n </div>\n <div>\n  <h3 class=\"font-bold\">E-Mail</h3>\n  <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Webseite</h3>\n  <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Telefon</h3>\n  <p>0511 99987351</p>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersächsische Lotto-Sport-Stiftung Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158269 a <http://www.w3.org/1999/xhtml#h2>;
+    rdf:_1 _:n3-158270;
+    <http://www.w3.org/1999/xhtml#class> "mb-8 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2\" class=\"link\">Niedersächsische Lotto-Sport-Stiftung</a>";
+    <https://html.spec.whatwg.org/#innerText> "Niedersächsische Lotto-Sport-Stiftung".
+_:n3-158270 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Niedersächsische Lotto-Sport-Stiftung";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Niedersächsische Lotto-Sport-Stiftung";
+    <https://html.spec.whatwg.org/#innerText> "Niedersächsische Lotto-Sport-Stiftung";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/institutionen/227-niedersaechsische-lotto-sport-stiftung-2".
+_:n3-158271 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158272;
+    rdf:_2 _:n3-158275;
+    rdf:_3 _:n3-158279;
+    rdf:_4 _:n3-158283;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Goseriede 4,\n  <br>\n  30159 Hannover</p>\n</div>\n<div>\n <h3 class=\"font-bold\">E-Mail</h3>\n <p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Webseite</h3>\n <p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Telefon</h3>\n <p>0511 99987351</p>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Goseriede 4, 30159 Hannover E-Mail info@lotto-sport-stiftung.de Webseite www.lotto-sport-stiftung.de Telefon 0511 99987351".
+_:n3-158272 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158273;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Goseriede 4,\n <br>\n 30159 Hannover</p>";
+    <https://html.spec.whatwg.org/#innerText> "Goseriede 4, 30159 Hannover".
+_:n3-158273 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Goseriede 4,";
+    rdf:_2 _:n3-158274;
+    rdf:_3 "30159 Hannover";
+    <https://html.spec.whatwg.org/#innerHTML> "Goseriede 4,\n<br>\n30159 Hannover";
+    <https://html.spec.whatwg.org/#innerText> "Goseriede 4, 30159 Hannover".
+_:n3-158274 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-158275 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158276;
+    rdf:_2 _:n3-158277;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">E-Mail</h3>\n<p><a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail info@lotto-sport-stiftung.de".
+_:n3-158276 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "E-Mail";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "E-Mail";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail".
+_:n3-158277 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158278;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"mailto:info@lotto-sport-stiftung.de\">info@lotto-sport-stiftung.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "info@lotto-sport-stiftung.de".
+_:n3-158278 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "info@lotto-sport-stiftung.de";
+    <https://html.spec.whatwg.org/#innerHTML> "info@lotto-sport-stiftung.de";
+    <https://html.spec.whatwg.org/#innerText> "info@lotto-sport-stiftung.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:info@lotto-sport-stiftung.de".
+_:n3-158279 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158280;
+    rdf:_2 _:n3-158281;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Webseite</h3>\n<p><a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Webseite www.lotto-sport-stiftung.de".
+_:n3-158280 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Webseite";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Webseite";
+    <https://html.spec.whatwg.org/#innerText> "Webseite".
+_:n3-158281 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-158282;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"http://www.lotto-sport-stiftung.de\" target=\"_blank\">www.lotto-sport-stiftung.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "www.lotto-sport-stiftung.de".
+_:n3-158282 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "www.lotto-sport-stiftung.de";
+    <https://html.spec.whatwg.org/#innerHTML> "www.lotto-sport-stiftung.de";
+    <https://html.spec.whatwg.org/#innerText> "www.lotto-sport-stiftung.de";
+    <http://www.w3.org/1999/xhtml#href> "http://www.lotto-sport-stiftung.de";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-158283 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158284;
+    rdf:_2 _:n3-158285;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Telefon</h3>\n<p>0511 99987351</p>";
+    <https://html.spec.whatwg.org/#innerText> "Telefon 0511 99987351".
+_:n3-158284 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Telefon";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Telefon";
+    <https://html.spec.whatwg.org/#innerText> "Telefon".
+_:n3-158285 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "0511 99987351";
+    <https://html.spec.whatwg.org/#innerHTML> "0511 99987351";
+    <https://html.spec.whatwg.org/#innerText> "0511 99987351".
+_:n3-158286 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158287;
+    <http://www.w3.org/1999/xhtml#class> "md:w-1/3";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg\" width=\"800\" height=\"178\">".
+_:n3-158287 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-full max-w-[360px] mx-auto";
+    <http://www.w3.org/1999/xhtml#height> "178";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/Niedersächsische-Lotto-Sport-Stiftung.svg";
+    <http://www.w3.org/1999/xhtml#width> "800".
+_:n3-158288 a <http://www.w3.org/1999/xhtml#footer>;
+    rdf:_1 _:n3-158289;
+    <http://www.w3.org/1999/xhtml#class> "container mt-24";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n <nav class=\"flex flex-row flex-wrap -mx-1\">\n  <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n  <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n </nav>\n <div class=\"max-w-[240px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-158289 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158290;
+    rdf:_2 _:n3-158294;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row flex-wrap -mx-1\">\n <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n</nav>\n<div class=\"max-w-[240px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-158290 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-158291;
+    rdf:_2 _:n3-158292;
+    rdf:_3 _:n3-158293;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap -mx-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<p class=\"mr-6 p-1 opacity-70\">©2026</p>\n<a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-158291 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "©2026";
+    <http://www.w3.org/1999/xhtml#class> "mr-6 p-1 opacity-70";
+    <https://html.spec.whatwg.org/#innerHTML> "©2026";
+    <https://html.spec.whatwg.org/#innerText> "©2026".
+_:n3-158292 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Impressum";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Impressum";
+    <https://html.spec.whatwg.org/#innerText> "Impressum";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/impressum".
+_:n3-158293 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Datenschutzerklärung";
+    <https://html.spec.whatwg.org/#innerText> "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/".
+_:n3-158294 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-158295;
+    <http://www.w3.org/1999/xhtml#class> "max-w-[240px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">".
+_:n3-158295 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300".
+_:n3-158296 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n";
+    <https://html.spec.whatwg.org/#innerHTML> "var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();".
+_:n3-158297 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima";
+    <http://www.w3.org/1999/xhtml#rel> "canonical".
+_:n3-158298 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima";
+    <http://www.w3.org/1999/xhtml#property> "og:url".
+_:n3-158299 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/aktiv-pro-klima";
+    <http://www.w3.org/1999/xhtml#name> "twitter:url".
+_:n3-158300 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "de";
+    <http://www.w3.org/1999/xhtml#property> "og:locale".
+_:n3-158301 a <http://www.w3.org/1999/xhtml#title>;
+    rdf:_1 "Aktiv pro Klima  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerHTML> "Aktiv pro Klima  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerText> "Aktiv pro Klima  –  Förderdatenbank".
+_:n3-158302 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "description".
+_:n3-158303 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "width=device-width,initial-scale=1,viewport-fit=cover";
+    <http://www.w3.org/1999/xhtml#name> "viewport".

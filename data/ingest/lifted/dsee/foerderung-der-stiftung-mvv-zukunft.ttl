@@ -1,0 +1,812 @@
+@prefix xyz: <http://sparql.xyz/facade-x/data/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+_:n3-217820 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217821;
+    rdf:_10 _:n3-217822;
+    rdf:_11 _:n3-217823;
+    rdf:_12 _:n3-217824;
+    rdf:_13 _:n3-217825;
+    rdf:_14 _:n3-217826;
+    rdf:_15 _:n3-217827;
+    rdf:_16 _:n3-217828;
+    rdf:_17 _:n3-217829;
+    rdf:_18 _:n3-217830;
+    rdf:_19 _:n3-217831;
+    rdf:_2 _:n3-217832;
+    rdf:_20 _:n3-217833;
+    rdf:_21 _:n3-217834;
+    rdf:_22 _:n3-217835;
+    rdf:_23 _:n3-217852;
+    rdf:_24 _:n3-217857;
+    rdf:_25 _:n3-217959;
+    rdf:_26 _:n3-217967;
+    rdf:_3 _:n3-217968;
+    rdf:_4 _:n3-217969;
+    rdf:_5 _:n3-217970;
+    rdf:_6 _:n3-217971;
+    rdf:_7 _:n3-217972;
+    rdf:_8 _:n3-217973;
+    rdf:_9 _:n3-217974;
+    <http://www.w3.org/1999/xhtml#class> "cdp-record";
+    <http://www.w3.org/1999/xhtml#data-name> "foerderung-der-stiftung-mvv-zukunft";
+    <https://html.spec.whatwg.org/#innerHTML> "<meta charset=\"utf-8\">\n<link rel=\"home\" href=\"https://foerderdatenbank.d-s-e-e.de/\">\n<link rel=\"canonical\" href=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft\">\n<meta property=\"og:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft\">\n<meta name=\"twitter:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft\">\n<meta property=\"og:locale\" content=\"de\">\n<title>Förderung der Stiftung MVV Zukunft  –  Förderdatenbank</title>\n<meta name=\"description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Deutsche Stiftung für Engagement und Ehrenamt\">\n<meta property=\"og:title\" content=\"Förderung der Stiftung MVV Zukunft\">\n<meta property=\"og:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"twitter:title\" content=\"Förderung der Stiftung MVV Zukunft\">\n<meta name=\"twitter:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\">\n<script type=\"module\">!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();</script>\n<script type=\"module\" src=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js\" crossorigin onload=\"e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);\"></script>\n<link href=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css\" rel=\"stylesheet\"> \n<div class=\"container flex flex-row justify-end my-4\">\n <div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n  <nav class=\"flex flex-row my-2\">\n   <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n  </nav>\n  <div class=\"flex flex-row divide-x my-2\">\n   <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n  </div>\n </div>\n</div>\n<header class=\"container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default\">\n <a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n <p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>\n</header>\n<main class=\"my-8\">\n <nav class=\"container\">\n  <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n   <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Förderung der Stiftung MVV Zukunft</span>\n  </div>\n </nav>\n <article class=\"container\">\n  <div class=\"grid lg:grid-cols-3 gap-16\">\n   <div class=\"col-span-2 space-y-4\">\n    <header class=\"mb-8\">\n     <h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n     <p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>\n    </header>\n    <div class=\"prose text-lg mb-8 space-y-6\">\n     <div>\n      <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n     </div>\n     <div>\n      <h3>Zielgruppen/Bedingungen</h3>\n      <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n      <p><strong>Schwerpunkte der Projekte</strong></p>\n      <ul>\n       <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n       <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n       <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n       <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n      </ul>\n      <p><strong>Antragsberechtigte</strong></p>\n      <ul>\n       <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n       <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n       <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n       <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n       <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n       <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n      </ul>\n      <p><strong>Förderfähige Kosten</strong></p>\n      <ul>\n       <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n       <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n       <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n       <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n       <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n      </ul>\n     </div>\n     <div>\n      <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n      <ol>\n       <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n       <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n       <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n      </ol>\n      <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n     </div>\n     <div>\n      <h3>Weitere Informationen</h3>\n      <ul>\n       <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n      </ul>\n     </div>\n    </div>\n   </div>\n   <aside>\n    <div class=\"prose text-lg space-y-4\">\n     <div>\n      <div class=\"font-bold\">Regionen:</div>\n      <div>Bundesweit</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Engagementbereiche:</div>\n      <div>\n       <ul>\n        <li>Bildung</li>\n        <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n        <li>Kultur, Medien und Musik</li>\n        <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n        <li>Wissenschaft und Forschung</li>\n        <li>Sonstiges</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Förderfähige Kosten:</div>\n      <div>\n       <ul>\n        <li>Honorarkosten</li>\n        <li>Personalkosten</li>\n        <li>Sachkosten</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Max. Fördersumme:</div>\n      <div>50.000€</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Bewerbungsfrist:</div>\n      <div class=\"mb-1\">Fortlaufende Förderung</div>\n     </div>\n    </div>\n   </aside>\n  </div>\n  <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n   <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n    <div class=\"grow\">\n     <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n     <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n      <div>\n       <h3 class=\"font-bold\">E-Mail</h3>\n       <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Webseite</h3>\n       <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n      </div>\n     </div>\n    </div>\n    <div class=\"md:w-1/3\">\n     <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">\n    </div>\n   </div>\n  </div>\n </article>\n</main>\n<footer class=\"container mt-24\">\n <div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n  <nav class=\"flex flex-row flex-wrap -mx-1\">\n   <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n   <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n  </nav>\n  <div class=\"max-w-[240px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n  </div>\n </div>\n</footer>\n<script>\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n</script>";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft  –  Förderdatenbank Newsletter X Facebook Instagram LinkedIn Zur Startseite Förderdatenbank der DSEE Förderdatenbank der DSEE>Förderung der Stiftung MVV Zukunft Förderung der Stiftung MVV Zukunft Energie für gute Ideen Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/ ©2026 Impressum Datenschutzerklärung".
+_:n3-217821 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#charset> "utf-8".
+_:n3-217822 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "strict-origin-when-cross-origin";
+    <http://www.w3.org/1999/xhtml#name> "referrer".
+_:n3-217823 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "website";
+    <http://www.w3.org/1999/xhtml#property> "og:type".
+_:n3-217824 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#property> "og:site_name".
+_:n3-217825 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Förderung der Stiftung MVV Zukunft";
+    <http://www.w3.org/1999/xhtml#property> "og:title".
+_:n3-217826 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#property> "og:description".
+_:n3-217827 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Förderung der Stiftung MVV Zukunft";
+    <http://www.w3.org/1999/xhtml#name> "twitter:title".
+_:n3-217828 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "twitter:description".
+_:n3-217829 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-32x32.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "32x32".
+_:n3-217830 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-16x16.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "16x16".
+_:n3-217831 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <https://html.spec.whatwg.org/#innerHTML> "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-217832 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/";
+    <http://www.w3.org/1999/xhtml#rel> "home".
+_:n3-217833 a <http://www.w3.org/1999/xhtml#script>;
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js";
+    <http://www.w3.org/1999/xhtml#crossorigin> "";
+    <http://www.w3.org/1999/xhtml#onload> "e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-217834 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css";
+    <http://www.w3.org/1999/xhtml#rel> "stylesheet".
+_:n3-217835 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217836;
+    <http://www.w3.org/1999/xhtml#class> "container flex flex-row justify-end my-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n <nav class=\"flex flex-row my-2\">\n  <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n </nav>\n <div class=\"flex flex-row divide-x my-2\">\n  <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-217836 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217837;
+    rdf:_2 _:n3-217839;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap items-center -mx-1 select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row my-2\">\n <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n</nav>\n<div class=\"flex flex-row divide-x my-2\">\n <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-217837 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-217838;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter".
+_:n3-217838 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Newsletter";
+    <http://www.w3.org/1999/xhtml#class> "block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/".
+_:n3-217839 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217840;
+    rdf:_2 _:n3-217843;
+    rdf:_3 _:n3-217846;
+    rdf:_4 _:n3-217849;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row divide-x my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>";
+    <https://html.spec.whatwg.org/#innerText> "X Facebook Instagram LinkedIn".
+_:n3-217840 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217841;
+    rdf:_2 _:n3-217842;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span>";
+    <https://html.spec.whatwg.org/#innerText> "X";
+    <http://www.w3.org/1999/xhtml#title> "X";
+    <http://www.w3.org/1999/xhtml#href> "https://x.com/d_s_e_e";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217841 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo X";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-217842 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "X";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "X";
+    <https://html.spec.whatwg.org/#innerText> "X".
+_:n3-217843 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217844;
+    rdf:_2 _:n3-217845;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span>";
+    <https://html.spec.whatwg.org/#innerText> "Facebook";
+    <http://www.w3.org/1999/xhtml#title> "Facebook";
+    <http://www.w3.org/1999/xhtml#href> "https://www.facebook.com/EngagementStiftung/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217844 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Facebook";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-217845 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Facebook";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Facebook";
+    <https://html.spec.whatwg.org/#innerText> "Facebook".
+_:n3-217846 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217847;
+    rdf:_2 _:n3-217848;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span>";
+    <https://html.spec.whatwg.org/#innerText> "Instagram";
+    <http://www.w3.org/1999/xhtml#title> "Instagram";
+    <http://www.w3.org/1999/xhtml#href> "https://www.instagram.com/engagement_und_ehrenamt/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217847 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Instagram";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-217848 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Instagram";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Instagram";
+    <https://html.spec.whatwg.org/#innerText> "Instagram".
+_:n3-217849 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217850;
+    rdf:_2 _:n3-217851;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span>";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#title> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#href> "https://www.linkedin.com/company/dsee/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217850 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo LinkedIn";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-217851 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "LinkedIn";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "LinkedIn";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn".
+_:n3-217852 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-217853;
+    rdf:_2 _:n3-217856;
+    <http://www.w3.org/1999/xhtml#class> "container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n<p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite Förderdatenbank der DSEE".
+_:n3-217853 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217854;
+    rdf:_2 _:n3-217855;
+    <http://www.w3.org/1999/xhtml#class> "block my-2 w-full max-w-md";
+    <https://html.spec.whatwg.org/#innerHTML> "<span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\">";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-217854 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Zur Startseite";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite".
+_:n3-217855 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300";
+    <http://www.w3.org/1999/xhtml#fetchpriority> "high".
+_:n3-217856 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "my-2 font-medium text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE".
+_:n3-217857 a <http://www.w3.org/1999/xhtml#main>;
+    rdf:_1 _:n3-217858;
+    rdf:_2 _:n3-217863;
+    <http://www.w3.org/1999/xhtml#class> "my-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"container\">\n <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n  <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Förderung der Stiftung MVV Zukunft</span>\n </div>\n</nav>\n<article class=\"container\">\n <div class=\"grid lg:grid-cols-3 gap-16\">\n  <div class=\"col-span-2 space-y-4\">\n   <header class=\"mb-8\">\n    <h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n    <p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>\n   </header>\n   <div class=\"prose text-lg mb-8 space-y-6\">\n    <div>\n     <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n    </div>\n    <div>\n     <h3>Zielgruppen/Bedingungen</h3>\n     <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n     <p><strong>Schwerpunkte der Projekte</strong></p>\n     <ul>\n      <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n      <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n      <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n      <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n     </ul>\n     <p><strong>Antragsberechtigte</strong></p>\n     <ul>\n      <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n      <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n      <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n      <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n      <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n      <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n     </ul>\n     <p><strong>Förderfähige Kosten</strong></p>\n     <ul>\n      <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n      <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n      <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n      <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n      <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n     </ul>\n    </div>\n    <div>\n     <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n     <ol>\n      <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n      <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n      <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n     </ol>\n     <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n    </div>\n    <div>\n     <h3>Weitere Informationen</h3>\n     <ul>\n      <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n     </ul>\n    </div>\n   </div>\n  </div>\n  <aside>\n   <div class=\"prose text-lg space-y-4\">\n    <div>\n     <div class=\"font-bold\">Regionen:</div>\n     <div>Bundesweit</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Engagementbereiche:</div>\n     <div>\n      <ul>\n       <li>Bildung</li>\n       <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n       <li>Kultur, Medien und Musik</li>\n       <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n       <li>Wissenschaft und Forschung</li>\n       <li>Sonstiges</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Förderfähige Kosten:</div>\n     <div>\n      <ul>\n       <li>Honorarkosten</li>\n       <li>Personalkosten</li>\n       <li>Sachkosten</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Max. Fördersumme:</div>\n     <div>50.000€</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Bewerbungsfrist:</div>\n     <div class=\"mb-1\">Fortlaufende Förderung</div>\n    </div>\n   </div>\n  </aside>\n </div>\n <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n  <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n   <div class=\"grow\">\n    <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n    <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n     <div>\n      <h3 class=\"font-bold\">E-Mail</h3>\n      <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Webseite</h3>\n      <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n     </div>\n    </div>\n   </div>\n   <div class=\"md:w-1/3\">\n    <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">\n   </div>\n  </div>\n </div>\n</article>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Förderung der Stiftung MVV Zukunft Förderung der Stiftung MVV Zukunft Energie für gute Ideen Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217858 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-217859;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Förderung der Stiftung MVV Zukunft</span>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Förderung der Stiftung MVV Zukunft".
+_:n3-217859 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217860;
+    rdf:_2 _:n3-217861;
+    rdf:_3 _:n3-217862;
+    <http://www.w3.org/1999/xhtml#class> "my-8 py-3 border-t-2 border-gray select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Förderung der Stiftung MVV Zukunft</span>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Förderung der Stiftung MVV Zukunft".
+_:n3-217860 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-217861 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "&gt;";
+    <http://www.w3.org/1999/xhtml#class> "px-1 text-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "&gt;";
+    <https://html.spec.whatwg.org/#innerText> ">".
+_:n3-217862 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Förderung der Stiftung MVV Zukunft";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderung der Stiftung MVV Zukunft";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft".
+_:n3-217863 a <http://www.w3.org/1999/xhtml#article>;
+    rdf:_1 _:n3-217864;
+    rdf:_2 _:n3-217943;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grid lg:grid-cols-3 gap-16\">\n <div class=\"col-span-2 space-y-4\">\n  <header class=\"mb-8\">\n   <h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n   <p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>\n  </header>\n  <div class=\"prose text-lg mb-8 space-y-6\">\n   <div>\n    <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n   </div>\n   <div>\n    <h3>Zielgruppen/Bedingungen</h3>\n    <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n    <p><strong>Schwerpunkte der Projekte</strong></p>\n    <ul>\n     <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n     <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n     <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n     <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n    </ul>\n    <p><strong>Antragsberechtigte</strong></p>\n    <ul>\n     <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n     <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n     <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n     <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n     <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n     <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n    </ul>\n    <p><strong>Förderfähige Kosten</strong></p>\n    <ul>\n     <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n     <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n     <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n     <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n     <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n    </ul>\n   </div>\n   <div>\n    <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n    <ol>\n     <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n     <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n     <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n    </ol>\n    <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n   </div>\n   <div>\n    <h3>Weitere Informationen</h3>\n    <ul>\n     <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n    </ul>\n   </div>\n  </div>\n </div>\n <aside>\n  <div class=\"prose text-lg space-y-4\">\n   <div>\n    <div class=\"font-bold\">Regionen:</div>\n    <div>Bundesweit</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Engagementbereiche:</div>\n    <div>\n     <ul>\n      <li>Bildung</li>\n      <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n      <li>Kultur, Medien und Musik</li>\n      <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n      <li>Wissenschaft und Forschung</li>\n      <li>Sonstiges</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Förderfähige Kosten:</div>\n    <div>\n     <ul>\n      <li>Honorarkosten</li>\n      <li>Personalkosten</li>\n      <li>Sachkosten</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Max. Fördersumme:</div>\n    <div>50.000€</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Bewerbungsfrist:</div>\n    <div class=\"mb-1\">Fortlaufende Förderung</div>\n   </div>\n  </div>\n </aside>\n</div>\n<div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n  <div class=\"grow\">\n   <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n   <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n    <div>\n     <h3 class=\"font-bold\">E-Mail</h3>\n     <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Webseite</h3>\n     <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n    </div>\n   </div>\n  </div>\n  <div class=\"md:w-1/3\">\n   <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft Energie für gute Ideen Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217864 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217865;
+    rdf:_2 _:n3-217915;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-3 gap-16";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"col-span-2 space-y-4\">\n <header class=\"mb-8\">\n  <h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n  <p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>\n </header>\n <div class=\"prose text-lg mb-8 space-y-6\">\n  <div>\n   <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n  </div>\n  <div>\n   <h3>Zielgruppen/Bedingungen</h3>\n   <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n   <p><strong>Schwerpunkte der Projekte</strong></p>\n   <ul>\n    <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n    <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n    <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n    <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n   </ul>\n   <p><strong>Antragsberechtigte</strong></p>\n   <ul>\n    <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n    <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n    <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n    <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n    <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n    <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n   </ul>\n   <p><strong>Förderfähige Kosten</strong></p>\n   <ul>\n    <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n    <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n    <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n    <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n    <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n   </ul>\n  </div>\n  <div>\n   <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n   <ol>\n    <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n    <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n    <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n   </ol>\n   <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n  </div>\n  <div>\n   <h3>Weitere Informationen</h3>\n   <ul>\n    <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n   </ul>\n  </div>\n </div>\n</div>\n<aside>\n <div class=\"prose text-lg space-y-4\">\n  <div>\n   <div class=\"font-bold\">Regionen:</div>\n   <div>Bundesweit</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Engagementbereiche:</div>\n   <div>\n    <ul>\n     <li>Bildung</li>\n     <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n     <li>Kultur, Medien und Musik</li>\n     <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n     <li>Wissenschaft und Forschung</li>\n     <li>Sonstiges</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Förderfähige Kosten:</div>\n   <div>\n    <ul>\n     <li>Honorarkosten</li>\n     <li>Personalkosten</li>\n     <li>Sachkosten</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Max. Fördersumme:</div>\n   <div>50.000€</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Bewerbungsfrist:</div>\n   <div class=\"mb-1\">Fortlaufende Förderung</div>\n  </div>\n </div>\n</aside>";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft Energie für gute Ideen Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-217865 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217866;
+    rdf:_2 _:n3-217869;
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<header class=\"mb-8\">\n <h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n <p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>\n</header>\n<div class=\"prose text-lg mb-8 space-y-6\">\n <div>\n  <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n </div>\n <div>\n  <h3>Zielgruppen/Bedingungen</h3>\n  <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n  <p><strong>Schwerpunkte der Projekte</strong></p>\n  <ul>\n   <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n   <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n   <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n   <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n  </ul>\n  <p><strong>Antragsberechtigte</strong></p>\n  <ul>\n   <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n   <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n   <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n   <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n   <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n   <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n  </ul>\n  <p><strong>Förderfähige Kosten</strong></p>\n  <ul>\n   <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n   <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n   <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n   <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n   <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n  </ul>\n </div>\n <div>\n  <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n  <ol>\n   <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n   <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n   <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n  </ol>\n  <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n </div>\n <div>\n  <h3>Weitere Informationen</h3>\n  <ul>\n   <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft Energie für gute Ideen Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung".
+_:n3-217866 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-217867;
+    rdf:_2 _:n3-217868;
+    <http://www.w3.org/1999/xhtml#class> "mb-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<h1 class=\"col-span-2 font-bold text-2xl\">Förderung der Stiftung MVV Zukunft</h1>\n<p class=\"text-lg text-gray-500\">Energie für gute Ideen</p>";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft Energie für gute Ideen".
+_:n3-217867 a <http://www.w3.org/1999/xhtml#h1>;
+    rdf:_1 "Förderung der Stiftung MVV Zukunft";
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderung der Stiftung MVV Zukunft";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft".
+_:n3-217868 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Energie für gute Ideen";
+    <http://www.w3.org/1999/xhtml#class> "text-lg text-gray-500";
+    <https://html.spec.whatwg.org/#innerHTML> "Energie für gute Ideen";
+    <https://html.spec.whatwg.org/#innerText> "Energie für gute Ideen".
+_:n3-217869 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217870;
+    rdf:_2 _:n3-217872;
+    rdf:_3 _:n3-217899;
+    rdf:_4 _:n3-217910;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg mb-8 space-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>\n</div>\n<div>\n <h3>Zielgruppen/Bedingungen</h3>\n <p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n <p><strong>Schwerpunkte der Projekte</strong></p>\n <ul>\n  <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n  <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n  <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n  <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n </ul>\n <p><strong>Antragsberechtigte</strong></p>\n <ul>\n  <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n  <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n  <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n  <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n  <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n  <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n </ul>\n <p><strong>Förderfähige Kosten</strong></p>\n <ul>\n  <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n  <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n  <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n  <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n  <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n </ul>\n</div>\n<div>\n <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n <ol>\n  <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n  <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n  <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n </ol>\n <p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>\n</div>\n<div>\n <h3>Weitere Informationen</h3>\n <ul>\n  <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert. Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.) Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden. Weitere Informationen Link zur Förderung".
+_:n3-217870 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217871;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.</p>";
+    <https://html.spec.whatwg.org/#innerText> "Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.".
+_:n3-217871 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.";
+    <https://html.spec.whatwg.org/#innerText> "Die MVV Stiftung Zukunft unterstützt Projekte, die die Energiewende aktiv voranbringen. Dazu zählen Vorhaben im Bereich Klimaschutz und nachhaltige Energieversorgung. Ebenso werden neue Formen der Einbindung der Zivilgesellschaft in den Transformationsprozess hin zu einer zukunftsfähigen Gesellschaft gefördert.".
+_:n3-217872 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217873;
+    rdf:_2 _:n3-217874;
+    rdf:_3 _:n3-217875;
+    rdf:_4 _:n3-217877;
+    rdf:_5 _:n3-217882;
+    rdf:_6 _:n3-217884;
+    rdf:_7 _:n3-217891;
+    rdf:_8 _:n3-217893;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Zielgruppen/Bedingungen</h3>\n<p>Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.</p>\n<p><strong>Schwerpunkte der Projekte</strong></p>\n<ul>\n <li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n <li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n <li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n <li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>\n</ul>\n<p><strong>Antragsberechtigte</strong></p>\n<ul>\n <li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n <li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n <li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n <li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n <li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n <li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>\n</ul>\n<p><strong>Förderfähige Kosten</strong></p>\n<ul>\n <li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n <li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n <li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n <li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n <li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende. Schwerpunkte der Projekte Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus Antragsberechtigte Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende Förderfähige Kosten Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)".
+_:n3-217873 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen".
+_:n3-217874 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.";
+    <https://html.spec.whatwg.org/#innerText> "Die Förderung umfasst die Bereiche Umwelt- und Klimaschutz, Wissenschaft und Forschung, Bildung, Kunst und Kultur sowie das demokratische Staatswesen in der Bundesrepublik Deutschland. Voraussetzung ist stets ein klarer Bezug zur Energiewende.".
+_:n3-217875 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-217876;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Schwerpunkte der Projekte</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Schwerpunkte der Projekte".
+_:n3-217876 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Schwerpunkte der Projekte";
+    <https://html.spec.whatwg.org/#innerHTML> "Schwerpunkte der Projekte";
+    <https://html.spec.whatwg.org/#innerText> "Schwerpunkte der Projekte".
+_:n3-217877 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217878;
+    rdf:_2 _:n3-217879;
+    rdf:_3 _:n3-217880;
+    rdf:_4 _:n3-217881;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e8a7cc38b8c455f6e4020e1e50b055bfc\">Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)</li>\n<li data-list-item-id=\"e1a4be23ad8b6e8231156584c29ba72bd\">Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)</li>\n<li data-list-item-id=\"ecf68f3ef17c717a609074cc5dcf9933e\">Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)</li>\n<li data-list-item-id=\"eabf97883a3baa954c3d0719dbc629052\">Wissenschaftsjournalismus</li>";
+    <https://html.spec.whatwg.org/#innerText> "Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.) Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.) Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.) Wissenschaftsjournalismus".
+_:n3-217878 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Dialog- und beteiligungsfördernde Formate (z. B. Dialogveranstaltungen, Workshops, Citizen-Science-Projekte, Labs, Reallabore etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e8a7cc38b8c455f6e4020e1e50b055bfc".
+_:n3-217879 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Vermittlungsformate (z. B. Wettbewerbe, Festivals, popularisierende Formate etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e1a4be23ad8b6e8231156584c29ba72bd".
+_:n3-217880 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Edukative Wissensvermittlungsformate (z. B. Ausstellungen, Mitmachaktionen, Lernmaterialien, Serious Games etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ecf68f3ef17c717a609074cc5dcf9933e".
+_:n3-217881 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wissenschaftsjournalismus";
+    <https://html.spec.whatwg.org/#innerHTML> "Wissenschaftsjournalismus";
+    <https://html.spec.whatwg.org/#innerText> "Wissenschaftsjournalismus";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eabf97883a3baa954c3d0719dbc629052".
+_:n3-217882 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-217883;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Antragsberechtigte</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Antragsberechtigte".
+_:n3-217883 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Antragsberechtigte";
+    <https://html.spec.whatwg.org/#innerHTML> "Antragsberechtigte";
+    <https://html.spec.whatwg.org/#innerText> "Antragsberechtigte".
+_:n3-217884 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217885;
+    rdf:_2 _:n3-217886;
+    rdf:_3 _:n3-217887;
+    rdf:_4 _:n3-217888;
+    rdf:_5 _:n3-217889;
+    rdf:_6 _:n3-217890;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e36536ffba1ab5732aab8331ae648c1ca\">Hochschulen und Universitäten</li>\n<li data-list-item-id=\"e1a2e9ee07dfcccfc0192739b190192e4\">Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen</li>\n<li data-list-item-id=\"ea7165b354c95d8d9bd6f1db9c06754ec\">Kultur- und Bildungseinrichtungen, Museen</li>\n<li data-list-item-id=\"e892f513880056605c0820ff66b74cea4\">Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)</li>\n<li data-list-item-id=\"e59198a11d7c1fc760753a077f5e45c18\">Wissenschaftler*innen</li>\n<li data-list-item-id=\"e35eb2e58d6b1b613cf77b06329155867\">Studierende</li>";
+    <https://html.spec.whatwg.org/#innerText> "Hochschulen und Universitäten Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen Kultur- und Bildungseinrichtungen, Museen Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen) Wissenschaftler*innen Studierende".
+_:n3-217885 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Hochschulen und Universitäten";
+    <https://html.spec.whatwg.org/#innerHTML> "Hochschulen und Universitäten";
+    <https://html.spec.whatwg.org/#innerText> "Hochschulen und Universitäten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e36536ffba1ab5732aab8331ae648c1ca".
+_:n3-217886 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen";
+    <https://html.spec.whatwg.org/#innerText> "Außeruniversitäre Forschungs- und Wissenschaftseinrichtungen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e1a2e9ee07dfcccfc0192739b190192e4".
+_:n3-217887 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kultur- und Bildungseinrichtungen, Museen";
+    <https://html.spec.whatwg.org/#innerHTML> "Kultur- und Bildungseinrichtungen, Museen";
+    <https://html.spec.whatwg.org/#innerText> "Kultur- und Bildungseinrichtungen, Museen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ea7165b354c95d8d9bd6f1db9c06754ec".
+_:n3-217888 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)";
+    <https://html.spec.whatwg.org/#innerHTML> "Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)";
+    <https://html.spec.whatwg.org/#innerText> "Nichtstaatliche Organisationen (z. B. Initiativen, Vereine, Verbände, Stiftungen)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e892f513880056605c0820ff66b74cea4".
+_:n3-217889 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wissenschaftler*innen";
+    <https://html.spec.whatwg.org/#innerHTML> "Wissenschaftler*innen";
+    <https://html.spec.whatwg.org/#innerText> "Wissenschaftler*innen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e59198a11d7c1fc760753a077f5e45c18".
+_:n3-217890 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Studierende";
+    <https://html.spec.whatwg.org/#innerHTML> "Studierende";
+    <https://html.spec.whatwg.org/#innerText> "Studierende";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e35eb2e58d6b1b613cf77b06329155867".
+_:n3-217891 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-217892;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Förderfähige Kosten</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten".
+_:n3-217892 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Förderfähige Kosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten".
+_:n3-217893 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217894;
+    rdf:_2 _:n3-217895;
+    rdf:_3 _:n3-217896;
+    rdf:_4 _:n3-217897;
+    rdf:_5 _:n3-217898;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"ee70e5d73bbb98723855509fb07109c00\">Personalkosten</li>\n<li data-list-item-id=\"e097573e9782d3edfe5f862e8747e913b\">Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)</li>\n<li data-list-item-id=\"eb6f383809ec20c98316b2221be0d08a0\">Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)</li>\n<li data-list-item-id=\"e3505ed40dfa25fa273786aff78aa2cbb\">Weiterbildungen</li>\n<li data-list-item-id=\"ebfc82675f76c93514126f36153006be4\">Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)</li>";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.) Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.) Weiterbildungen Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)".
+_:n3-217894 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Personalkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Personalkosten";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee70e5d73bbb98723855509fb07109c00".
+_:n3-217895 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Laufende Sachmittel (z. B. Reisekosten, Veranstaltungen, Verbrauchsmaterial, Druckkosten etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e097573e9782d3edfe5f862e8747e913b".
+_:n3-217896 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Aufträge (z. B. Webseitenentwicklung, Dienstleister, etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eb6f383809ec20c98316b2221be0d08a0".
+_:n3-217897 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Weiterbildungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weiterbildungen";
+    <https://html.spec.whatwg.org/#innerText> "Weiterbildungen";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e3505ed40dfa25fa273786aff78aa2cbb".
+_:n3-217898 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)";
+    <https://html.spec.whatwg.org/#innerHTML> "Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)";
+    <https://html.spec.whatwg.org/#innerText> "Einmalige Sachkosten (z.B. Anschaffung von Geräten, Literatur etc.)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ebfc82675f76c93514126f36153006be4".
+_:n3-217899 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217900;
+    rdf:_2 _:n3-217901;
+    rdf:_3 _:n3-217909;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Hinweise zur Antragstellung/Bewerbung</h3>\n<ol>\n <li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n <li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n <li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>\n</ol>\n<p>Anträge können fortlaufend eingereicht werden.&nbsp;</p>";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de. Anträge können fortlaufend eingereicht werden.".
+_:n3-217900 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerHTML> "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung".
+_:n3-217901 a <http://www.w3.org/1999/xhtml#ol>;
+    rdf:_1 _:n3-217902;
+    rdf:_2 _:n3-217903;
+    rdf:_3 _:n3-217907;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"ecd0e831311972c933ff916e6732c5ee7\">Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.</li>\n<li data-list-item-id=\"ea528e9365053f57edf54eb8db0aa1973\">Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.</li>\n<li data-list-item-id=\"e5dc29668cc5ffb7282d6013b19e11811\">Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.</li>";
+    <https://html.spec.whatwg.org/#innerText> "Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet. Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten. Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de.".
+_:n3-217902 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.";
+    <https://html.spec.whatwg.org/#innerHTML> "Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.";
+    <https://html.spec.whatwg.org/#innerText> "Formulieren Sie Ihre Projektidee und beschreiben Sie, welchen Beitrag sie zur Energiewende oder zu gesellschaftlicher Nachhaltigkeit leistet.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ecd0e831311972c933ff916e6732c5ee7".
+_:n3-217903 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Fassen Sie Ihr Vorhaben in einem strukturierten ";
+    rdf:_2 _:n3-217904;
+    rdf:_3 _:n3-217906;
+    rdf:_4 "zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.";
+    <https://html.spec.whatwg.org/#innerHTML> "Fassen Sie Ihr Vorhaben in einem strukturierten <a href=\"https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf\"><strong>Antrag</strong></a><strong> </strong>zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.";
+    <https://html.spec.whatwg.org/#innerText> "Fassen Sie Ihr Vorhaben in einem strukturierten Antrag zusammen. Er sollte eine klare Zielsetzung, einen realistischen Zeitplan und eine transparente Budgetplanung enthalten.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ea528e9365053f57edf54eb8db0aa1973".
+_:n3-217904 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-217905;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Antrag</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Antrag";
+    <http://www.w3.org/1999/xhtml#href> "https://www.mvv-stiftung-zukunft.de/wp-content/uploads/go-x/u/7080e77c-7dd6-4a72-a56f-63f04c2a379b/Antragsformular_Foerderung_MSZ.pdf".
+_:n3-217905 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Antrag";
+    <https://html.spec.whatwg.org/#innerHTML> "Antrag";
+    <https://html.spec.whatwg.org/#innerText> "Antrag".
+_:n3-217906 a <http://www.w3.org/1999/xhtml#strong>.
+_:n3-217907 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an ";
+    rdf:_2 _:n3-217908;
+    rdf:_3 ".";
+    <https://html.spec.whatwg.org/#innerHTML> "Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an <a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>.";
+    <https://html.spec.whatwg.org/#innerText> "Bitte füllen Sie das Antragsformular vollständig aus und senden es anschließend per E-Mail an info@mvv-stiftung-zukunft.de.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e5dc29668cc5ffb7282d6013b19e11811".
+_:n3-217908 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "info@mvv-stiftung-zukunft.de";
+    <https://html.spec.whatwg.org/#innerHTML> "info@mvv-stiftung-zukunft.de";
+    <https://html.spec.whatwg.org/#innerText> "info@mvv-stiftung-zukunft.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:info@mvv-stiftung-zukunft.de".
+_:n3-217909 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Anträge können fortlaufend eingereicht werden.&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "Anträge können fortlaufend eingereicht werden.&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Anträge können fortlaufend eingereicht werden.".
+_:n3-217910 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217911;
+    rdf:_2 _:n3-217912;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Weitere Informationen</h3>\n<ul>\n <li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen Link zur Förderung".
+_:n3-217911 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen".
+_:n3-217912 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217913;
+    <https://html.spec.whatwg.org/#innerHTML> "<li><a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a></li>";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung".
+_:n3-217913 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-217914;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.mvv-stiftung-zukunft.de/foerderung/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zur Förderung</a>";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung".
+_:n3-217914 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Link zur Förderung";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Link zur Förderung";
+    <https://html.spec.whatwg.org/#innerText> "Link zur Förderung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.mvv-stiftung-zukunft.de/foerderung/";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217915 a <http://www.w3.org/1999/xhtml#aside>;
+    rdf:_1 _:n3-217916;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"prose text-lg space-y-4\">\n <div>\n  <div class=\"font-bold\">Regionen:</div>\n  <div>Bundesweit</div>\n </div>\n <div>\n  <div class=\"font-bold\">Engagementbereiche:</div>\n  <div>\n   <ul>\n    <li>Bildung</li>\n    <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n    <li>Kultur, Medien und Musik</li>\n    <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n    <li>Wissenschaft und Forschung</li>\n    <li>Sonstiges</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Förderfähige Kosten:</div>\n  <div>\n   <ul>\n    <li>Honorarkosten</li>\n    <li>Personalkosten</li>\n    <li>Sachkosten</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Max. Fördersumme:</div>\n  <div>50.000€</div>\n </div>\n <div>\n  <div class=\"font-bold\">Bewerbungsfrist:</div>\n  <div class=\"mb-1\">Fortlaufende Förderung</div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-217916 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217917;
+    rdf:_2 _:n3-217920;
+    rdf:_3 _:n3-217930;
+    rdf:_4 _:n3-217937;
+    rdf:_5 _:n3-217940;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <div class=\"font-bold\">Regionen:</div>\n <div>Bundesweit</div>\n</div>\n<div>\n <div class=\"font-bold\">Engagementbereiche:</div>\n <div>\n  <ul>\n   <li>Bildung</li>\n   <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n   <li>Kultur, Medien und Musik</li>\n   <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n   <li>Wissenschaft und Forschung</li>\n   <li>Sonstiges</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Förderfähige Kosten:</div>\n <div>\n  <ul>\n   <li>Honorarkosten</li>\n   <li>Personalkosten</li>\n   <li>Sachkosten</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Max. Fördersumme:</div>\n <div>50.000€</div>\n</div>\n<div>\n <div class=\"font-bold\">Bewerbungsfrist:</div>\n <div class=\"mb-1\">Fortlaufende Förderung</div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten Max. Fördersumme: 50.000€ Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-217917 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217918;
+    rdf:_2 _:n3-217919;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Regionen:</div>\n<div>Bundesweit</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit".
+_:n3-217918 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Regionen:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Regionen:";
+    <https://html.spec.whatwg.org/#innerText> "Regionen:".
+_:n3-217919 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bundesweit";
+    <https://html.spec.whatwg.org/#innerHTML> "Bundesweit";
+    <https://html.spec.whatwg.org/#innerText> "Bundesweit".
+_:n3-217920 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217921;
+    rdf:_2 _:n3-217922;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Engagementbereiche:</div>\n<div>\n <ul>\n  <li>Bildung</li>\n  <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n  <li>Kultur, Medien und Musik</li>\n  <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n  <li>Wissenschaft und Forschung</li>\n  <li>Sonstiges</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche: Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges".
+_:n3-217921 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Engagementbereiche:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagementbereiche:";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche:".
+_:n3-217922 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217923;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Bildung</li>\n <li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n <li>Kultur, Medien und Musik</li>\n <li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n <li>Wissenschaft und Forschung</li>\n <li>Sonstiges</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges".
+_:n3-217923 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217924;
+    rdf:_2 _:n3-217925;
+    rdf:_3 _:n3-217926;
+    rdf:_4 _:n3-217927;
+    rdf:_5 _:n3-217928;
+    rdf:_6 _:n3-217929;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Bildung</li>\n<li>Engagement für gesellschaftlichen Zusammenhalt/ Demokratie</li>\n<li>Kultur, Medien und Musik</li>\n<li>Umwelt-/Naturschutz, Klimaschutz und Tierschutz</li>\n<li>Wissenschaft und Forschung</li>\n<li>Sonstiges</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Engagement für gesellschaftlichen Zusammenhalt/ Demokratie Kultur, Medien und Musik Umwelt-/Naturschutz, Klimaschutz und Tierschutz Wissenschaft und Forschung Sonstiges".
+_:n3-217924 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bildung";
+    <https://html.spec.whatwg.org/#innerHTML> "Bildung";
+    <https://html.spec.whatwg.org/#innerText> "Bildung".
+_:n3-217925 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Engagement für gesellschaftlichen Zusammenhalt/ Demokratie";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagement für gesellschaftlichen Zusammenhalt/ Demokratie";
+    <https://html.spec.whatwg.org/#innerText> "Engagement für gesellschaftlichen Zusammenhalt/ Demokratie".
+_:n3-217926 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerHTML> "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerText> "Kultur, Medien und Musik".
+_:n3-217927 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Umwelt-/Naturschutz, Klimaschutz und Tierschutz";
+    <https://html.spec.whatwg.org/#innerHTML> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz";
+    <https://html.spec.whatwg.org/#innerText> "Umwelt-/Naturschutz, Klimaschutz und Tierschutz".
+_:n3-217928 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Wissenschaft und Forschung";
+    <https://html.spec.whatwg.org/#innerHTML> "Wissenschaft und Forschung";
+    <https://html.spec.whatwg.org/#innerText> "Wissenschaft und Forschung".
+_:n3-217929 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sonstiges";
+    <https://html.spec.whatwg.org/#innerHTML> "Sonstiges";
+    <https://html.spec.whatwg.org/#innerText> "Sonstiges".
+_:n3-217930 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217931;
+    rdf:_2 _:n3-217932;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Förderfähige Kosten:</div>\n<div>\n <ul>\n  <li>Honorarkosten</li>\n  <li>Personalkosten</li>\n  <li>Sachkosten</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten: Honorarkosten Personalkosten Sachkosten".
+_:n3-217931 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Förderfähige Kosten:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten:";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten:".
+_:n3-217932 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217933;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Honorarkosten</li>\n <li>Personalkosten</li>\n <li>Sachkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten Personalkosten Sachkosten".
+_:n3-217933 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-217934;
+    rdf:_2 _:n3-217935;
+    rdf:_3 _:n3-217936;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Honorarkosten</li>\n<li>Personalkosten</li>\n<li>Sachkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten Personalkosten Sachkosten".
+_:n3-217934 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten".
+_:n3-217935 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Personalkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Personalkosten";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten".
+_:n3-217936 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten".
+_:n3-217937 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217938;
+    rdf:_2 _:n3-217939;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Max. Fördersumme:</div>\n<div>50.000€</div>";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme: 50.000€".
+_:n3-217938 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Max. Fördersumme:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Max. Fördersumme:";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme:".
+_:n3-217939 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "50.000€";
+    <https://html.spec.whatwg.org/#innerHTML> "50.000€";
+    <https://html.spec.whatwg.org/#innerText> "50.000€".
+_:n3-217940 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217941;
+    rdf:_2 _:n3-217942;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Bewerbungsfrist:</div>\n<div class=\"mb-1\">Fortlaufende Förderung</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-217941 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bewerbungsfrist:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Bewerbungsfrist:";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist:".
+_:n3-217942 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Fortlaufende Förderung";
+    <http://www.w3.org/1999/xhtml#class> "mb-1";
+    <https://html.spec.whatwg.org/#innerHTML> "Fortlaufende Förderung";
+    <https://html.spec.whatwg.org/#innerText> "Fortlaufende Förderung".
+_:n3-217943 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217944;
+    <http://www.w3.org/1999/xhtml#class> "px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n <div class=\"grow\">\n  <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n  <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n   <div>\n    <h3 class=\"font-bold\">E-Mail</h3>\n    <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Webseite</h3>\n    <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n   </div>\n  </div>\n </div>\n <div class=\"md:w-1/3\">\n  <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217944 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217945;
+    rdf:_2 _:n3-217957;
+    <http://www.w3.org/1999/xhtml#class> "space-y-4 text-lg md:flex flex-row gap-12";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grow\">\n <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n  <div>\n   <h3 class=\"font-bold\">E-Mail</h3>\n   <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Webseite</h3>\n   <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n  </div>\n </div>\n</div>\n<div class=\"md:w-1/3\">\n <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217945 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217946;
+    rdf:_2 _:n3-217948;
+    <http://www.w3.org/1999/xhtml#class> "grow";
+    <https://html.spec.whatwg.org/#innerHTML> "<h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a></h2>\n<div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n <div>\n  <h3 class=\"font-bold\">E-Mail</h3>\n  <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Webseite</h3>\n  <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Stiftung MVV Zukunft E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217946 a <http://www.w3.org/1999/xhtml#h2>;
+    rdf:_1 _:n3-217947;
+    <http://www.w3.org/1999/xhtml#class> "mb-8 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft\" class=\"link\">Stiftung MVV Zukunft</a>";
+    <https://html.spec.whatwg.org/#innerText> "Stiftung MVV Zukunft".
+_:n3-217947 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Stiftung MVV Zukunft";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Stiftung MVV Zukunft";
+    <https://html.spec.whatwg.org/#innerText> "Stiftung MVV Zukunft";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/institutionen/39867-stiftung-mvv-zukunft".
+_:n3-217948 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217949;
+    rdf:_2 _:n3-217953;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <h3 class=\"font-bold\">E-Mail</h3>\n <p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Webseite</h3>\n <p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail info@mvv-stiftung-zukunft.de Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217949 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217950;
+    rdf:_2 _:n3-217951;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">E-Mail</h3>\n<p><a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail info@mvv-stiftung-zukunft.de".
+_:n3-217950 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "E-Mail";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "E-Mail";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail".
+_:n3-217951 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-217952;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"mailto:info@mvv-stiftung-zukunft.de\">info@mvv-stiftung-zukunft.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "info@mvv-stiftung-zukunft.de".
+_:n3-217952 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "info@mvv-stiftung-zukunft.de";
+    <https://html.spec.whatwg.org/#innerHTML> "info@mvv-stiftung-zukunft.de";
+    <https://html.spec.whatwg.org/#innerText> "info@mvv-stiftung-zukunft.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:info@mvv-stiftung-zukunft.de".
+_:n3-217953 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217954;
+    rdf:_2 _:n3-217955;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Webseite</h3>\n<p><a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Webseite www.mvv-stiftung-zukunft.de/".
+_:n3-217954 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Webseite";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Webseite";
+    <https://html.spec.whatwg.org/#innerText> "Webseite".
+_:n3-217955 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-217956;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.mvv-stiftung-zukunft.de/\" target=\"_blank\">www.mvv-stiftung-zukunft.de/</a>";
+    <https://html.spec.whatwg.org/#innerText> "www.mvv-stiftung-zukunft.de/".
+_:n3-217956 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "www.mvv-stiftung-zukunft.de/";
+    <https://html.spec.whatwg.org/#innerHTML> "www.mvv-stiftung-zukunft.de/";
+    <https://html.spec.whatwg.org/#innerText> "www.mvv-stiftung-zukunft.de/";
+    <http://www.w3.org/1999/xhtml#href> "https://www.mvv-stiftung-zukunft.de/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-217957 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217958;
+    <http://www.w3.org/1999/xhtml#class> "md:w-1/3";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png\" width=\"800\" height=\"261\">".
+_:n3-217958 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-full max-w-[360px] mx-auto";
+    <http://www.w3.org/1999/xhtml#height> "261";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/MVVStiftungZukunft_Logo_RGB.png";
+    <http://www.w3.org/1999/xhtml#width> "800".
+_:n3-217959 a <http://www.w3.org/1999/xhtml#footer>;
+    rdf:_1 _:n3-217960;
+    <http://www.w3.org/1999/xhtml#class> "container mt-24";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n <nav class=\"flex flex-row flex-wrap -mx-1\">\n  <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n  <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n </nav>\n <div class=\"max-w-[240px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-217960 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217961;
+    rdf:_2 _:n3-217965;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row flex-wrap -mx-1\">\n <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n</nav>\n<div class=\"max-w-[240px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-217961 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-217962;
+    rdf:_2 _:n3-217963;
+    rdf:_3 _:n3-217964;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap -mx-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<p class=\"mr-6 p-1 opacity-70\">©2026</p>\n<a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-217962 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "©2026";
+    <http://www.w3.org/1999/xhtml#class> "mr-6 p-1 opacity-70";
+    <https://html.spec.whatwg.org/#innerHTML> "©2026";
+    <https://html.spec.whatwg.org/#innerText> "©2026".
+_:n3-217963 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Impressum";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Impressum";
+    <https://html.spec.whatwg.org/#innerText> "Impressum";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/impressum".
+_:n3-217964 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Datenschutzerklärung";
+    <https://html.spec.whatwg.org/#innerText> "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/".
+_:n3-217965 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-217966;
+    <http://www.w3.org/1999/xhtml#class> "max-w-[240px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">".
+_:n3-217966 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300".
+_:n3-217967 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n";
+    <https://html.spec.whatwg.org/#innerHTML> "var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();".
+_:n3-217968 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft";
+    <http://www.w3.org/1999/xhtml#rel> "canonical".
+_:n3-217969 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft";
+    <http://www.w3.org/1999/xhtml#property> "og:url".
+_:n3-217970 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/foerderung-der-stiftung-mvv-zukunft";
+    <http://www.w3.org/1999/xhtml#name> "twitter:url".
+_:n3-217971 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "de";
+    <http://www.w3.org/1999/xhtml#property> "og:locale".
+_:n3-217972 a <http://www.w3.org/1999/xhtml#title>;
+    rdf:_1 "Förderung der Stiftung MVV Zukunft  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderung der Stiftung MVV Zukunft  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerText> "Förderung der Stiftung MVV Zukunft  –  Förderdatenbank".
+_:n3-217973 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "description".
+_:n3-217974 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "width=device-width,initial-scale=1,viewport-fit=cover";
+    <http://www.w3.org/1999/xhtml#name> "viewport".

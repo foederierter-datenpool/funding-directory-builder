@@ -1,0 +1,751 @@
+@prefix xyz: <http://sparql.xyz/facade-x/data/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+_:n3-260572 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260573;
+    rdf:_10 _:n3-260574;
+    rdf:_11 _:n3-260575;
+    rdf:_12 _:n3-260576;
+    rdf:_13 _:n3-260577;
+    rdf:_14 _:n3-260578;
+    rdf:_15 _:n3-260579;
+    rdf:_16 _:n3-260580;
+    rdf:_17 _:n3-260581;
+    rdf:_18 _:n3-260582;
+    rdf:_19 _:n3-260583;
+    rdf:_2 _:n3-260584;
+    rdf:_20 _:n3-260585;
+    rdf:_21 _:n3-260586;
+    rdf:_22 _:n3-260587;
+    rdf:_23 _:n3-260604;
+    rdf:_24 _:n3-260609;
+    rdf:_25 _:n3-260699;
+    rdf:_26 _:n3-260707;
+    rdf:_3 _:n3-260708;
+    rdf:_4 _:n3-260709;
+    rdf:_5 _:n3-260710;
+    rdf:_6 _:n3-260711;
+    rdf:_7 _:n3-260712;
+    rdf:_8 _:n3-260713;
+    rdf:_9 _:n3-260714;
+    <http://www.w3.org/1999/xhtml#class> "cdp-record";
+    <http://www.w3.org/1999/xhtml#data-name> "perspektive-donau";
+    <https://html.spec.whatwg.org/#innerHTML> "<meta charset=\"utf-8\">\n<link rel=\"home\" href=\"https://foerderdatenbank.d-s-e-e.de/\">\n<link rel=\"canonical\" href=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau\">\n<meta property=\"og:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau\">\n<meta name=\"twitter:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau\">\n<meta property=\"og:locale\" content=\"de\">\n<title>Perspektive Donau  –  Förderdatenbank</title>\n<meta name=\"description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Deutsche Stiftung für Engagement und Ehrenamt\">\n<meta property=\"og:title\" content=\"Perspektive Donau\">\n<meta property=\"og:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"twitter:title\" content=\"Perspektive Donau\">\n<meta name=\"twitter:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\">\n<script type=\"module\">!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();</script>\n<script type=\"module\" src=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js\" crossorigin onload=\"e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);\"></script>\n<link href=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css\" rel=\"stylesheet\"> \n<div class=\"container flex flex-row justify-end my-4\">\n <div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n  <nav class=\"flex flex-row my-2\">\n   <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n  </nav>\n  <div class=\"flex flex-row divide-x my-2\">\n   <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n  </div>\n </div>\n</div>\n<header class=\"container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default\">\n <a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n <p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>\n</header>\n<main class=\"my-8\">\n <nav class=\"container\">\n  <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n   <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Perspektive Donau</span>\n  </div>\n </nav>\n <article class=\"container\">\n  <div class=\"grid lg:grid-cols-3 gap-16\">\n   <div class=\"col-span-2 space-y-4\">\n    <header class=\"mb-8\">\n     <h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n     <p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>\n    </header>\n    <div class=\"prose text-lg mb-8 space-y-6\">\n     <div>\n      <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n      <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n      <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n      <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n      <ul>\n       <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n       <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n       <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n      </ul>\n      <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n      <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n     </div>\n     <div>\n      <h3>Weitere Informationen</h3>\n      <ul>\n       <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n       <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n      </ul>\n     </div>\n    </div>\n   </div>\n   <aside>\n    <div class=\"prose text-lg space-y-4\">\n     <div>\n      <div class=\"font-bold\">Regionen:</div>\n      <div>\n       <ul>\n        <li>Baden-Württemberg</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Engagementbereiche:</div>\n      <div>\n       <ul>\n        <li>Bildung</li>\n        <li>Kultur, Medien und Musik</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Förderfähige Kosten:</div>\n      <div>\n       <ul>\n        <li>Personalkosten</li>\n        <li>Sachkosten</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Max. Fördersumme:</div>\n      <div>50.000 Euro</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Eigenmittel benötigt:</div>\n      <div>Ja</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Bewerbungsfrist:</div>\n      <div class=\"mb-1\">Fortlaufende Förderung</div>\n     </div>\n    </div>\n   </aside>\n  </div>\n  <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n   <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n    <div class=\"grow\">\n     <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n     <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n      <div>\n       <p>Kriegsbergstraße 42,\n        <br>\n        70174 Stuttgart</p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">E-Mail</h3>\n       <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Webseite</h3>\n       <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Telefon</h3>\n       <p>0711 248 476 0</p>\n      </div>\n     </div>\n    </div>\n    <div class=\"md:w-1/3\">\n     <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">\n    </div>\n   </div>\n  </div>\n </article>\n</main>\n<footer class=\"container mt-24\">\n <div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n  <nav class=\"flex flex-row flex-wrap -mx-1\">\n   <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n   <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n  </nav>\n  <div class=\"max-w-[240px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n  </div>\n </div>\n</footer>\n<script>\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n</script>";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau  –  Förderdatenbank Newsletter X Facebook Instagram LinkedIn Zur Startseite Förderdatenbank der DSEE Förderdatenbank der DSEE>Perspektive Donau Perspektive Donau Bildung, Kultur und Zivilgesellschaft Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0 ©2026 Impressum Datenschutzerklärung".
+_:n3-260573 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#charset> "utf-8".
+_:n3-260574 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "strict-origin-when-cross-origin";
+    <http://www.w3.org/1999/xhtml#name> "referrer".
+_:n3-260575 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "website";
+    <http://www.w3.org/1999/xhtml#property> "og:type".
+_:n3-260576 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#property> "og:site_name".
+_:n3-260577 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Perspektive Donau";
+    <http://www.w3.org/1999/xhtml#property> "og:title".
+_:n3-260578 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#property> "og:description".
+_:n3-260579 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Perspektive Donau";
+    <http://www.w3.org/1999/xhtml#name> "twitter:title".
+_:n3-260580 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "twitter:description".
+_:n3-260581 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-32x32.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "32x32".
+_:n3-260582 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-16x16.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "16x16".
+_:n3-260583 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <https://html.spec.whatwg.org/#innerHTML> "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-260584 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/";
+    <http://www.w3.org/1999/xhtml#rel> "home".
+_:n3-260585 a <http://www.w3.org/1999/xhtml#script>;
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js";
+    <http://www.w3.org/1999/xhtml#crossorigin> "";
+    <http://www.w3.org/1999/xhtml#onload> "e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-260586 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css";
+    <http://www.w3.org/1999/xhtml#rel> "stylesheet".
+_:n3-260587 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260588;
+    <http://www.w3.org/1999/xhtml#class> "container flex flex-row justify-end my-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n <nav class=\"flex flex-row my-2\">\n  <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n </nav>\n <div class=\"flex flex-row divide-x my-2\">\n  <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-260588 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260589;
+    rdf:_2 _:n3-260591;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap items-center -mx-1 select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row my-2\">\n <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n</nav>\n<div class=\"flex flex-row divide-x my-2\">\n <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-260589 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-260590;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter".
+_:n3-260590 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Newsletter";
+    <http://www.w3.org/1999/xhtml#class> "block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/".
+_:n3-260591 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260592;
+    rdf:_2 _:n3-260595;
+    rdf:_3 _:n3-260598;
+    rdf:_4 _:n3-260601;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row divide-x my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>";
+    <https://html.spec.whatwg.org/#innerText> "X Facebook Instagram LinkedIn".
+_:n3-260592 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-260593;
+    rdf:_2 _:n3-260594;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span>";
+    <https://html.spec.whatwg.org/#innerText> "X";
+    <http://www.w3.org/1999/xhtml#title> "X";
+    <http://www.w3.org/1999/xhtml#href> "https://x.com/d_s_e_e";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260593 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo X";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-260594 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "X";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "X";
+    <https://html.spec.whatwg.org/#innerText> "X".
+_:n3-260595 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-260596;
+    rdf:_2 _:n3-260597;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span>";
+    <https://html.spec.whatwg.org/#innerText> "Facebook";
+    <http://www.w3.org/1999/xhtml#title> "Facebook";
+    <http://www.w3.org/1999/xhtml#href> "https://www.facebook.com/EngagementStiftung/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260596 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Facebook";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-260597 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Facebook";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Facebook";
+    <https://html.spec.whatwg.org/#innerText> "Facebook".
+_:n3-260598 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-260599;
+    rdf:_2 _:n3-260600;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span>";
+    <https://html.spec.whatwg.org/#innerText> "Instagram";
+    <http://www.w3.org/1999/xhtml#title> "Instagram";
+    <http://www.w3.org/1999/xhtml#href> "https://www.instagram.com/engagement_und_ehrenamt/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260599 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Instagram";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-260600 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Instagram";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Instagram";
+    <https://html.spec.whatwg.org/#innerText> "Instagram".
+_:n3-260601 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-260602;
+    rdf:_2 _:n3-260603;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span>";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#title> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#href> "https://www.linkedin.com/company/dsee/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260602 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo LinkedIn";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-260603 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "LinkedIn";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "LinkedIn";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn".
+_:n3-260604 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-260605;
+    rdf:_2 _:n3-260608;
+    <http://www.w3.org/1999/xhtml#class> "container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n<p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite Förderdatenbank der DSEE".
+_:n3-260605 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-260606;
+    rdf:_2 _:n3-260607;
+    <http://www.w3.org/1999/xhtml#class> "block my-2 w-full max-w-md";
+    <https://html.spec.whatwg.org/#innerHTML> "<span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\">";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-260606 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Zur Startseite";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite".
+_:n3-260607 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300";
+    <http://www.w3.org/1999/xhtml#fetchpriority> "high".
+_:n3-260608 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "my-2 font-medium text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE".
+_:n3-260609 a <http://www.w3.org/1999/xhtml#main>;
+    rdf:_1 _:n3-260610;
+    rdf:_2 _:n3-260615;
+    <http://www.w3.org/1999/xhtml#class> "my-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"container\">\n <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n  <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Perspektive Donau</span>\n </div>\n</nav>\n<article class=\"container\">\n <div class=\"grid lg:grid-cols-3 gap-16\">\n  <div class=\"col-span-2 space-y-4\">\n   <header class=\"mb-8\">\n    <h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n    <p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>\n   </header>\n   <div class=\"prose text-lg mb-8 space-y-6\">\n    <div>\n     <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n     <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n     <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n     <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n     <ul>\n      <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n      <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n      <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n     </ul>\n     <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n     <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n    </div>\n    <div>\n     <h3>Weitere Informationen</h3>\n     <ul>\n      <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n      <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n     </ul>\n    </div>\n   </div>\n  </div>\n  <aside>\n   <div class=\"prose text-lg space-y-4\">\n    <div>\n     <div class=\"font-bold\">Regionen:</div>\n     <div>\n      <ul>\n       <li>Baden-Württemberg</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Engagementbereiche:</div>\n     <div>\n      <ul>\n       <li>Bildung</li>\n       <li>Kultur, Medien und Musik</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Förderfähige Kosten:</div>\n     <div>\n      <ul>\n       <li>Personalkosten</li>\n       <li>Sachkosten</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Max. Fördersumme:</div>\n     <div>50.000 Euro</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Eigenmittel benötigt:</div>\n     <div>Ja</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Bewerbungsfrist:</div>\n     <div class=\"mb-1\">Fortlaufende Förderung</div>\n    </div>\n   </div>\n  </aside>\n </div>\n <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n  <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n   <div class=\"grow\">\n    <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n    <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n     <div>\n      <p>Kriegsbergstraße 42,\n       <br>\n       70174 Stuttgart</p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">E-Mail</h3>\n      <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Webseite</h3>\n      <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Telefon</h3>\n      <p>0711 248 476 0</p>\n     </div>\n    </div>\n   </div>\n   <div class=\"md:w-1/3\">\n    <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">\n   </div>\n  </div>\n </div>\n</article>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Perspektive Donau Perspektive Donau Bildung, Kultur und Zivilgesellschaft Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260610 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-260611;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Perspektive Donau</span>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Perspektive Donau".
+_:n3-260611 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260612;
+    rdf:_2 _:n3-260613;
+    rdf:_3 _:n3-260614;
+    <http://www.w3.org/1999/xhtml#class> "my-8 py-3 border-t-2 border-gray select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Perspektive Donau</span>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Perspektive Donau".
+_:n3-260612 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-260613 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "&gt;";
+    <http://www.w3.org/1999/xhtml#class> "px-1 text-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "&gt;";
+    <https://html.spec.whatwg.org/#innerText> ">".
+_:n3-260614 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Perspektive Donau";
+    <https://html.spec.whatwg.org/#innerHTML> "Perspektive Donau";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau".
+_:n3-260615 a <http://www.w3.org/1999/xhtml#article>;
+    rdf:_1 _:n3-260616;
+    rdf:_2 _:n3-260677;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grid lg:grid-cols-3 gap-16\">\n <div class=\"col-span-2 space-y-4\">\n  <header class=\"mb-8\">\n   <h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n   <p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>\n  </header>\n  <div class=\"prose text-lg mb-8 space-y-6\">\n   <div>\n    <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n    <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n    <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n    <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n    <ul>\n     <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n     <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n     <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n    </ul>\n    <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n    <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n   </div>\n   <div>\n    <h3>Weitere Informationen</h3>\n    <ul>\n     <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n     <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n    </ul>\n   </div>\n  </div>\n </div>\n <aside>\n  <div class=\"prose text-lg space-y-4\">\n   <div>\n    <div class=\"font-bold\">Regionen:</div>\n    <div>\n     <ul>\n      <li>Baden-Württemberg</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Engagementbereiche:</div>\n    <div>\n     <ul>\n      <li>Bildung</li>\n      <li>Kultur, Medien und Musik</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Förderfähige Kosten:</div>\n    <div>\n     <ul>\n      <li>Personalkosten</li>\n      <li>Sachkosten</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Max. Fördersumme:</div>\n    <div>50.000 Euro</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Eigenmittel benötigt:</div>\n    <div>Ja</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Bewerbungsfrist:</div>\n    <div class=\"mb-1\">Fortlaufende Förderung</div>\n   </div>\n  </div>\n </aside>\n</div>\n<div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n  <div class=\"grow\">\n   <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n   <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n    <div>\n     <p>Kriegsbergstraße 42,\n      <br>\n      70174 Stuttgart</p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">E-Mail</h3>\n     <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Webseite</h3>\n     <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Telefon</h3>\n     <p>0711 248 476 0</p>\n    </div>\n   </div>\n  </div>\n  <div class=\"md:w-1/3\">\n   <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau Bildung, Kultur und Zivilgesellschaft Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260616 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260617;
+    rdf:_2 _:n3-260649;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-3 gap-16";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"col-span-2 space-y-4\">\n <header class=\"mb-8\">\n  <h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n  <p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>\n </header>\n <div class=\"prose text-lg mb-8 space-y-6\">\n  <div>\n   <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n   <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n   <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n   <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n   <ul>\n    <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n    <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n    <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n   </ul>\n   <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n   <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n  </div>\n  <div>\n   <h3>Weitere Informationen</h3>\n   <ul>\n    <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n    <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n   </ul>\n  </div>\n </div>\n</div>\n<aside>\n <div class=\"prose text-lg space-y-4\">\n  <div>\n   <div class=\"font-bold\">Regionen:</div>\n   <div>\n    <ul>\n     <li>Baden-Württemberg</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Engagementbereiche:</div>\n   <div>\n    <ul>\n     <li>Bildung</li>\n     <li>Kultur, Medien und Musik</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Förderfähige Kosten:</div>\n   <div>\n    <ul>\n     <li>Personalkosten</li>\n     <li>Sachkosten</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Max. Fördersumme:</div>\n   <div>50.000 Euro</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Eigenmittel benötigt:</div>\n   <div>Ja</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Bewerbungsfrist:</div>\n   <div class=\"mb-1\">Fortlaufende Förderung</div>\n  </div>\n </div>\n</aside>";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau Bildung, Kultur und Zivilgesellschaft Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-260617 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260618;
+    rdf:_2 _:n3-260621;
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<header class=\"mb-8\">\n <h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n <p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>\n</header>\n<div class=\"prose text-lg mb-8 space-y-6\">\n <div>\n  <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n  <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n  <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n  <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n  <ul>\n   <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n   <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n   <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n  </ul>\n  <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n  <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n </div>\n <div>\n  <h3>Weitere Informationen</h3>\n  <ul>\n   <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n   <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau Bildung, Kultur und Zivilgesellschaft Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal".
+_:n3-260618 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-260619;
+    rdf:_2 _:n3-260620;
+    <http://www.w3.org/1999/xhtml#class> "mb-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<h1 class=\"col-span-2 font-bold text-2xl\">Perspektive Donau</h1>\n<p class=\"text-lg text-gray-500\">Bildung, Kultur und Zivilgesellschaft</p>";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau Bildung, Kultur und Zivilgesellschaft".
+_:n3-260619 a <http://www.w3.org/1999/xhtml#h1>;
+    rdf:_1 "Perspektive Donau";
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Perspektive Donau";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau".
+_:n3-260620 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Bildung, Kultur und Zivilgesellschaft";
+    <http://www.w3.org/1999/xhtml#class> "text-lg text-gray-500";
+    <https://html.spec.whatwg.org/#innerHTML> "Bildung, Kultur und Zivilgesellschaft";
+    <https://html.spec.whatwg.org/#innerText> "Bildung, Kultur und Zivilgesellschaft".
+_:n3-260621 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260622;
+    rdf:_2 _:n3-260642;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg mb-8 space-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n <p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n <p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n <p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n <ul>\n  <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n  <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n  <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n </ul>\n <p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n <p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>\n</div>\n<div>\n <h3>Weitere Informationen</h3>\n <ul>\n  <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n  <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November. Weitere Informationen Link zum Programm Link zum Antragsportal".
+_:n3-260622 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260623;
+    rdf:_2 _:n3-260624;
+    rdf:_3 _:n3-260625;
+    rdf:_4 _:n3-260626;
+    rdf:_5 _:n3-260627;
+    rdf:_6 _:n3-260637;
+    rdf:_7 _:n3-260639;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.</p>\n<p>Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.</p>\n<p>Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.</p>\n<p>Das Programm ist in drei Komponenten aufgeteilt:</p>\n<ul>\n <li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n <li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n <li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>\n</ul>\n<p>Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.</p>\n<p>Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong></p>";
+    <https://html.spec.whatwg.org/#innerText> "Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie. Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen. Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden. Das Programm ist in drei Komponenten aufgeteilt: Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt. Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden. Fristen für die Anträge der Komponente B: 30. April und 30. November.".
+_:n3-260623 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.";
+    <https://html.spec.whatwg.org/#innerText> "Die Baden-Württemberg Stiftung unterstützt Projekte in den Bereichen Bildung, Kultur und Zivilgesellschaft mit Fokus auf den Donauraum und der Umsetzung der EU-Donauraumstrategie.".
+_:n3-260624 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.";
+    <https://html.spec.whatwg.org/#innerText> "Die Bandbreite der finanzierten Projekte reicht dabei von Bildung und Qualifikation von Menschen unterschiedlicher Altersgruppen über interkulturelle Begegnungen und kommunale Vernetzungsseminare hin bis zu Unterstützungsprojekten für marginalisierte Bevölkerungsgruppen.".
+_:n3-260625 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.";
+    <https://html.spec.whatwg.org/#innerHTML> "Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.";
+    <https://html.spec.whatwg.org/#innerText> "Ein weiterer Schwerpunkt des Programms liegt in der Netzwerkbildung: Es werden nachhaltige Projekte gefördert, die mindestens zwei Kooperationspartner aus dem Donauraum mit einbeziehen. Dies schafft Synergieeffekte, indem verschiedene Organisationen miteinander in Kontakt gebracht werden.".
+_:n3-260626 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Das Programm ist in drei Komponenten aufgeteilt:";
+    <https://html.spec.whatwg.org/#innerHTML> "Das Programm ist in drei Komponenten aufgeteilt:";
+    <https://html.spec.whatwg.org/#innerText> "Das Programm ist in drei Komponenten aufgeteilt:".
+_:n3-260627 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-260628;
+    rdf:_2 _:n3-260631;
+    rdf:_3 _:n3-260634;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e7d00cb08a0c6ab7dc07319adab7b00db\">Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.</li>\n<li data-list-item-id=\"ebaedcfb6a75eeb314017145885c7abf7\">Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.</li>\n<li data-list-item-id=\"ee83e422b22e6462d4b928da291e1d722\">Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.</li>";
+    <https://html.spec.whatwg.org/#innerText> "Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt. Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt. Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt.".
+_:n3-260628 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Die&nbsp;";
+    rdf:_2 _:n3-260629;
+    rdf:_3 "&nbsp;unterstützt gemeinnützige Kleinprojekte mit";
+    rdf:_4 _:n3-260630;
+    rdf:_5 "&nbsp;pro Projekt.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die&nbsp;<strong>Förderkomponente A</strong>&nbsp;unterstützt gemeinnützige Kleinprojekte mit<strong>&nbsp;bis zu 10.000 Euro</strong>&nbsp;pro Projekt.";
+    <https://html.spec.whatwg.org/#innerText> "Die Förderkomponente A unterstützt gemeinnützige Kleinprojekte mit bis zu 10.000 Euro pro Projekt.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e7d00cb08a0c6ab7dc07319adab7b00db".
+_:n3-260629 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Förderkomponente A";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderkomponente A";
+    <https://html.spec.whatwg.org/#innerText> "Förderkomponente A".
+_:n3-260630 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "&nbsp;bis zu 10.000 Euro";
+    <https://html.spec.whatwg.org/#innerHTML> "&nbsp;bis zu 10.000 Euro";
+    <https://html.spec.whatwg.org/#innerText> "bis zu 10.000 Euro".
+_:n3-260631 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Die&nbsp;";
+    rdf:_2 _:n3-260632;
+    rdf:_3 "&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;";
+    rdf:_4 _:n3-260633;
+    rdf:_5 "&nbsp;pro Projekt.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die&nbsp;<strong>Förderkomponente B</strong>&nbsp;unterstützt&nbsp;gemeinnützige Projekte mit&nbsp;<strong>bis zu 50.000 Euro</strong>&nbsp;pro Projekt.";
+    <https://html.spec.whatwg.org/#innerText> "Die Förderkomponente B unterstützt gemeinnützige Projekte mit bis zu 50.000 Euro pro Projekt.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ebaedcfb6a75eeb314017145885c7abf7".
+_:n3-260632 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Förderkomponente B";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderkomponente B";
+    <https://html.spec.whatwg.org/#innerText> "Förderkomponente B".
+_:n3-260633 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "bis zu 50.000 Euro";
+    <https://html.spec.whatwg.org/#innerHTML> "bis zu 50.000 Euro";
+    <https://html.spec.whatwg.org/#innerText> "bis zu 50.000 Euro".
+_:n3-260634 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Die ";
+    rdf:_2 _:n3-260635;
+    rdf:_3 " unterstützt Nothilfe-Projekte mit ";
+    rdf:_4 _:n3-260636;
+    rdf:_5 " pro Projekt.";
+    <https://html.spec.whatwg.org/#innerHTML> "Die <strong>Förderkomponente Ukraine</strong> unterstützt Nothilfe-Projekte mit <strong>bis zu 50.000 Euro</strong> pro Projekt.";
+    <https://html.spec.whatwg.org/#innerText> "Die Förderkomponente Ukraine unterstützt Nothilfe-Projekte mit bis zu 50.000 Euro pro Projekt.";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ee83e422b22e6462d4b928da291e1d722".
+_:n3-260635 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Förderkomponente Ukraine";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderkomponente Ukraine";
+    <https://html.spec.whatwg.org/#innerText> "Förderkomponente Ukraine".
+_:n3-260636 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "bis zu 50.000 Euro";
+    <https://html.spec.whatwg.org/#innerHTML> "bis zu 50.000 Euro";
+    <https://html.spec.whatwg.org/#innerText> "bis zu 50.000 Euro".
+_:n3-260637 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Anträge der Komponente A und Anträge mit Ukraine-Bezug werden";
+    rdf:_2 _:n3-260638;
+    rdf:_3 ", müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.";
+    <https://html.spec.whatwg.org/#innerHTML> "Anträge der Komponente A und Anträge mit Ukraine-Bezug werden<strong>&nbsp;laufend entgegengenommen</strong>, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.";
+    <https://html.spec.whatwg.org/#innerText> "Anträge der Komponente A und Anträge mit Ukraine-Bezug werden laufend entgegengenommen, müssen jedoch mindestens 8 Wochen vor geplantem Projektbeginn eingereicht werden.".
+_:n3-260638 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "&nbsp;laufend entgegengenommen";
+    <https://html.spec.whatwg.org/#innerHTML> "&nbsp;laufend entgegengenommen";
+    <https://html.spec.whatwg.org/#innerText> "laufend entgegengenommen".
+_:n3-260639 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Fristen für die Anträge der ";
+    rdf:_2 _:n3-260640;
+    rdf:_3 ": ";
+    rdf:_4 _:n3-260641;
+    <https://html.spec.whatwg.org/#innerHTML> "Fristen für die Anträge der <strong>Komponente B</strong>: <strong>30. April und 30. November.</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Fristen für die Anträge der Komponente B: 30. April und 30. November.".
+_:n3-260640 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Komponente B";
+    <https://html.spec.whatwg.org/#innerHTML> "Komponente B";
+    <https://html.spec.whatwg.org/#innerText> "Komponente B".
+_:n3-260641 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "30. April und 30. November.";
+    <https://html.spec.whatwg.org/#innerHTML> "30. April und 30. November.";
+    <https://html.spec.whatwg.org/#innerText> "30. April und 30. November.".
+_:n3-260642 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260643;
+    rdf:_2 _:n3-260644;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Weitere Informationen</h3>\n<ul>\n <li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n <li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen Link zum Programm Link zum Antragsportal".
+_:n3-260643 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen".
+_:n3-260644 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-260645;
+    rdf:_2 _:n3-260647;
+    <https://html.spec.whatwg.org/#innerHTML> "<li><a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n<li><a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a></li>";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm Link zum Antragsportal".
+_:n3-260645 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-260646;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a>";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm".
+_:n3-260646 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Link zum Programm";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Link zum Programm";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm";
+    <http://www.w3.org/1999/xhtml#href> "https://www.bwstiftung.de/de/bereiche-programme/bildung/perspektive-donau-bildung-kultur-und-zivilgesellschaft";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260647 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-260648;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Antragsportal</a>";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Antragsportal".
+_:n3-260648 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Link zum Antragsportal";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Link zum Antragsportal";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Antragsportal";
+    <http://www.w3.org/1999/xhtml#href> "https://antragsportal.bwstiftung.de/foerderfinderangebote/?kategoriewert=18eabdee-479a-4b67-82d6-47d86b5955f8";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260649 a <http://www.w3.org/1999/xhtml#aside>;
+    rdf:_1 _:n3-260650;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"prose text-lg space-y-4\">\n <div>\n  <div class=\"font-bold\">Regionen:</div>\n  <div>\n   <ul>\n    <li>Baden-Württemberg</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Engagementbereiche:</div>\n  <div>\n   <ul>\n    <li>Bildung</li>\n    <li>Kultur, Medien und Musik</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Förderfähige Kosten:</div>\n  <div>\n   <ul>\n    <li>Personalkosten</li>\n    <li>Sachkosten</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Max. Fördersumme:</div>\n  <div>50.000 Euro</div>\n </div>\n <div>\n  <div class=\"font-bold\">Eigenmittel benötigt:</div>\n  <div>Ja</div>\n </div>\n <div>\n  <div class=\"font-bold\">Bewerbungsfrist:</div>\n  <div class=\"mb-1\">Fortlaufende Förderung</div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-260650 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260651;
+    rdf:_2 _:n3-260656;
+    rdf:_3 _:n3-260662;
+    rdf:_4 _:n3-260668;
+    rdf:_5 _:n3-260671;
+    rdf:_6 _:n3-260674;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <div class=\"font-bold\">Regionen:</div>\n <div>\n  <ul>\n   <li>Baden-Württemberg</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Engagementbereiche:</div>\n <div>\n  <ul>\n   <li>Bildung</li>\n   <li>Kultur, Medien und Musik</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Förderfähige Kosten:</div>\n <div>\n  <ul>\n   <li>Personalkosten</li>\n   <li>Sachkosten</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Max. Fördersumme:</div>\n <div>50.000 Euro</div>\n</div>\n<div>\n <div class=\"font-bold\">Eigenmittel benötigt:</div>\n <div>Ja</div>\n</div>\n<div>\n <div class=\"font-bold\">Bewerbungsfrist:</div>\n <div class=\"mb-1\">Fortlaufende Förderung</div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Baden-Württemberg Engagementbereiche: Bildung Kultur, Medien und Musik Förderfähige Kosten: Personalkosten Sachkosten Max. Fördersumme: 50.000 Euro Eigenmittel benötigt: Ja Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-260651 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260652;
+    rdf:_2 _:n3-260653;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Regionen:</div>\n<div>\n <ul>\n  <li>Baden-Württemberg</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Baden-Württemberg".
+_:n3-260652 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Regionen:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Regionen:";
+    <https://html.spec.whatwg.org/#innerText> "Regionen:".
+_:n3-260653 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260654;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Baden-Württemberg</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg".
+_:n3-260654 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-260655;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Baden-Württemberg</li>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg".
+_:n3-260655 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Baden-Württemberg";
+    <https://html.spec.whatwg.org/#innerHTML> "Baden-Württemberg";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg".
+_:n3-260656 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260657;
+    rdf:_2 _:n3-260658;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Engagementbereiche:</div>\n<div>\n <ul>\n  <li>Bildung</li>\n  <li>Kultur, Medien und Musik</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche: Bildung Kultur, Medien und Musik".
+_:n3-260657 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Engagementbereiche:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagementbereiche:";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche:".
+_:n3-260658 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260659;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Bildung</li>\n <li>Kultur, Medien und Musik</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Kultur, Medien und Musik".
+_:n3-260659 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-260660;
+    rdf:_2 _:n3-260661;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Bildung</li>\n<li>Kultur, Medien und Musik</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Kultur, Medien und Musik".
+_:n3-260660 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bildung";
+    <https://html.spec.whatwg.org/#innerHTML> "Bildung";
+    <https://html.spec.whatwg.org/#innerText> "Bildung".
+_:n3-260661 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerHTML> "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerText> "Kultur, Medien und Musik".
+_:n3-260662 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260663;
+    rdf:_2 _:n3-260664;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Förderfähige Kosten:</div>\n<div>\n <ul>\n  <li>Personalkosten</li>\n  <li>Sachkosten</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten: Personalkosten Sachkosten".
+_:n3-260663 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Förderfähige Kosten:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten:";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten:".
+_:n3-260664 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260665;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Personalkosten</li>\n <li>Sachkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten Sachkosten".
+_:n3-260665 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-260666;
+    rdf:_2 _:n3-260667;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Personalkosten</li>\n<li>Sachkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten Sachkosten".
+_:n3-260666 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Personalkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Personalkosten";
+    <https://html.spec.whatwg.org/#innerText> "Personalkosten".
+_:n3-260667 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten".
+_:n3-260668 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260669;
+    rdf:_2 _:n3-260670;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Max. Fördersumme:</div>\n<div>50.000 Euro</div>";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme: 50.000 Euro".
+_:n3-260669 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Max. Fördersumme:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Max. Fördersumme:";
+    <https://html.spec.whatwg.org/#innerText> "Max. Fördersumme:".
+_:n3-260670 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "50.000 Euro";
+    <https://html.spec.whatwg.org/#innerHTML> "50.000 Euro";
+    <https://html.spec.whatwg.org/#innerText> "50.000 Euro".
+_:n3-260671 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260672;
+    rdf:_2 _:n3-260673;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Eigenmittel benötigt:</div>\n<div>Ja</div>";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt: Ja".
+_:n3-260672 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Eigenmittel benötigt:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Eigenmittel benötigt:";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt:".
+_:n3-260673 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Ja";
+    <https://html.spec.whatwg.org/#innerHTML> "Ja";
+    <https://html.spec.whatwg.org/#innerText> "Ja".
+_:n3-260674 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260675;
+    rdf:_2 _:n3-260676;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Bewerbungsfrist:</div>\n<div class=\"mb-1\">Fortlaufende Förderung</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist: Fortlaufende Förderung".
+_:n3-260675 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bewerbungsfrist:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Bewerbungsfrist:";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist:".
+_:n3-260676 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Fortlaufende Förderung";
+    <http://www.w3.org/1999/xhtml#class> "mb-1";
+    <https://html.spec.whatwg.org/#innerHTML> "Fortlaufende Förderung";
+    <https://html.spec.whatwg.org/#innerText> "Fortlaufende Förderung".
+_:n3-260677 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260678;
+    <http://www.w3.org/1999/xhtml#class> "px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n <div class=\"grow\">\n  <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n  <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n   <div>\n    <p>Kriegsbergstraße 42,\n     <br>\n     70174 Stuttgart</p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">E-Mail</h3>\n    <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Webseite</h3>\n    <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Telefon</h3>\n    <p>0711 248 476 0</p>\n   </div>\n  </div>\n </div>\n <div class=\"md:w-1/3\">\n  <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260678 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260679;
+    rdf:_2 _:n3-260697;
+    <http://www.w3.org/1999/xhtml#class> "space-y-4 text-lg md:flex flex-row gap-12";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grow\">\n <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n  <div>\n   <p>Kriegsbergstraße 42,\n    <br>\n    70174 Stuttgart</p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">E-Mail</h3>\n   <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Webseite</h3>\n   <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Telefon</h3>\n   <p>0711 248 476 0</p>\n  </div>\n </div>\n</div>\n<div class=\"md:w-1/3\">\n <img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260679 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260680;
+    rdf:_2 _:n3-260682;
+    <http://www.w3.org/1999/xhtml#class> "grow";
+    <https://html.spec.whatwg.org/#innerHTML> "<h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a></h2>\n<div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n <div>\n  <p>Kriegsbergstraße 42,\n   <br>\n   70174 Stuttgart</p>\n </div>\n <div>\n  <h3 class=\"font-bold\">E-Mail</h3>\n  <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Webseite</h3>\n  <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Telefon</h3>\n  <p>0711 248 476 0</p>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg Stiftung gGmbH Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260680 a <http://www.w3.org/1999/xhtml#h2>;
+    rdf:_1 _:n3-260681;
+    <http://www.w3.org/1999/xhtml#class> "mb-8 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh\" class=\"link\">Baden-Württemberg Stiftung gGmbH</a>";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg Stiftung gGmbH".
+_:n3-260681 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Baden-Württemberg Stiftung gGmbH";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Baden-Württemberg Stiftung gGmbH";
+    <https://html.spec.whatwg.org/#innerText> "Baden-Württemberg Stiftung gGmbH";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/institutionen/21261-baden-wuerttemberg-stiftung-ggmbh".
+_:n3-260682 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260683;
+    rdf:_2 _:n3-260686;
+    rdf:_3 _:n3-260690;
+    rdf:_4 _:n3-260694;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Kriegsbergstraße 42,\n  <br>\n  70174 Stuttgart</p>\n</div>\n<div>\n <h3 class=\"font-bold\">E-Mail</h3>\n <p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Webseite</h3>\n <p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Telefon</h3>\n <p>0711 248 476 0</p>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Kriegsbergstraße 42, 70174 Stuttgart E-Mail info@bwstiftung.de Webseite www.bwstiftung.de/de/ Telefon 0711 248 476 0".
+_:n3-260683 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260684;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Kriegsbergstraße 42,\n <br>\n 70174 Stuttgart</p>";
+    <https://html.spec.whatwg.org/#innerText> "Kriegsbergstraße 42, 70174 Stuttgart".
+_:n3-260684 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Kriegsbergstraße 42,";
+    rdf:_2 _:n3-260685;
+    rdf:_3 "70174 Stuttgart";
+    <https://html.spec.whatwg.org/#innerHTML> "Kriegsbergstraße 42,\n<br>\n70174 Stuttgart";
+    <https://html.spec.whatwg.org/#innerText> "Kriegsbergstraße 42, 70174 Stuttgart".
+_:n3-260685 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-260686 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260687;
+    rdf:_2 _:n3-260688;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">E-Mail</h3>\n<p><a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail info@bwstiftung.de".
+_:n3-260687 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "E-Mail";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "E-Mail";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail".
+_:n3-260688 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-260689;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"mailto:info@bwstiftung.de\">info@bwstiftung.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "info@bwstiftung.de".
+_:n3-260689 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "info@bwstiftung.de";
+    <https://html.spec.whatwg.org/#innerHTML> "info@bwstiftung.de";
+    <https://html.spec.whatwg.org/#innerText> "info@bwstiftung.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:info@bwstiftung.de".
+_:n3-260690 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260691;
+    rdf:_2 _:n3-260692;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Webseite</h3>\n<p><a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Webseite www.bwstiftung.de/de/".
+_:n3-260691 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Webseite";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Webseite";
+    <https://html.spec.whatwg.org/#innerText> "Webseite".
+_:n3-260692 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-260693;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://www.bwstiftung.de/de/\" target=\"_blank\">www.bwstiftung.de/de/</a>";
+    <https://html.spec.whatwg.org/#innerText> "www.bwstiftung.de/de/".
+_:n3-260693 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "www.bwstiftung.de/de/";
+    <https://html.spec.whatwg.org/#innerHTML> "www.bwstiftung.de/de/";
+    <https://html.spec.whatwg.org/#innerText> "www.bwstiftung.de/de/";
+    <http://www.w3.org/1999/xhtml#href> "https://www.bwstiftung.de/de/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-260694 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260695;
+    rdf:_2 _:n3-260696;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Telefon</h3>\n<p>0711 248 476 0</p>";
+    <https://html.spec.whatwg.org/#innerText> "Telefon 0711 248 476 0".
+_:n3-260695 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Telefon";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Telefon";
+    <https://html.spec.whatwg.org/#innerText> "Telefon".
+_:n3-260696 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "0711 248 476 0";
+    <https://html.spec.whatwg.org/#innerHTML> "0711 248 476 0";
+    <https://html.spec.whatwg.org/#innerText> "0711 248 476 0".
+_:n3-260697 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260698;
+    <http://www.w3.org/1999/xhtml#class> "md:w-1/3";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-full max-w-[360px] mx-auto\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png\" width=\"799\" height=\"346\">".
+_:n3-260698 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-full max-w-[360px] mx-auto";
+    <http://www.w3.org/1999/xhtml#height> "346";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/profiles/_article_m/BWS_Logo_Standard_rgb.png";
+    <http://www.w3.org/1999/xhtml#width> "799".
+_:n3-260699 a <http://www.w3.org/1999/xhtml#footer>;
+    rdf:_1 _:n3-260700;
+    <http://www.w3.org/1999/xhtml#class> "container mt-24";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n <nav class=\"flex flex-row flex-wrap -mx-1\">\n  <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n  <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n </nav>\n <div class=\"max-w-[240px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-260700 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260701;
+    rdf:_2 _:n3-260705;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row flex-wrap -mx-1\">\n <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n</nav>\n<div class=\"max-w-[240px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-260701 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-260702;
+    rdf:_2 _:n3-260703;
+    rdf:_3 _:n3-260704;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap -mx-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<p class=\"mr-6 p-1 opacity-70\">©2026</p>\n<a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-260702 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "©2026";
+    <http://www.w3.org/1999/xhtml#class> "mr-6 p-1 opacity-70";
+    <https://html.spec.whatwg.org/#innerHTML> "©2026";
+    <https://html.spec.whatwg.org/#innerText> "©2026".
+_:n3-260703 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Impressum";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Impressum";
+    <https://html.spec.whatwg.org/#innerText> "Impressum";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/impressum".
+_:n3-260704 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Datenschutzerklärung";
+    <https://html.spec.whatwg.org/#innerText> "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/".
+_:n3-260705 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-260706;
+    <http://www.w3.org/1999/xhtml#class> "max-w-[240px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">".
+_:n3-260706 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300".
+_:n3-260707 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n";
+    <https://html.spec.whatwg.org/#innerHTML> "var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();".
+_:n3-260708 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau";
+    <http://www.w3.org/1999/xhtml#rel> "canonical".
+_:n3-260709 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau";
+    <http://www.w3.org/1999/xhtml#property> "og:url".
+_:n3-260710 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/perspektive-donau";
+    <http://www.w3.org/1999/xhtml#name> "twitter:url".
+_:n3-260711 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "de";
+    <http://www.w3.org/1999/xhtml#property> "og:locale".
+_:n3-260712 a <http://www.w3.org/1999/xhtml#title>;
+    rdf:_1 "Perspektive Donau  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerHTML> "Perspektive Donau  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerText> "Perspektive Donau  –  Förderdatenbank".
+_:n3-260713 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "description".
+_:n3-260714 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "width=device-width,initial-scale=1,viewport-fit=cover";
+    <http://www.w3.org/1999/xhtml#name> "viewport".

@@ -1,0 +1,77 @@
+@prefix schema: <http://schema.org/>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/>.
+@prefix dcatap: <http://data.europa.eu/r5r/>.
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix theme: <http://publications.europa.eu/resource/authority/data-theme/>.
+@prefix freq: <http://publications.europa.eu/resource/authority/frequency/>.
+@prefix : <https://foederierter-datenpool.github.io/funding-directory-builder/#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument;
+    dct:type <http://purl.org/adms/licencetype/Attribution>.
+<https://civic-data.de/#organization> a foaf:Agent;
+    foaf:homepage <https://civic-data.de/>;
+    dct:type <http://purl.org/adms/publishertype/NonProfitOrganisation>;
+    foaf:name "Civic Data Lab";
+    owl:sameAs <http://www.wikidata.org/entity/Q136186131>.
+<https://civic-data.de/id/contact> a vcard:Kind, vcard:Organization;
+    vcard:fn "Civic Data Lab"@de;
+    vcard:hasEmail <mailto:mail@civic-data.de>;
+    vcard:hasURL <https://civic-data.de/kontakt/>.
+:catalog a dcat:Catalog;
+    dct:title "Föderiertes Verzeichnis von Förderprogrammen in Deutschland und der EU"@de, "Federated directory of funding programmes in Germany & the EU"@en;
+    dct:description "Förderprogramme in Deutschland und der EU, zusammengeführt aus der Förderdatenbank des Bundes, der Förderdatenbank der DSEE, dem EU Funding & Tenders Portal und dem Förderfinder Bayern; Einträge, die dasselbe Programm beschreiben, sind quellenübergreifend zusammengeführt."@de, "Funding programmes (Förderprogramme) in Germany and the EU, federated from the Förderdatenbank Bund, the DSEE Förderdatenbank, the EU Funding & Tenders Portal and the Förderfinder Bayern, with records that describe the same programme merged across sources."@en;
+    dct:publisher <https://civic-data.de/#organization>;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU>, <http://publications.europa.eu/resource/authority/language/ENG>;
+    foaf:homepage <https://foederierter-datenpool.github.io/funding-directory-builder/>;
+    dcat:themeTaxonomy <http://publications.europa.eu/resource/authority/data-theme>;
+    dct:issued "2026-06-05"^^xsd:date;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0>;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/DEU>, <http://publications.europa.eu/resource/authority/country/EUR>;
+    dct:modified "2026-12-04T22:07:09.129Z"^^xsd:dateTime;
+    dcat:dataset :fundingOpportunityDataset.
+:fdbTextRights a dct:RightsStatement;
+    dct:description "Die Programmbeschreibungen aus der Förderdatenbank des Bundes stehen unverändert unter CC BY-ND 4.0 (Bundesministerium für Wirtschaft und Energie) und sind von der Lizenz dieses Verzeichnisses ausgenommen."@de, "The programme descriptions from the Förderdatenbank des Bundes are included unchanged under CC BY-ND 4.0 (Federal Ministry for Economic Affairs and Energy) and are excluded from this directory's licence."@en.
+:fundingOpportunityDataset a dcat:Dataset;
+    dct:title "Föderierte Förderprogramme aus Bund, Ländern und EU"@de, "Federated funding opportunities"@en;
+    dct:description "Ein Eintrag pro Förderprogramm, zusammengeführt aus der Förderdatenbank des Bundes, der Förderdatenbank der DSEE, dem EU Funding & Tenders Portal und dem Förderfinder Bayern: Name, Beschreibung, Förderbereich und -art, Antragsberechtigte, Fördergeberebene (Bund, Land, EU), Region und, sofern eine Quelle sie angibt, Frist, Status und ein Link zur Programmseite. Jeder Eintrag verweist auf die Quelleinträge, aus denen er zusammengeführt wurde, sodass Programme von Bund, Ländern und EU an einer Stelle durchsucht und jeder Wert bis zu seiner Quelle zurückverfolgt werden kann."@de, "One record per funding programme: name, description, funding area and type, eligible applicants, funder level (Bund, Land, EU), region and, where a source states them, deadline, status and a link to the programme page. Each record carries the source records it was merged from, so a consumer can search across federal, state and EU programmes in one place and trace every value back to its source."@en;
+    dct:publisher <https://civic-data.de/#organization>;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU>, <http://publications.europa.eu/resource/authority/language/ENG>;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0>;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/DEU>, <http://publications.europa.eu/resource/authority/country/EUR>;
+    dcat:contactPoint <https://civic-data.de/id/contact>;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+    dcat:theme theme:ECON, theme:GOVE;
+    dcat:keyword "Förderprogramme"@de, "Fördermittel"@de, "Förderdatenbank"@de, "funding programmes"@en, "grants"@en, "funding database"@en;
+    dct:accrualPeriodicity freq:IRREG;
+    dct:temporal :fundingOpportunityDataset-temporal;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL>;
+    dct:modified "2026-12-04T22:07:09.129Z"^^xsd:dateTime;
+    dcat:distribution <https://foederierter-datenpool.github.io/funding-directory-builder/data/directory.ttl>;
+    dcat:landingPage <https://foederierter-datenpool.github.io/funding-directory-builder/#/download>;
+    dcatde:qualityProcessURI <https://foederierter-datenpool.github.io/funding-directory-builder/#/pipeline>;
+    dct:conformsTo schema:FundingScheme;
+    dct:provenance :fundingOpportunityDataset-provenance.
+:fundingOpportunityDataset-provenance a dct:ProvenanceStatement;
+    rdfs:label "Merged from Förderdatenbank Bund, Förderdatenbank DSEE, EU Funding & Tenders Portal, Förderfinder Bayern by this directory's pipeline."@en.
+:fundingOpportunityDataset-temporal a dct:PeriodOfTime;
+    dcat:startDate "2026-06-05"^^xsd:date;
+    dcat:endDate "2026-12-04"^^xsd:date.
+<https://foederierter-datenpool.github.io/funding-directory-builder/data/directory.ttl> a dcat:Distribution;
+    dct:title "Förderprogramm-Verzeichnis als RDF (Turtle)"@de, "Funding programme directory as RDF (Turtle)"@en;
+    dct:description "Das gesamte Verzeichnis der zusammengeführten Förderprogramme als eine RDF-Datei im Format Turtle."@de, "The complete directory of merged funding programmes as a single RDF file in Turtle format."@en;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0>;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL>;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE>;
+    dcatde:licenseAttributionByText "Civic Data Lab, Föderiertes Förderverzeichnis; Quellen: Förderdatenbank des Bundes (BMWE), Förderdatenbank der Deutschen Stiftung für Engagement und Ehrenamt (DSEE), EU Funding & Tenders Portal (Europäische Kommission), Förderfinder Bayern"@de;
+    dct:rights :fdbTextRights;
+    adms:status <http://publications.europa.eu/resource/authority/distribution-status/DEVELOP>;
+    dcat:accessURL <https://foederierter-datenpool.github.io/funding-directory-builder/data/directory.ttl>;
+    dcat:downloadURL <https://foederierter-datenpool.github.io/funding-directory-builder/data/directory.ttl>;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle>.

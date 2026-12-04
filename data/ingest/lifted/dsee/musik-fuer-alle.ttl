@@ -1,0 +1,791 @@
+@prefix xyz: <http://sparql.xyz/facade-x/data/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+_:n3-259133 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259134;
+    rdf:_10 _:n3-259135;
+    rdf:_11 _:n3-259136;
+    rdf:_12 _:n3-259137;
+    rdf:_13 _:n3-259138;
+    rdf:_14 _:n3-259139;
+    rdf:_15 _:n3-259140;
+    rdf:_16 _:n3-259141;
+    rdf:_17 _:n3-259142;
+    rdf:_18 _:n3-259143;
+    rdf:_19 _:n3-259144;
+    rdf:_2 _:n3-259145;
+    rdf:_20 _:n3-259146;
+    rdf:_21 _:n3-259147;
+    rdf:_22 _:n3-259148;
+    rdf:_23 _:n3-259165;
+    rdf:_24 _:n3-259170;
+    rdf:_25 _:n3-259271;
+    rdf:_26 _:n3-259279;
+    rdf:_3 _:n3-259280;
+    rdf:_4 _:n3-259281;
+    rdf:_5 _:n3-259282;
+    rdf:_6 _:n3-259283;
+    rdf:_7 _:n3-259284;
+    rdf:_8 _:n3-259285;
+    rdf:_9 _:n3-259286;
+    <http://www.w3.org/1999/xhtml#class> "cdp-record";
+    <http://www.w3.org/1999/xhtml#data-name> "musik-fuer-alle";
+    <https://html.spec.whatwg.org/#innerHTML> "<meta charset=\"utf-8\">\n<link rel=\"home\" href=\"https://foerderdatenbank.d-s-e-e.de/\">\n<link rel=\"canonical\" href=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle\">\n<meta property=\"og:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle\">\n<meta name=\"twitter:url\" content=\"https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle\">\n<meta property=\"og:locale\" content=\"de\">\n<title>Musik für alle!  –  Förderdatenbank</title>\n<meta name=\"description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Deutsche Stiftung für Engagement und Ehrenamt\">\n<meta property=\"og:title\" content=\"Musik für alle!\">\n<meta property=\"og:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<meta name=\"twitter:title\" content=\"Musik für alle!\">\n<meta name=\"twitter:description\" content=\"Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\">\n<script type=\"module\">!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();</script>\n<script type=\"module\" src=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js\" crossorigin onload=\"e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);\"></script>\n<link href=\"https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css\" rel=\"stylesheet\"> \n<div class=\"container flex flex-row justify-end my-4\">\n <div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n  <nav class=\"flex flex-row my-2\">\n   <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n  </nav>\n  <div class=\"flex flex-row divide-x my-2\">\n   <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n  </div>\n </div>\n</div>\n<header class=\"container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default\">\n <a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n <p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>\n</header>\n<main class=\"my-8\">\n <nav class=\"container\">\n  <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n   <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Musik für alle!</span>\n  </div>\n </nav>\n <article class=\"container\">\n  <div class=\"grid lg:grid-cols-3 gap-16\">\n   <div class=\"col-span-2 space-y-4\">\n    <header class=\"mb-8\">\n     <h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>\n    </header>\n    <div class=\"prose text-lg mb-8 space-y-6\">\n     <div>\n      <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n      <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n      <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n      <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n       <br>\n       &nbsp;</p>\n     </div>\n     <div>\n      <h3>Zielgruppen/Bedingungen</h3>\n      <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n      <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n      <ul>\n       <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n       <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n       <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n      </ul>\n      <p><strong>Finanzielle Risikolage:</strong></p>\n      <ul>\n       <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n       <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n       <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n      </ul>\n      <p><strong>Bildungsbezogene Risikolage:</strong></p>\n      <ul>\n       <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n       <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n      </ul>\n      <p><strong>Schulungen für bewilligte Projekte</strong></p>\n      <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n       <br>\n       &nbsp;</p>\n     </div>\n     <div>\n      <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n      <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n     </div>\n     <div>\n      <h3>Weitere Informationen</h3>\n      <ul>\n       <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n      </ul>\n     </div>\n    </div>\n   </div>\n   <aside>\n    <div class=\"prose text-lg space-y-4\">\n     <div>\n      <div class=\"font-bold\">Regionen:</div>\n      <div>Bundesweit</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Engagementbereiche:</div>\n      <div>\n       <ul>\n        <li>Bildung</li>\n        <li>Kinder und Jugendliche</li>\n        <li>Kultur, Medien und Musik</li>\n        <li>Soziales</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Förderfähige Kosten:</div>\n      <div>\n       <ul>\n        <li>Honorarkosten</li>\n        <li>Sachkosten</li>\n       </ul>\n      </div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Eigenmittel benötigt:</div>\n      <div>Ja</div>\n     </div>\n     <div>\n      <div class=\"font-bold\">Bewerbungsfrist:</div>\n      <div class=\"mb-1\">\n       <ul>\n        <li>15. Januar 2027</li>\n       </ul>\n      </div>\n     </div>\n    </div>\n   </aside>\n  </div>\n  <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n   <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n    <div class=\"grow\">\n     <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n     <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n      <div>\n       <p>Hugo-Herrmann-Str. 24,\n        <br>\n        78647 Trossingen</p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">E-Mail</h3>\n       <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Webseite</h3>\n       <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n      </div>\n      <div>\n       <h3 class=\"font-bold\">Telefon</h3>\n       <p>07425 3288060</p>\n      </div>\n     </div>\n    </div>\n   </div>\n  </div>\n </article>\n</main>\n<footer class=\"container mt-24\">\n <div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n  <nav class=\"flex flex-row flex-wrap -mx-1\">\n   <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n   <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n  </nav>\n  <div class=\"max-w-[240px]\">\n   <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n  </div>\n </div>\n</footer>\n<script>\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n</script>";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle!  –  Förderdatenbank Newsletter X Facebook Instagram LinkedIn Zur Startseite Förderdatenbank der DSEE Förderdatenbank der DSEE>Musik für alle! Musik für alle! „Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027 Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060 ©2026 Impressum Datenschutzerklärung".
+_:n3-259134 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#charset> "utf-8".
+_:n3-259135 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "strict-origin-when-cross-origin";
+    <http://www.w3.org/1999/xhtml#name> "referrer".
+_:n3-259136 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "website";
+    <http://www.w3.org/1999/xhtml#property> "og:type".
+_:n3-259137 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#property> "og:site_name".
+_:n3-259138 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Musik für alle!";
+    <http://www.w3.org/1999/xhtml#property> "og:title".
+_:n3-259139 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#property> "og:description".
+_:n3-259140 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Musik für alle!";
+    <http://www.w3.org/1999/xhtml#name> "twitter:title".
+_:n3-259141 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "twitter:description".
+_:n3-259142 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-32x32.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "32x32".
+_:n3-259143 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "/favicon-16x16.png";
+    <http://www.w3.org/1999/xhtml#rel> "icon";
+    <http://www.w3.org/1999/xhtml#type> "image/png";
+    <http://www.w3.org/1999/xhtml#sizes> "16x16".
+_:n3-259144 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <https://html.spec.whatwg.org/#innerHTML> "!function(){const e=document.createElement(\"link\").relList;if(!(e&&e.supports&&e.supports(\"modulepreload\"))){for(const e of document.querySelectorAll('link[rel=\"modulepreload\"]'))r(e);new MutationObserver((e=>{for(const o of e)if(\"childList\"===o.type)for(const e of o.addedNodes)if(\"LINK\"===e.tagName&&\"modulepreload\"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll(\"link[rel=modulepreload]\"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),\"use-credentials\"===e.crossorigin?r.credentials=\"include\":\"anonymous\"===e.crossorigin?r.credentials=\"omit\":r.credentials=\"same-origin\",r}(e);fetch(e.href,r)}}();";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-259145 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/";
+    <http://www.w3.org/1999/xhtml#rel> "home".
+_:n3-259146 a <http://www.w3.org/1999/xhtml#script>;
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-DB5ScF6h.js";
+    <http://www.w3.org/1999/xhtml#crossorigin> "";
+    <http://www.w3.org/1999/xhtml#onload> "e=new CustomEvent('vite-script-loaded', {detail:{path: 'resources/js/main.js'}});document.dispatchEvent(e);";
+    <http://www.w3.org/1999/xhtml#type> "module".
+_:n3-259147 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/dist/assets/app-ClfkFxNO.css";
+    <http://www.w3.org/1999/xhtml#rel> "stylesheet".
+_:n3-259148 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259149;
+    <http://www.w3.org/1999/xhtml#class> "container flex flex-row justify-end my-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap items-center -mx-1 select-none cursor-default\">\n <nav class=\"flex flex-row my-2\">\n  <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n </nav>\n <div class=\"flex flex-row divide-x my-2\">\n  <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-259149 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259150;
+    rdf:_2 _:n3-259152;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap items-center -mx-1 select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row my-2\">\n <a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>\n</nav>\n<div class=\"flex flex-row divide-x my-2\">\n <a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter X Facebook Instagram LinkedIn".
+_:n3-259150 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-259151;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/\">Newsletter</a>";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter".
+_:n3-259151 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Newsletter";
+    <http://www.w3.org/1999/xhtml#class> "block mr-2 md:mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Newsletter";
+    <https://html.spec.whatwg.org/#innerText> "Newsletter";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/newsletter/".
+_:n3-259152 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259153;
+    rdf:_2 _:n3-259156;
+    rdf:_3 _:n3-259159;
+    rdf:_4 _:n3-259162;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row divide-x my-2";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://x.com/d_s_e_e\" title=\"X\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span> </a><a href=\"https://www.facebook.com/EngagementStiftung/\" title=\"Facebook\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span> </a> <a href=\"https://www.instagram.com/engagement_und_ehrenamt/\" title=\"Instagram\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span> </a> <a href=\"https://www.linkedin.com/company/dsee/\" title=\"LinkedIn\" target=\"_blank\" class=\"group block p-1\"> <img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span> </a>";
+    <https://html.spec.whatwg.org/#innerText> "X Facebook Instagram LinkedIn".
+_:n3-259153 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-259154;
+    rdf:_2 _:n3-259155;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg\" width=\"24\" height=\"24\" alt=\"Logo X\"> <span class=\"sr-only\">X</span>";
+    <https://html.spec.whatwg.org/#innerText> "X";
+    <http://www.w3.org/1999/xhtml#title> "X";
+    <http://www.w3.org/1999/xhtml#href> "https://x.com/d_s_e_e";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259154 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo X";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-x.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-259155 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "X";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "X";
+    <https://html.spec.whatwg.org/#innerText> "X".
+_:n3-259156 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-259157;
+    rdf:_2 _:n3-259158;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg\" width=\"24\" height=\"24\" alt=\"Logo Facebook\"> <span class=\"sr-only\">Facebook</span>";
+    <https://html.spec.whatwg.org/#innerText> "Facebook";
+    <http://www.w3.org/1999/xhtml#title> "Facebook";
+    <http://www.w3.org/1999/xhtml#href> "https://www.facebook.com/EngagementStiftung/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259157 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Facebook";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-facebook.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-259158 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Facebook";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Facebook";
+    <https://html.spec.whatwg.org/#innerText> "Facebook".
+_:n3-259159 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-259160;
+    rdf:_2 _:n3-259161;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg\" width=\"24\" height=\"24\" alt=\"Logo Instagram\"> <span class=\"sr-only\">Instagram</span>";
+    <https://html.spec.whatwg.org/#innerText> "Instagram";
+    <http://www.w3.org/1999/xhtml#title> "Instagram";
+    <http://www.w3.org/1999/xhtml#href> "https://www.instagram.com/engagement_und_ehrenamt/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259160 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo Instagram";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-instagram.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-259161 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Instagram";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Instagram";
+    <https://html.spec.whatwg.org/#innerText> "Instagram".
+_:n3-259162 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-259163;
+    rdf:_2 _:n3-259164;
+    <http://www.w3.org/1999/xhtml#class> "group block p-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<img class=\"w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity\" src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg\" width=\"24\" height=\"24\" alt=\"Logo LinkedIn\"> <span class=\"sr-only\">LinkedIn</span>";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#title> "LinkedIn";
+    <http://www.w3.org/1999/xhtml#href> "https://www.linkedin.com/company/dsee/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259163 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#class> "w-6 opacity-50 group-focus:opacity-100 group-hover:opacity-100 transition-opacity";
+    <http://www.w3.org/1999/xhtml#alt> "Logo LinkedIn";
+    <http://www.w3.org/1999/xhtml#height> "24";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/icon-linkedin.svg";
+    <http://www.w3.org/1999/xhtml#width> "24".
+_:n3-259164 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "LinkedIn";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "LinkedIn";
+    <https://html.spec.whatwg.org/#innerText> "LinkedIn".
+_:n3-259165 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-259166;
+    rdf:_2 _:n3-259169;
+    <http://www.w3.org/1999/xhtml#class> "container my-4 flex flex-row flex-wrap justify-between items-end select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/\" class=\"block my-2 w-full max-w-md\"> <span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\"></a>\n<p class=\"my-2 font-medium text-2xl\">Förderdatenbank der DSEE</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite Förderdatenbank der DSEE".
+_:n3-259166 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 _:n3-259167;
+    rdf:_2 _:n3-259168;
+    <http://www.w3.org/1999/xhtml#class> "block my-2 w-full max-w-md";
+    <https://html.spec.whatwg.org/#innerHTML> "<span class=\"sr-only\">Zur Startseite</span><img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\" fetchpriority=\"high\">";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-259167 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Zur Startseite";
+    <http://www.w3.org/1999/xhtml#class> "sr-only";
+    <https://html.spec.whatwg.org/#innerHTML> "Zur Startseite";
+    <https://html.spec.whatwg.org/#innerText> "Zur Startseite".
+_:n3-259168 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300";
+    <http://www.w3.org/1999/xhtml#fetchpriority> "high".
+_:n3-259169 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "my-2 font-medium text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE".
+_:n3-259170 a <http://www.w3.org/1999/xhtml#main>;
+    rdf:_1 _:n3-259171;
+    rdf:_2 _:n3-259176;
+    <http://www.w3.org/1999/xhtml#class> "my-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"container\">\n <div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n  <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Musik für alle!</span>\n </div>\n</nav>\n<article class=\"container\">\n <div class=\"grid lg:grid-cols-3 gap-16\">\n  <div class=\"col-span-2 space-y-4\">\n   <header class=\"mb-8\">\n    <h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>\n   </header>\n   <div class=\"prose text-lg mb-8 space-y-6\">\n    <div>\n     <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n     <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n     <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n     <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n      <br>\n      &nbsp;</p>\n    </div>\n    <div>\n     <h3>Zielgruppen/Bedingungen</h3>\n     <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n     <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n     <ul>\n      <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n      <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n      <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n     </ul>\n     <p><strong>Finanzielle Risikolage:</strong></p>\n     <ul>\n      <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n      <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n      <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n     </ul>\n     <p><strong>Bildungsbezogene Risikolage:</strong></p>\n     <ul>\n      <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n      <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n     </ul>\n     <p><strong>Schulungen für bewilligte Projekte</strong></p>\n     <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n      <br>\n      &nbsp;</p>\n    </div>\n    <div>\n     <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n     <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n    </div>\n    <div>\n     <h3>Weitere Informationen</h3>\n     <ul>\n      <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n     </ul>\n    </div>\n   </div>\n  </div>\n  <aside>\n   <div class=\"prose text-lg space-y-4\">\n    <div>\n     <div class=\"font-bold\">Regionen:</div>\n     <div>Bundesweit</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Engagementbereiche:</div>\n     <div>\n      <ul>\n       <li>Bildung</li>\n       <li>Kinder und Jugendliche</li>\n       <li>Kultur, Medien und Musik</li>\n       <li>Soziales</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Förderfähige Kosten:</div>\n     <div>\n      <ul>\n       <li>Honorarkosten</li>\n       <li>Sachkosten</li>\n      </ul>\n     </div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Eigenmittel benötigt:</div>\n     <div>Ja</div>\n    </div>\n    <div>\n     <div class=\"font-bold\">Bewerbungsfrist:</div>\n     <div class=\"mb-1\">\n      <ul>\n       <li>15. Januar 2027</li>\n      </ul>\n     </div>\n    </div>\n   </div>\n  </aside>\n </div>\n <div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n  <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n   <div class=\"grow\">\n    <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n    <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n     <div>\n      <p>Hugo-Herrmann-Str. 24,\n       <br>\n       78647 Trossingen</p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">E-Mail</h3>\n      <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Webseite</h3>\n      <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n     </div>\n     <div>\n      <h3 class=\"font-bold\">Telefon</h3>\n      <p>07425 3288060</p>\n     </div>\n    </div>\n   </div>\n  </div>\n </div>\n</article>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Musik für alle! Musik für alle! „Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027 Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259171 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-259172;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"my-8 py-3 border-t-2 border-gray select-none cursor-default\">\n <a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Musik für alle!</span>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Musik für alle!".
+_:n3-259172 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259173;
+    rdf:_2 _:n3-259174;
+    rdf:_3 _:n3-259175;
+    <http://www.w3.org/1999/xhtml#class> "my-8 py-3 border-t-2 border-gray select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<a class=\"link\" href=\"https://foerderdatenbank.d-s-e-e.de/\">Förderdatenbank der DSEE</a><span class=\"px-1 text-gray\">&gt;</span><span>Musik für alle!</span>";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE>Musik für alle!".
+_:n3-259173 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderdatenbank der DSEE";
+    <https://html.spec.whatwg.org/#innerText> "Förderdatenbank der DSEE";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/".
+_:n3-259174 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "&gt;";
+    <http://www.w3.org/1999/xhtml#class> "px-1 text-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "&gt;";
+    <https://html.spec.whatwg.org/#innerText> ">".
+_:n3-259175 a <http://www.w3.org/1999/xhtml#span>;
+    rdf:_1 "Musik für alle!";
+    <https://html.spec.whatwg.org/#innerHTML> "Musik für alle!";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle!".
+_:n3-259176 a <http://www.w3.org/1999/xhtml#article>;
+    rdf:_1 _:n3-259177;
+    rdf:_2 _:n3-259251;
+    <http://www.w3.org/1999/xhtml#class> "container";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grid lg:grid-cols-3 gap-16\">\n <div class=\"col-span-2 space-y-4\">\n  <header class=\"mb-8\">\n   <h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>\n  </header>\n  <div class=\"prose text-lg mb-8 space-y-6\">\n   <div>\n    <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n    <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n    <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n    <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n     <br>\n     &nbsp;</p>\n   </div>\n   <div>\n    <h3>Zielgruppen/Bedingungen</h3>\n    <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n    <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n    <ul>\n     <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n     <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n     <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n    </ul>\n    <p><strong>Finanzielle Risikolage:</strong></p>\n    <ul>\n     <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n     <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n     <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n    </ul>\n    <p><strong>Bildungsbezogene Risikolage:</strong></p>\n    <ul>\n     <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n     <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n    </ul>\n    <p><strong>Schulungen für bewilligte Projekte</strong></p>\n    <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n     <br>\n     &nbsp;</p>\n   </div>\n   <div>\n    <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n    <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n   </div>\n   <div>\n    <h3>Weitere Informationen</h3>\n    <ul>\n     <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n    </ul>\n   </div>\n  </div>\n </div>\n <aside>\n  <div class=\"prose text-lg space-y-4\">\n   <div>\n    <div class=\"font-bold\">Regionen:</div>\n    <div>Bundesweit</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Engagementbereiche:</div>\n    <div>\n     <ul>\n      <li>Bildung</li>\n      <li>Kinder und Jugendliche</li>\n      <li>Kultur, Medien und Musik</li>\n      <li>Soziales</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Förderfähige Kosten:</div>\n    <div>\n     <ul>\n      <li>Honorarkosten</li>\n      <li>Sachkosten</li>\n     </ul>\n    </div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Eigenmittel benötigt:</div>\n    <div>Ja</div>\n   </div>\n   <div>\n    <div class=\"font-bold\">Bewerbungsfrist:</div>\n    <div class=\"mb-1\">\n     <ul>\n      <li>15. Januar 2027</li>\n     </ul>\n    </div>\n   </div>\n  </div>\n </aside>\n</div>\n<div class=\"px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray\">\n <div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n  <div class=\"grow\">\n   <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n   <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n    <div>\n     <p>Hugo-Herrmann-Str. 24,\n      <br>\n      78647 Trossingen</p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">E-Mail</h3>\n     <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Webseite</h3>\n     <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n    </div>\n    <div>\n     <h3 class=\"font-bold\">Telefon</h3>\n     <p>07425 3288060</p>\n    </div>\n   </div>\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle! „Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027 Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259177 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259178;
+    rdf:_2 _:n3-259224;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-3 gap-16";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"col-span-2 space-y-4\">\n <header class=\"mb-8\">\n  <h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>\n </header>\n <div class=\"prose text-lg mb-8 space-y-6\">\n  <div>\n   <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n   <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n   <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n   <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n    <br>\n    &nbsp;</p>\n  </div>\n  <div>\n   <h3>Zielgruppen/Bedingungen</h3>\n   <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n   <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n   <ul>\n    <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n    <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n    <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n   </ul>\n   <p><strong>Finanzielle Risikolage:</strong></p>\n   <ul>\n    <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n    <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n    <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n   </ul>\n   <p><strong>Bildungsbezogene Risikolage:</strong></p>\n   <ul>\n    <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n    <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n   </ul>\n   <p><strong>Schulungen für bewilligte Projekte</strong></p>\n   <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n    <br>\n    &nbsp;</p>\n  </div>\n  <div>\n   <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n   <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n  </div>\n  <div>\n   <h3>Weitere Informationen</h3>\n   <ul>\n    <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n   </ul>\n  </div>\n </div>\n</div>\n<aside>\n <div class=\"prose text-lg space-y-4\">\n  <div>\n   <div class=\"font-bold\">Regionen:</div>\n   <div>Bundesweit</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Engagementbereiche:</div>\n   <div>\n    <ul>\n     <li>Bildung</li>\n     <li>Kinder und Jugendliche</li>\n     <li>Kultur, Medien und Musik</li>\n     <li>Soziales</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Förderfähige Kosten:</div>\n   <div>\n    <ul>\n     <li>Honorarkosten</li>\n     <li>Sachkosten</li>\n    </ul>\n   </div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Eigenmittel benötigt:</div>\n   <div>Ja</div>\n  </div>\n  <div>\n   <div class=\"font-bold\">Bewerbungsfrist:</div>\n   <div class=\"mb-1\">\n    <ul>\n     <li>15. Januar 2027</li>\n    </ul>\n   </div>\n  </div>\n </div>\n</aside>";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle! „Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027".
+_:n3-259178 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259179;
+    rdf:_2 _:n3-259181;
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<header class=\"mb-8\">\n <h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>\n</header>\n<div class=\"prose text-lg mb-8 space-y-6\">\n <div>\n  <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n  <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n  <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n  <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n   <br>\n   &nbsp;</p>\n </div>\n <div>\n  <h3>Zielgruppen/Bedingungen</h3>\n  <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n  <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n  <ul>\n   <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n   <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n   <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n  </ul>\n  <p><strong>Finanzielle Risikolage:</strong></p>\n  <ul>\n   <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n   <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n   <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n  </ul>\n  <p><strong>Bildungsbezogene Risikolage:</strong></p>\n  <ul>\n   <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n   <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n  </ul>\n  <p><strong>Schulungen für bewilligte Projekte</strong></p>\n  <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n   <br>\n   &nbsp;</p>\n </div>\n <div>\n  <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n  <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n </div>\n <div>\n  <h3>Weitere Informationen</h3>\n  <ul>\n   <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle! „Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm".
+_:n3-259179 a <http://www.w3.org/1999/xhtml#header>;
+    rdf:_1 _:n3-259180;
+    <http://www.w3.org/1999/xhtml#class> "mb-8";
+    <https://html.spec.whatwg.org/#innerHTML> "<h1 class=\"col-span-2 font-bold text-2xl\">Musik für alle!</h1>";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle!".
+_:n3-259180 a <http://www.w3.org/1999/xhtml#h1>;
+    rdf:_1 "Musik für alle!";
+    <http://www.w3.org/1999/xhtml#class> "col-span-2 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "Musik für alle!";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle!".
+_:n3-259181 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259182;
+    rdf:_2 _:n3-259191;
+    rdf:_3 _:n3-259215;
+    rdf:_4 _:n3-259219;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg mb-8 space-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n <p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n <p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n <p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n  <br>\n  &nbsp;</p>\n</div>\n<div>\n <h3>Zielgruppen/Bedingungen</h3>\n <p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n <p><strong>Soziale/strukturelle Risikolage:</strong></p>\n <ul>\n  <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n  <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n  <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n </ul>\n <p><strong>Finanzielle Risikolage:</strong></p>\n <ul>\n  <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n  <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n  <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n </ul>\n <p><strong>Bildungsbezogene Risikolage:</strong></p>\n <ul>\n  <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n  <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n </ul>\n <p><strong>Schulungen für bewilligte Projekte</strong></p>\n <p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n  <br>\n  &nbsp;</p>\n</div>\n<div>\n <h3>Hinweise zur Antragstellung/Bewerbung</h3>\n <p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>\n</div>\n<div>\n <h3>Weitere Informationen</h3>\n <ul>\n  <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "„Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft. Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen. Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus. Weitere Informationen Link zum Programm".
+_:n3-259182 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259183;
+    rdf:_2 _:n3-259184;
+    rdf:_3 _:n3-259186;
+    rdf:_4 _:n3-259188;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>„Musik für alle!“ muss Wirklichkeit werden!</h3>\n<p><strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern</p>\n<p><strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)</p>\n<p><strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n <br>\n &nbsp;</p>";
+    <https://html.spec.whatwg.org/#innerText> "„Musik für alle!“ muss Wirklichkeit werden! WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen) WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.".
+_:n3-259183 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "„Musik für alle!“ muss Wirklichkeit werden!";
+    <https://html.spec.whatwg.org/#innerHTML> "„Musik für alle!“ muss Wirklichkeit werden!";
+    <https://html.spec.whatwg.org/#innerText> "„Musik für alle!“ muss Wirklichkeit werden!".
+_:n3-259184 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259185;
+    rdf:_2 "Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern";
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>WAS: </strong>Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern";
+    <https://html.spec.whatwg.org/#innerText> "WAS: Förderung neuer, außerschulischer Musikprojekte in Zusammenarbeit mit 2 Bündnispartnern".
+_:n3-259185 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "WAS: ";
+    <https://html.spec.whatwg.org/#innerHTML> "WAS:";
+    <https://html.spec.whatwg.org/#innerText> "WAS:".
+_:n3-259186 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259187;
+    rdf:_2 " Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)";
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>FÜR WEN:</strong> Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)";
+    <https://html.spec.whatwg.org/#innerText> "FÜR WEN: Kinder und Jugendliche zwischen 3 und 18 Jahren mit bisher erschwertem Zugang zur Musik (in sozialen, finanziellen oder bildungsbezogenen Risikolagen)".
+_:n3-259187 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "FÜR WEN:";
+    <https://html.spec.whatwg.org/#innerHTML> "FÜR WEN:";
+    <https://html.spec.whatwg.org/#innerText> "FÜR WEN:".
+_:n3-259188 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259189;
+    rdf:_2 " „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.";
+    rdf:_3 _:n3-259190;
+    rdf:_4 "&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>WARUM:</strong> „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.\n<br>\n&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "WARUM: „Musik für alle!“ muss Wirklichkeit werden! Dazu soll jedem Kind und Jugendlichen die Möglichkeit zum gemeinsamen Singen, Musizieren und kreativen Ausdruck gegeben sein. Unabhängig von Herkunft und sozialer Verortung finden selbstbewusste und kreative Heranwachsende ihre Stimme in der Gesellschaft.".
+_:n3-259189 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "WARUM:";
+    <https://html.spec.whatwg.org/#innerHTML> "WARUM:";
+    <https://html.spec.whatwg.org/#innerText> "WARUM:".
+_:n3-259190 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-259191 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259192;
+    rdf:_10 _:n3-259193;
+    rdf:_2 _:n3-259195;
+    rdf:_3 _:n3-259196;
+    rdf:_4 _:n3-259198;
+    rdf:_5 _:n3-259202;
+    rdf:_6 _:n3-259204;
+    rdf:_7 _:n3-259208;
+    rdf:_8 _:n3-259210;
+    rdf:_9 _:n3-259213;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Zielgruppen/Bedingungen</h3>\n<p>Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.</p>\n<p><strong>Soziale/strukturelle Risikolage:</strong></p>\n<ul>\n <li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n <li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n <li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>\n</ul>\n<p><strong>Finanzielle Risikolage:</strong></p>\n<ul>\n <li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n <li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n <li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>\n</ul>\n<p><strong>Bildungsbezogene Risikolage:</strong></p>\n<ul>\n <li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n <li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>\n</ul>\n<p><strong>Schulungen für bewilligte Projekte</strong></p>\n<p>Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n <br>\n &nbsp;</p>";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden. Soziale/strukturelle Risikolage: Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum) Finanzielle Risikolage: geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft Bildungsbezogene Risikolage: Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote Schulungen für bewilligte Projekte Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.".
+_:n3-259192 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerHTML> "Zielgruppen/Bedingungen";
+    <https://html.spec.whatwg.org/#innerText> "Zielgruppen/Bedingungen".
+_:n3-259193 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.";
+    rdf:_2 _:n3-259194;
+    rdf:_3 "&nbsp;";
+    <https://html.spec.whatwg.org/#innerHTML> "Nach der Zusage der Jury bieten der Bundesmusikverband&nbsp;regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.\n<br>\n&nbsp;";
+    <https://html.spec.whatwg.org/#innerText> "Nach der Zusage der Jury bieten der Bundesmusikverband regelmäßig Schulungen an, bei denen verschiedenen Unterlagen zur administrativen Abwicklung erklärt werden. Ebenso will der Verband alle geförderten Projekte kennenlernen und das Treffen für eine deutschlandweite Vernetzung nutzen.".
+_:n3-259194 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-259195 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.";
+    <https://html.spec.whatwg.org/#innerHTML> "Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.";
+    <https://html.spec.whatwg.org/#innerText> "Das Förderprogramm „Musik für alle!“ richtet sich an Kinder und Jugendliche zwischen 3 und 18 Jahren, die in verschiedenen Risikolagen aufwachsen und bisher keinen oder nur geringen Zugang zur Musik haben. Der Bundesmusikverband möchte damit Teilhabe und Entwicklungsmöglichkeiten in musikalischen Angeboten für alle ermöglichen. Die Risikolage muss nicht für die einzelnen Teilnehmenden nachgewiesen werden. Vielmehr soll das Bündnis im Antrag nachvollziehbar darstellen, wie die Zielgruppe im Sozialraum anhand der drei Risikolagen erreicht werden kann. Es ist möglich und erwünscht, dass auch Kinder und Jugendliche teilnehmen, die nicht von den Risikolagen betroffen sind. Eine Stigmatisierung soll bewusst vermieden werden.".
+_:n3-259196 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259197;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Soziale/strukturelle Risikolage:</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Soziale/strukturelle Risikolage:".
+_:n3-259197 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Soziale/strukturelle Risikolage:";
+    <https://html.spec.whatwg.org/#innerHTML> "Soziale/strukturelle Risikolage:";
+    <https://html.spec.whatwg.org/#innerText> "Soziale/strukturelle Risikolage:".
+_:n3-259198 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259199;
+    rdf:_2 _:n3-259200;
+    rdf:_3 _:n3-259201;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"ef5e7f82a527e6b31e9cdfcafa396d43a\">Erwerbslosigkeit der im Haushalt lebenden Elternteile</li>\n<li data-list-item-id=\"ec24f27367ff715919789016db512c425\">Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet</li>\n<li data-list-item-id=\"ea147b7493e7241a969c2f403fd933935\">Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)</li>";
+    <https://html.spec.whatwg.org/#innerText> "Erwerbslosigkeit der im Haushalt lebenden Elternteile Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)".
+_:n3-259199 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Erwerbslosigkeit der im Haushalt lebenden Elternteile";
+    <https://html.spec.whatwg.org/#innerHTML> "Erwerbslosigkeit der im Haushalt lebenden Elternteile";
+    <https://html.spec.whatwg.org/#innerText> "Erwerbslosigkeit der im Haushalt lebenden Elternteile";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ef5e7f82a527e6b31e9cdfcafa396d43a".
+_:n3-259200 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet";
+    <https://html.spec.whatwg.org/#innerHTML> "Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet";
+    <https://html.spec.whatwg.org/#innerText> "Beschreibung der sozialräumlichen Verortung und des Quartiers, in dem das Projekt stattfindet";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ec24f27367ff715919789016db512c425".
+_:n3-259201 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)";
+    <https://html.spec.whatwg.org/#innerHTML> "Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)";
+    <https://html.spec.whatwg.org/#innerText> "Beschreibung über das Profil des Bündnispartners, über den die Zielgruppe direkt erreicht wird (Schule, Kita, Jugendzentrum)";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ea147b7493e7241a969c2f403fd933935".
+_:n3-259202 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259203;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Finanzielle Risikolage:</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Finanzielle Risikolage:".
+_:n3-259203 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Finanzielle Risikolage:";
+    <https://html.spec.whatwg.org/#innerHTML> "Finanzielle Risikolage:";
+    <https://html.spec.whatwg.org/#innerText> "Finanzielle Risikolage:".
+_:n3-259204 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259205;
+    rdf:_2 _:n3-259206;
+    rdf:_3 _:n3-259207;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"eb73bf74acd749208156d8c2b7e75f1d4\">geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren</li>\n<li data-list-item-id=\"ec5136334494b65fcfbf185fa53395b96\">Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist</li>\n<li data-list-item-id=\"e2ce77684de3570714aec8587297fb57f\">Schulen geben meist allgemeine Auskünfte über die Schülerschaft</li>";
+    <https://html.spec.whatwg.org/#innerText> "geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist Schulen geben meist allgemeine Auskünfte über die Schülerschaft".
+_:n3-259205 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren";
+    <https://html.spec.whatwg.org/#innerHTML> "geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren";
+    <https://html.spec.whatwg.org/#innerText> "geringes Familieneinkommen, Eltern erhalten Arbeitslosengeld und/oder Transferleistungen und können musikalische Bildungsangebote nicht finanzieren";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "eb73bf74acd749208156d8c2b7e75f1d4".
+_:n3-259206 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist";
+    <https://html.spec.whatwg.org/#innerHTML> "Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist";
+    <https://html.spec.whatwg.org/#innerText> "Öffentliche Statistiken zeigen, wie hoch die Arbeitslosenquote im Vergleich zu anderen Regionen ist";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "ec5136334494b65fcfbf185fa53395b96".
+_:n3-259207 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Schulen geben meist allgemeine Auskünfte über die Schülerschaft";
+    <https://html.spec.whatwg.org/#innerHTML> "Schulen geben meist allgemeine Auskünfte über die Schülerschaft";
+    <https://html.spec.whatwg.org/#innerText> "Schulen geben meist allgemeine Auskünfte über die Schülerschaft";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e2ce77684de3570714aec8587297fb57f".
+_:n3-259208 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259209;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Bildungsbezogene Risikolage:</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Bildungsbezogene Risikolage:".
+_:n3-259209 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Bildungsbezogene Risikolage:";
+    <https://html.spec.whatwg.org/#innerHTML> "Bildungsbezogene Risikolage:";
+    <https://html.spec.whatwg.org/#innerText> "Bildungsbezogene Risikolage:".
+_:n3-259210 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259211;
+    rdf:_2 _:n3-259212;
+    <https://html.spec.whatwg.org/#innerHTML> "<li data-list-item-id=\"e74bfc33aa8f5fcb26ca4dc0e31c6bc42\">Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung</li>\n<li data-list-item-id=\"e8af9f6790d1b9550d988b0086136ab70\">keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote</li>";
+    <https://html.spec.whatwg.org/#innerText> "Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote".
+_:n3-259211 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung";
+    <https://html.spec.whatwg.org/#innerHTML> "Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung";
+    <https://html.spec.whatwg.org/#innerText> "Elternteil hat weder abgeschlossene Berufsausbildung noch Hochschulzugangsberechtigung";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e74bfc33aa8f5fcb26ca4dc0e31c6bc42".
+_:n3-259212 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote";
+    <https://html.spec.whatwg.org/#innerHTML> "keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote";
+    <https://html.spec.whatwg.org/#innerText> "keinen direkten Einfluss der Eltern zur Wahrnehmung kultureller Bildungsangebote";
+    <http://www.w3.org/1999/xhtml#data-list-item-id> "e8af9f6790d1b9550d988b0086136ab70".
+_:n3-259213 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259214;
+    <https://html.spec.whatwg.org/#innerHTML> "<strong>Schulungen für bewilligte Projekte</strong>";
+    <https://html.spec.whatwg.org/#innerText> "Schulungen für bewilligte Projekte".
+_:n3-259214 a <http://www.w3.org/1999/xhtml#strong>;
+    rdf:_1 "Schulungen für bewilligte Projekte";
+    <https://html.spec.whatwg.org/#innerHTML> "Schulungen für bewilligte Projekte";
+    <https://html.spec.whatwg.org/#innerText> "Schulungen für bewilligte Projekte".
+_:n3-259215 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259216;
+    rdf:_2 _:n3-259217;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Hinweise zur Antragstellung/Bewerbung</h3>\n<p>Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.</p>";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus.".
+_:n3-259216 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerHTML> "Hinweise zur Antragstellung/Bewerbung";
+    <https://html.spec.whatwg.org/#innerText> "Hinweise zur Antragstellung/Bewerbung".
+_:n3-259217 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Nach einer Beratung vom Projektbüro kann auf dem ";
+    rdf:_2 _:n3-259218;
+    rdf:_3 " ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.";
+    <https://html.spec.whatwg.org/#innerHTML> "Nach einer Beratung vom Projektbüro kann auf dem <a href=\"https://kumasta3.buendnisse-fuer-bildung.de/\" target=\"_blank\" rel=\"noreferrer noopener\">Antragsportal kumasta</a> ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor &amp; Orchester als Förderer aus.";
+    <https://html.spec.whatwg.org/#innerText> "Nach einer Beratung vom Projektbüro kann auf dem Antragsportal kumasta ein Projekt eingereicht werden. Bitte wählen Sie dazu den Bundesmusikverband Chor & Orchester als Förderer aus.".
+_:n3-259218 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Antragsportal kumasta";
+    <https://html.spec.whatwg.org/#innerHTML> "Antragsportal kumasta";
+    <https://html.spec.whatwg.org/#innerText> "Antragsportal kumasta";
+    <http://www.w3.org/1999/xhtml#href> "https://kumasta3.buendnisse-fuer-bildung.de/";
+    <http://www.w3.org/1999/xhtml#rel> "noreferrer noopener";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259219 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259220;
+    rdf:_2 _:n3-259221;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3>Weitere Informationen</h3>\n<ul>\n <li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen Link zum Programm".
+_:n3-259220 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerHTML> "Weitere Informationen";
+    <https://html.spec.whatwg.org/#innerText> "Weitere Informationen".
+_:n3-259221 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259222;
+    <https://html.spec.whatwg.org/#innerHTML> "<li><a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a></li>";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm".
+_:n3-259222 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 _:n3-259223;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://bundesmusikverband.de/musik-fuer-alle/\" class=\"link\" target=\"_blank\" rel=\"noindex nofollow\">Link zum Programm</a>";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm".
+_:n3-259223 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Link zum Programm";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Link zum Programm";
+    <https://html.spec.whatwg.org/#innerText> "Link zum Programm";
+    <http://www.w3.org/1999/xhtml#href> "https://bundesmusikverband.de/musik-fuer-alle/";
+    <http://www.w3.org/1999/xhtml#rel> "noindex nofollow";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259224 a <http://www.w3.org/1999/xhtml#aside>;
+    rdf:_1 _:n3-259225;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"prose text-lg space-y-4\">\n <div>\n  <div class=\"font-bold\">Regionen:</div>\n  <div>Bundesweit</div>\n </div>\n <div>\n  <div class=\"font-bold\">Engagementbereiche:</div>\n  <div>\n   <ul>\n    <li>Bildung</li>\n    <li>Kinder und Jugendliche</li>\n    <li>Kultur, Medien und Musik</li>\n    <li>Soziales</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Förderfähige Kosten:</div>\n  <div>\n   <ul>\n    <li>Honorarkosten</li>\n    <li>Sachkosten</li>\n   </ul>\n  </div>\n </div>\n <div>\n  <div class=\"font-bold\">Eigenmittel benötigt:</div>\n  <div>Ja</div>\n </div>\n <div>\n  <div class=\"font-bold\">Bewerbungsfrist:</div>\n  <div class=\"mb-1\">\n   <ul>\n    <li>15. Januar 2027</li>\n   </ul>\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027".
+_:n3-259225 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259226;
+    rdf:_2 _:n3-259229;
+    rdf:_3 _:n3-259237;
+    rdf:_4 _:n3-259243;
+    rdf:_5 _:n3-259246;
+    <http://www.w3.org/1999/xhtml#class> "prose text-lg space-y-4";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <div class=\"font-bold\">Regionen:</div>\n <div>Bundesweit</div>\n</div>\n<div>\n <div class=\"font-bold\">Engagementbereiche:</div>\n <div>\n  <ul>\n   <li>Bildung</li>\n   <li>Kinder und Jugendliche</li>\n   <li>Kultur, Medien und Musik</li>\n   <li>Soziales</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Förderfähige Kosten:</div>\n <div>\n  <ul>\n   <li>Honorarkosten</li>\n   <li>Sachkosten</li>\n  </ul>\n </div>\n</div>\n<div>\n <div class=\"font-bold\">Eigenmittel benötigt:</div>\n <div>Ja</div>\n</div>\n<div>\n <div class=\"font-bold\">Bewerbungsfrist:</div>\n <div class=\"mb-1\">\n  <ul>\n   <li>15. Januar 2027</li>\n  </ul>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales Förderfähige Kosten: Honorarkosten Sachkosten Eigenmittel benötigt: Ja Bewerbungsfrist: 15. Januar 2027".
+_:n3-259226 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259227;
+    rdf:_2 _:n3-259228;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Regionen:</div>\n<div>Bundesweit</div>";
+    <https://html.spec.whatwg.org/#innerText> "Regionen: Bundesweit".
+_:n3-259227 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Regionen:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Regionen:";
+    <https://html.spec.whatwg.org/#innerText> "Regionen:".
+_:n3-259228 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bundesweit";
+    <https://html.spec.whatwg.org/#innerHTML> "Bundesweit";
+    <https://html.spec.whatwg.org/#innerText> "Bundesweit".
+_:n3-259229 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259230;
+    rdf:_2 _:n3-259231;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Engagementbereiche:</div>\n<div>\n <ul>\n  <li>Bildung</li>\n  <li>Kinder und Jugendliche</li>\n  <li>Kultur, Medien und Musik</li>\n  <li>Soziales</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche: Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales".
+_:n3-259230 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Engagementbereiche:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Engagementbereiche:";
+    <https://html.spec.whatwg.org/#innerText> "Engagementbereiche:".
+_:n3-259231 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259232;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Bildung</li>\n <li>Kinder und Jugendliche</li>\n <li>Kultur, Medien und Musik</li>\n <li>Soziales</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales".
+_:n3-259232 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259233;
+    rdf:_2 _:n3-259234;
+    rdf:_3 _:n3-259235;
+    rdf:_4 _:n3-259236;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Bildung</li>\n<li>Kinder und Jugendliche</li>\n<li>Kultur, Medien und Musik</li>\n<li>Soziales</li>";
+    <https://html.spec.whatwg.org/#innerText> "Bildung Kinder und Jugendliche Kultur, Medien und Musik Soziales".
+_:n3-259233 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Bildung";
+    <https://html.spec.whatwg.org/#innerHTML> "Bildung";
+    <https://html.spec.whatwg.org/#innerText> "Bildung".
+_:n3-259234 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kinder und Jugendliche";
+    <https://html.spec.whatwg.org/#innerHTML> "Kinder und Jugendliche";
+    <https://html.spec.whatwg.org/#innerText> "Kinder und Jugendliche".
+_:n3-259235 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerHTML> "Kultur, Medien und Musik";
+    <https://html.spec.whatwg.org/#innerText> "Kultur, Medien und Musik".
+_:n3-259236 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Soziales";
+    <https://html.spec.whatwg.org/#innerHTML> "Soziales";
+    <https://html.spec.whatwg.org/#innerText> "Soziales".
+_:n3-259237 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259238;
+    rdf:_2 _:n3-259239;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Förderfähige Kosten:</div>\n<div>\n <ul>\n  <li>Honorarkosten</li>\n  <li>Sachkosten</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten: Honorarkosten Sachkosten".
+_:n3-259238 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Förderfähige Kosten:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Förderfähige Kosten:";
+    <https://html.spec.whatwg.org/#innerText> "Förderfähige Kosten:".
+_:n3-259239 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259240;
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>Honorarkosten</li>\n <li>Sachkosten</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten Sachkosten".
+_:n3-259240 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259241;
+    rdf:_2 _:n3-259242;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>Honorarkosten</li>\n<li>Sachkosten</li>";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten Sachkosten".
+_:n3-259241 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Honorarkosten";
+    <https://html.spec.whatwg.org/#innerText> "Honorarkosten".
+_:n3-259242 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "Sachkosten";
+    <https://html.spec.whatwg.org/#innerHTML> "Sachkosten";
+    <https://html.spec.whatwg.org/#innerText> "Sachkosten".
+_:n3-259243 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259244;
+    rdf:_2 _:n3-259245;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Eigenmittel benötigt:</div>\n<div>Ja</div>";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt: Ja".
+_:n3-259244 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Eigenmittel benötigt:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Eigenmittel benötigt:";
+    <https://html.spec.whatwg.org/#innerText> "Eigenmittel benötigt:".
+_:n3-259245 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Ja";
+    <https://html.spec.whatwg.org/#innerHTML> "Ja";
+    <https://html.spec.whatwg.org/#innerText> "Ja".
+_:n3-259246 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259247;
+    rdf:_2 _:n3-259248;
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"font-bold\">Bewerbungsfrist:</div>\n<div class=\"mb-1\">\n <ul>\n  <li>15. Januar 2027</li>\n </ul>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist: 15. Januar 2027".
+_:n3-259247 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 "Bewerbungsfrist:";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Bewerbungsfrist:";
+    <https://html.spec.whatwg.org/#innerText> "Bewerbungsfrist:".
+_:n3-259248 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259249;
+    <http://www.w3.org/1999/xhtml#class> "mb-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<ul>\n <li>15. Januar 2027</li>\n</ul>";
+    <https://html.spec.whatwg.org/#innerText> "15. Januar 2027".
+_:n3-259249 a <http://www.w3.org/1999/xhtml#ul>;
+    rdf:_1 _:n3-259250;
+    <https://html.spec.whatwg.org/#innerHTML> "<li>15. Januar 2027</li>";
+    <https://html.spec.whatwg.org/#innerText> "15. Januar 2027".
+_:n3-259250 a <http://www.w3.org/1999/xhtml#li>;
+    rdf:_1 "15. Januar 2027";
+    <https://html.spec.whatwg.org/#innerHTML> "15. Januar 2027";
+    <https://html.spec.whatwg.org/#innerText> "15. Januar 2027".
+_:n3-259251 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259252;
+    <http://www.w3.org/1999/xhtml#class> "px-5 py-3 border-2 rounded-lg mt-16 px-6 py-6 border-gray";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"space-y-4 text-lg md:flex flex-row gap-12\">\n <div class=\"grow\">\n  <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n  <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n   <div>\n    <p>Hugo-Herrmann-Str. 24,\n     <br>\n     78647 Trossingen</p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">E-Mail</h3>\n    <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Webseite</h3>\n    <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n   </div>\n   <div>\n    <h3 class=\"font-bold\">Telefon</h3>\n    <p>07425 3288060</p>\n   </div>\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259252 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259253;
+    <http://www.w3.org/1999/xhtml#class> "space-y-4 text-lg md:flex flex-row gap-12";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"grow\">\n <h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n <div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n  <div>\n   <p>Hugo-Herrmann-Str. 24,\n    <br>\n    78647 Trossingen</p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">E-Mail</h3>\n   <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Webseite</h3>\n   <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n  </div>\n  <div>\n   <h3 class=\"font-bold\">Telefon</h3>\n   <p>07425 3288060</p>\n  </div>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259253 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259254;
+    rdf:_2 _:n3-259256;
+    <http://www.w3.org/1999/xhtml#class> "grow";
+    <https://html.spec.whatwg.org/#innerHTML> "<h2 class=\"mb-8 font-bold text-2xl\"><a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a></h2>\n<div class=\"grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6\">\n <div>\n  <p>Hugo-Herrmann-Str. 24,\n   <br>\n   78647 Trossingen</p>\n </div>\n <div>\n  <h3 class=\"font-bold\">E-Mail</h3>\n  <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Webseite</h3>\n  <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n </div>\n <div>\n  <h3 class=\"font-bold\">Telefon</h3>\n  <p>07425 3288060</p>\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Bundesmusikverband Chor & Orchester e.V. Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259254 a <http://www.w3.org/1999/xhtml#h2>;
+    rdf:_1 _:n3-259255;
+    <http://www.w3.org/1999/xhtml#class> "mb-8 font-bold text-2xl";
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v\" class=\"link\">Bundesmusikverband Chor &amp; Orchester e.V.</a>";
+    <https://html.spec.whatwg.org/#innerText> "Bundesmusikverband Chor & Orchester e.V.".
+_:n3-259255 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Bundesmusikverband Chor &amp; Orchester e.V.";
+    <http://www.w3.org/1999/xhtml#class> "link";
+    <https://html.spec.whatwg.org/#innerHTML> "Bundesmusikverband Chor &amp; Orchester e.V.";
+    <https://html.spec.whatwg.org/#innerText> "Bundesmusikverband Chor & Orchester e.V.";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/institutionen/22567-bundesmusikverband-chor-orchester-e-v".
+_:n3-259256 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259257;
+    rdf:_2 _:n3-259260;
+    rdf:_3 _:n3-259264;
+    rdf:_4 _:n3-259268;
+    <http://www.w3.org/1999/xhtml#class> "grid lg:grid-cols-2 grid-flow-row gap-x-8 gap-y-6";
+    <https://html.spec.whatwg.org/#innerHTML> "<div>\n <p>Hugo-Herrmann-Str. 24,\n  <br>\n  78647 Trossingen</p>\n</div>\n<div>\n <h3 class=\"font-bold\">E-Mail</h3>\n <p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Webseite</h3>\n <p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>\n</div>\n<div>\n <h3 class=\"font-bold\">Telefon</h3>\n <p>07425 3288060</p>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "Hugo-Herrmann-Str. 24, 78647 Trossingen E-Mail info@bundesmusikverband.de Webseite bundesmusikverband.de/ Telefon 07425 3288060".
+_:n3-259257 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259258;
+    <https://html.spec.whatwg.org/#innerHTML> "<p>Hugo-Herrmann-Str. 24,\n <br>\n 78647 Trossingen</p>";
+    <https://html.spec.whatwg.org/#innerText> "Hugo-Herrmann-Str. 24, 78647 Trossingen".
+_:n3-259258 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "Hugo-Herrmann-Str. 24,";
+    rdf:_2 _:n3-259259;
+    rdf:_3 "78647 Trossingen";
+    <https://html.spec.whatwg.org/#innerHTML> "Hugo-Herrmann-Str. 24,\n<br>\n78647 Trossingen";
+    <https://html.spec.whatwg.org/#innerText> "Hugo-Herrmann-Str. 24, 78647 Trossingen".
+_:n3-259259 a <http://www.w3.org/1999/xhtml#br>.
+_:n3-259260 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259261;
+    rdf:_2 _:n3-259262;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">E-Mail</h3>\n<p><a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail info@bundesmusikverband.de".
+_:n3-259261 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "E-Mail";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "E-Mail";
+    <https://html.spec.whatwg.org/#innerText> "E-Mail".
+_:n3-259262 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259263;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"mailto:info@bundesmusikverband.de\">info@bundesmusikverband.de</a>";
+    <https://html.spec.whatwg.org/#innerText> "info@bundesmusikverband.de".
+_:n3-259263 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "info@bundesmusikverband.de";
+    <https://html.spec.whatwg.org/#innerHTML> "info@bundesmusikverband.de";
+    <https://html.spec.whatwg.org/#innerText> "info@bundesmusikverband.de";
+    <http://www.w3.org/1999/xhtml#href> "mailto:info@bundesmusikverband.de".
+_:n3-259264 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259265;
+    rdf:_2 _:n3-259266;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Webseite</h3>\n<p><a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a></p>";
+    <https://html.spec.whatwg.org/#innerText> "Webseite bundesmusikverband.de/".
+_:n3-259265 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Webseite";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Webseite";
+    <https://html.spec.whatwg.org/#innerText> "Webseite".
+_:n3-259266 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 _:n3-259267;
+    <https://html.spec.whatwg.org/#innerHTML> "<a href=\"https://bundesmusikverband.de/\" target=\"_blank\">bundesmusikverband.de/</a>";
+    <https://html.spec.whatwg.org/#innerText> "bundesmusikverband.de/".
+_:n3-259267 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "bundesmusikverband.de/";
+    <https://html.spec.whatwg.org/#innerHTML> "bundesmusikverband.de/";
+    <https://html.spec.whatwg.org/#innerText> "bundesmusikverband.de/";
+    <http://www.w3.org/1999/xhtml#href> "https://bundesmusikverband.de/";
+    <http://www.w3.org/1999/xhtml#target> "_blank".
+_:n3-259268 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259269;
+    rdf:_2 _:n3-259270;
+    <https://html.spec.whatwg.org/#innerHTML> "<h3 class=\"font-bold\">Telefon</h3>\n<p>07425 3288060</p>";
+    <https://html.spec.whatwg.org/#innerText> "Telefon 07425 3288060".
+_:n3-259269 a <http://www.w3.org/1999/xhtml#h3>;
+    rdf:_1 "Telefon";
+    <http://www.w3.org/1999/xhtml#class> "font-bold";
+    <https://html.spec.whatwg.org/#innerHTML> "Telefon";
+    <https://html.spec.whatwg.org/#innerText> "Telefon".
+_:n3-259270 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "07425 3288060";
+    <https://html.spec.whatwg.org/#innerHTML> "07425 3288060";
+    <https://html.spec.whatwg.org/#innerText> "07425 3288060".
+_:n3-259271 a <http://www.w3.org/1999/xhtml#footer>;
+    rdf:_1 _:n3-259272;
+    <http://www.w3.org/1999/xhtml#class> "container mt-24";
+    <https://html.spec.whatwg.org/#innerHTML> "<div class=\"flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default\">\n <nav class=\"flex flex-row flex-wrap -mx-1\">\n  <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n  <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n </nav>\n <div class=\"max-w-[240px]\">\n  <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n </div>\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-259272 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259273;
+    rdf:_2 _:n3-259277;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap justify-between items-center py-12 border-t-2 border-yellow select-none cursor-default";
+    <https://html.spec.whatwg.org/#innerHTML> "<nav class=\"flex flex-row flex-wrap -mx-1\">\n <p class=\"mr-6 p-1 opacity-70\">©2026</p>\n <a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>\n</nav>\n<div class=\"max-w-[240px]\">\n <img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">\n</div>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-259273 a <http://www.w3.org/1999/xhtml#nav>;
+    rdf:_1 _:n3-259274;
+    rdf:_2 _:n3-259275;
+    rdf:_3 _:n3-259276;
+    <http://www.w3.org/1999/xhtml#class> "flex flex-row flex-wrap -mx-1";
+    <https://html.spec.whatwg.org/#innerHTML> "<p class=\"mr-6 p-1 opacity-70\">©2026</p>\n<a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://foerderdatenbank.d-s-e-e.de/impressum\">Impressum</a><a class=\"block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity\" href=\"https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/\">Datenschutzerklärung</a>";
+    <https://html.spec.whatwg.org/#innerText> "©2026 Impressum Datenschutzerklärung".
+_:n3-259274 a <http://www.w3.org/1999/xhtml#p>;
+    rdf:_1 "©2026";
+    <http://www.w3.org/1999/xhtml#class> "mr-6 p-1 opacity-70";
+    <https://html.spec.whatwg.org/#innerHTML> "©2026";
+    <https://html.spec.whatwg.org/#innerText> "©2026".
+_:n3-259275 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Impressum";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Impressum";
+    <https://html.spec.whatwg.org/#innerText> "Impressum";
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/impressum".
+_:n3-259276 a <http://www.w3.org/1999/xhtml#a>;
+    rdf:_1 "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#class> "block mr-6 p-1 opacity-70 hover:opacity-100 focus:opacity-100 transition-opacity";
+    <https://html.spec.whatwg.org/#innerHTML> "Datenschutzerklärung";
+    <https://html.spec.whatwg.org/#innerText> "Datenschutzerklärung";
+    <http://www.w3.org/1999/xhtml#href> "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/datenschutzerklaerung/".
+_:n3-259277 a <http://www.w3.org/1999/xhtml#div>;
+    rdf:_1 _:n3-259278;
+    <http://www.w3.org/1999/xhtml#class> "max-w-[240px]";
+    <https://html.spec.whatwg.org/#innerHTML> "<img src=\"https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg\" width=\"300\" height=\"92\" alt=\"Logo Deutsche Stiftung für Engagement und Ehrenamt\">".
+_:n3-259278 a <http://www.w3.org/1999/xhtml#img>;
+    <http://www.w3.org/1999/xhtml#alt> "Logo Deutsche Stiftung für Engagement und Ehrenamt";
+    <http://www.w3.org/1999/xhtml#height> "92";
+    <http://www.w3.org/1999/xhtml#src> "https://foerderdatenbank.d-s-e-e.de/volumes/public/2023_DSEE_Logo_3zlg_RGB_Basis_large.svg";
+    <http://www.w3.org/1999/xhtml#width> "300".
+_:n3-259279 a <http://www.w3.org/1999/xhtml#script>;
+    rdf:_1 "\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n";
+    <https://html.spec.whatwg.org/#innerHTML> "var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"//matomo.deutsche-stiftung-engagement-und-ehrenamt.de/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '4']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n  })();".
+_:n3-259280 a <http://www.w3.org/1999/xhtml#link>;
+    <http://www.w3.org/1999/xhtml#href> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle";
+    <http://www.w3.org/1999/xhtml#rel> "canonical".
+_:n3-259281 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle";
+    <http://www.w3.org/1999/xhtml#property> "og:url".
+_:n3-259282 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/musik-fuer-alle";
+    <http://www.w3.org/1999/xhtml#name> "twitter:url".
+_:n3-259283 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "de";
+    <http://www.w3.org/1999/xhtml#property> "og:locale".
+_:n3-259284 a <http://www.w3.org/1999/xhtml#title>;
+    rdf:_1 "Musik für alle!  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerHTML> "Musik für alle!  –  Förderdatenbank";
+    <https://html.spec.whatwg.org/#innerText> "Musik für alle!  –  Förderdatenbank".
+_:n3-259285 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "Wir fördern und stärken Engagement und Ehrenamt - Deutsche Stiftung für Engagement und Ehrenamt.";
+    <http://www.w3.org/1999/xhtml#name> "description".
+_:n3-259286 a <http://www.w3.org/1999/xhtml#meta>;
+    <http://www.w3.org/1999/xhtml#content> "width=device-width,initial-scale=1,viewport-fit=cover";
+    <http://www.w3.org/1999/xhtml#name> "viewport".
